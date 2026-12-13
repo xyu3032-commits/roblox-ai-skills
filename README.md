@@ -1,6 +1,6 @@
 # Roblox AI Skills 目录
 
-Roblox 游戏开发 AI skill 全分类目录：自制 skill 全文收录在本仓，别人的 skill 只做外链指向原作者仓库，不转载内容。
+Roblox 游戏开发 AI skill 全分类目录：自制 skill 全文收录；外部 skill 中 MIT 许可证的 99 个全文收录在 vendor/（附原作者 LICENSE，可直接在本仓下载），无许可证的 16 个与多仓同名 6 个只做外链指向原作者仓库。
 
 ## 按来源仓库拆分
 
