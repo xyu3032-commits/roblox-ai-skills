@@ -1,0 +1,18 @@
+# 自制 Skill（16）
+
+- [ai_manju_router](skills/ai_manju_router/SKILL.md)
+- [code_router](skills/code_router/SKILL.md)
+- [derive_expected_from_live_source](skills/derive_expected_from_live_source/SKILL.md)
+- [external_ai_production_flow](skills/external_ai_production_flow/SKILL.md)
+- [functional_gap_list_discipline](skills/functional_gap_list_discipline/SKILL.md)
+- [gh_batch_router](skills/gh_batch_router/SKILL.md)
+- [list_existence_audit](skills/list_existence_audit/SKILL.md)
+- [mod_visual_verification](skills/mod_visual_verification/SKILL.md)
+- [probe_true_user_path](skills/probe_true_user_path/SKILL.md)
+- [roblox_panel_interaction_audit](skills/roblox_panel_interaction_audit/SKILL.md)
+- [roblox_startup_robustness](skills/roblox_startup_robustness/SKILL.md)
+- [rojo_meshid_preservation](skills/rojo_meshid_preservation/SKILL.md)
+- [sync_duplicated_classification_lists](skills/sync_duplicated_classification_lists/SKILL.md)
+- [verify_against_live_truth](skills/verify_against_live_truth/SKILL.md)
+- [verify_mechanism_before_asserting](skills/verify_mechanism_before_asserting/SKILL.md)
+- [verify_real_effect](skills/verify_real_effect/SKILL.md)

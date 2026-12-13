@@ -27,6 +27,6 @@
 - **[roblox-to-prd](../vendor/AshExplained/roblox-to-prd/SKILL.md)** — Roblox 转PRD相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-to-prd)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-to-prd）
 - **[roblox-toolchain](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-toolchain)** — Roblox 工具链、AI相关规范与做法 · 来源：[github774/roblox-claude-skills](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-toolchain)
 - **[roblox-tooling](../vendor/EL4CTEO/roblox-tooling/SKILL.md)** — Roblox 工具相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-tooling)（MIT，全文在本仓 vendor/EL4CTEO/，原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-tooling）
-- **[roblox_panel_interaction_audit](../skills/roblox_panel_interaction_audit/SKILL.md)**（自制，全文在本仓）— Roblox 面板交互相关规范与做法
-- **[roblox_startup_robustness](../skills/roblox_startup_robustness/SKILL.md)**（自制，全文在本仓）— Roblox 启动健壮性、美术相关规范与做法
+- **[roblox_panel_interaction_audit](../../own/skills/roblox_panel_interaction_audit/SKILL.md)**（自制，全文在本仓）— Roblox 面板交互相关规范与做法
+- **[roblox_startup_robustness](../../own/skills/roblox_startup_robustness/SKILL.md)**（自制，全文在本仓）— Roblox 启动健壮性、美术相关规范与做法
 - **[setup-roblox-skills](../vendor/AshExplained/setup-roblox-skills/SKILL.md)** — Roblox 技能安装配置相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/setup-roblox-skills)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/setup-roblox-skills）
