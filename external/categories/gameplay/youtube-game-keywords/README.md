@@ -1,76 +1,76 @@
-# YouTube Game Keywords — OpenClaw Skill 版
+# YouTube Game Keywords — OpenClaw Skill Edition
 
-本 skill 有两种使用方式：
+This skill can be used in two ways:
 
-1. **OpenClaw Agent 模式**（推荐）：Agent 读 SKILL.md 自动执行全流程
-2. **Python 脚本模式**：直接运行 `analyze_keywords.py`（抓取仍需 openclaw CLI）
+1. **OpenClaw Agent Mode** (Recommended): Agent reads SKILL.md and automatically executes the full workflow.
+2. **Python Script Mode**: Run `analyze_keywords.py` directly (fetching still requires openclaw CLI).
 
-## 文件说明
+## File Description
 
-| 文件 | 说明 |
+| File | Description |
 |------|------|
-| `SKILL.md` | OpenClaw Skill 标准格式（供 Agent 调用） |
-| `README.md` | 本文档（含 Python 脚本模式说明） |
-| `scripts/fetch_subscriptions.sh` | 通过 OpenClaw Agent 抓取 YouTube 订阅（需 openclaw CLI） |
-| `scripts/analyze_keywords.py` | 纯 Python 游戏关键词提取（无需 API key） |
+| `SKILL.md` | OpenClaw Skill standard format (for Agent calls) |
+| `README.md` | This document (includes Python script mode instructions) |
+| `scripts/fetch_subscriptions.sh` | Scrapes YouTube subscriptions via OpenClaw Agent (requires openclaw CLI) |
+| `scripts/analyze_keywords.py` | Pure Python game keyword extraction (no API key required) |
 
 ---
 
-## ⚠️ 最重要的前提：YouTube 登录态
+## ⚠️ Most Important Prerequisite: YouTube Login State
 
-**YouTube 订阅页（`/feed/subscriptions`）必须登录才能访问。**
+**YouTube subscription page (`/feed/subscriptions`) requires login to access.**
 
-这不是本 skill 的限制，是 YouTube 的限制。未登录状态下打开订阅页会跳转到登录页，抓不到任何数据。
+This is a YouTube restriction, not a limitation of this skill. Opening the subscription page while unauthenticated redirects to the login page, resulting in no data captured.
 
-### Browser 配置（必须先完成）
+### Browser Configuration (Must complete first)
 
-OpenClaw browser 和你的本地浏览器共享同一个 Chrome profile。
+OpenClaw browser and your local browser share the same Chrome profile.
 
-**macOS 示例：**
+**macOS Example:**
 
 ```bash
-# 1. 找到你的 Chrome profile
-# 通常在 ~/Library/Application Support/Google/Chrome/
+# 1. Find your Chrome profile
+# Usually in ~/Library/Application Support/Google/Chrome/
 
-# 2. 启动 OpenClaw browser 指定该 profile
+# 2. Start OpenClaw browser specifying this profile
 openclaw browser start --profile ~/Library/Application\ Support/Google/Chrome/Default
 
-# 3. 在打开的浏览器里打开 https://www.youtube.com 并登录
-# 只需登录一次，以后自动保持登录态
+# 3. Open https://www.youtube.com in the opened browser and log in
+# Only need to log in once, state will be maintained automatically afterwards
 ```
 
-**验证是否成功：**
+**Verify Success:**
 
 ```bash
-# 打开订阅页，看到频道列表而不是登录框，即为成功
+# Open subscription page; seeing the channel list instead of a login prompt indicates success
 openclaw browser open "https://www.youtube.com/feed/subscriptions"
 ```
 
-### ⏰ 定时任务配置
+### ⏰ Scheduled Task Configuration
 
-本 skill 支持每天自动执行。在 OpenClaw 中运行以下命令即可启用定时：
+This skill supports automatic daily execution. Run the following command in OpenClaw to enable schedule:
 
 ```bash
 openclaw cron add \
-  --name "YouTube Game Keywords 日报" \
+  --name "YouTube Game Keywords Daily Report" \
   --schedule "0 10 * * *" \
   --tz "Asia/Shanghai" \
   --payload-kind agentTurn \
-  --payload-message "使用 youtube-game-keywords skill，执行 YouTube 订阅频道游戏关键词日报任务。按照 skill 完整流程执行：1. 先尝试运行官方脚本（超时则降级用 browser 抓 YouTube 订阅页）2. 整理游戏关键词日报 3. 发送飞书消息到飞书用户 4. 创建飞书云文档并写入完整报告 5. 在飞书消息里附上文档链接" \
+  --payload-message "Use youtube-game-keywords skill to execute YouTube subscription channel game keyword daily report task. Execute according to the full skill process: 1. Try running official script first (degrade to using browser to scrape YouTube subscription page if timed out) 2. Organize game keyword daily report 3. Send Feishu message to Feishu user 4. Create Feishu Cloud Doc and write full report 5. Attach document link in Feishu message" \
   --payload-timeout 900 \
   --delivery-mode announce \
   --delivery-channel feishu
 ```
 
-**或手动创建 Cron Job（JSON）：**
+**Or Create Cron Job Manually (JSON):**
 ```json
 {
-  "name": "YouTube Game Keywords 日报",
+  "name": "YouTube Game Keywords Daily Report",
   "schedule": { "kind": "cron", "expr": "0 10 * * *", "tz": "Asia/Shanghai" },
   "sessionTarget": "isolated",
   "payload": {
     "kind": "agentTurn",
-    "message": "使用 youtube-game-keywords skill，执行 YouTube 订阅频道游戏关键词日报任务。",
+    "message": "Use youtube-game-keywords skill to execute YouTube subscription channel game keyword daily report task.",
     "timeoutSeconds": 900
   },
   "delivery": {
@@ -82,23 +82,23 @@ openclaw cron add \
 }
 ```
 
-将 `YOUR_OPEN_ID` 替换为你的飞书 open_id。可选调整：
-- `expr`: `"0 10 * * *"` → 改为其他时间（如 `"0 18 * * *"` 为每天 18:00）
-- `timeoutSeconds`: `900` → 15分钟足够
+Replace `YOUR_OPEN_ID` with your Feishu open_id. Optional adjustments:
+- `expr`: `"0 10 * * *"` → Change to another time (e.g., `"0 18 * * *"` for 18:00 daily)
+- `timeoutSeconds`: `900` → 15 minutes is sufficient
 
 ---
 
-## 快速开始
+## Quick Start
 
-### Step 1：配置 Browser + 登录 YouTube（一次性）
+### Step 1: Configure Browser + Log into YouTube (One-time)
 
 ```bash
 mkdir -p ~/openclaw-browser-profile
 openclaw browser start --profile ~/openclaw-browser-profile
-# 在打开的浏览器里登录 YouTube
+# Log into YouTube in the opened browser
 ```
 
-### Step 2：抓取数据
+### Step 2: Fetch Data
 
 ```bash
 cd scripts
@@ -106,7 +106,7 @@ chmod +x fetch_subscriptions.sh
 ./fetch_subscriptions.sh ../data/videos.json
 ```
 
-### Step 3：生成报告
+### Step 3: Generate Report
 
 ```bash
 python3 analyze_keywords.py ../data/videos.json --output ../data/report.txt
@@ -114,21 +114,21 @@ python3 analyze_keywords.py ../data/videos.json --output ../data/report.txt
 
 ---
 
-## 飞书 Bot 权限配置
+## Feishu Bot Permission Configuration
 
-| 权限 | 标识 | 说明 |
+| Permission | Identifier | Description |
 |------|------|------|
-| 云文档 | `docx:document` | 创建飞书文档 |
-| 发消息 | `im:message:send_as_bot` | 发送飞书消息 |
+| Docs | `docx:document` | Create Feishu documents |
+| Send Message | `im:message:send_as_bot` | Send Feishu messages |
 
-开通路径：飞书开放平台 → 应用 → 权限管理 → 搜索权限名称 → 开通
+Enablement path: Feishu Open Platform → Developer Console / Apps → Permission Management → Search permission name → Enable
 
 ---
 
-## 游戏词库扩展
+## Game Keyword Dictionary Expansion
 
-编辑 `scripts/analyze_keywords.py` 中的 `KNOWN_GAMES` dict 可扩展游戏识别范围：
+Edit the `KNOWN_GAMES` dict in `scripts/analyze_keywords.py` to expand game recognition scope:
 
 ```python
-"游戏名关键词": {"type": "Roblox|PC/Console", "genre": "类型", "tier": "main|sub|rising|trending"}
+"Game Name Keyword": {"type": "Roblox|PC/Console", "genre": "Genre", "tier": "main|sub|rising|trending"}
 ```

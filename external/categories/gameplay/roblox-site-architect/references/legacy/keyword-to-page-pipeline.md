@@ -44,7 +44,7 @@ YouTube video descriptions contain **"Related keywords"** blocks — these are t
 
 ### Step 3: Decision
 
-- **High value** (high volume + low/medium competition + low制作 cost) → build immediately
+- **High value** (high volume + low/medium competition + low production cost) → build immediately
 - **Discrepancy found** (existing data is wrong) → fix data, don't build new page
 - **Unverified signal** (Reddit only) → log to watchlist, do not ship
 - **No new opportunity** → report "no new keywords" and end
@@ -87,7 +87,7 @@ Must show `○` or `●` for all routes. Any `✗` = error, fix before push.
 ### Step 7: Deploy
 
 ```bash
-git add -A && git commit -m "feat: [描述]" && git push
+git add -A && git commit -m "feat: [description]" && git push
 ```
 Cloudflare Pages auto-deploys on push to `main`.
 

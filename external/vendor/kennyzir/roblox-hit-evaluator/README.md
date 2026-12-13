@@ -1,101 +1,101 @@
-# Roblox Hit Evaluator｜Roblox 游戏爆款评估 Skill
+# Roblox Hit Evaluator | Roblox Game Breakout Evaluation Skill
 
-给一个 Roblox 游戏链接，让 Codex、OpenClaw 或支持 Agent Skills 的研究Agent去查数据、判断潜力、留下可复查的预测。不是只生成一篇“看起来很有潜力”的分析。
+Provide a Roblox game link, and let Codex, OpenClaw, or any research Agent supporting Agent Skills look up data, evaluate potential, and freeze auditable forecasts. It does not merely generate an analysis that "looks promising."
 
-## 最快开始
+## Quick Start
 
-把完整目录保留下来，交给Agent安装，之后给游戏链接即可。建议第一次只评估一个游戏，先验证采集与报告路径，不批量改造雷达。
+Keep the complete directory intact and pass it to the Agent for installation; afterwards, simply provide a game link. It is recommended to evaluate only one game on the first run to verify the collection and reporting pipeline before considering batch integrations.
 
-**Codex：**目录放到当前项目 `.agents/skills/roblox-hit-evaluator/`。
+**Codex:** Place the directory in the current project at `.agents/skills/roblox-hit-evaluator/`.
 
-**OpenClaw：**目录放到对应Agent工作区 `skills/roblox-hit-evaluator/`。
+**OpenClaw:** Place the directory in the corresponding Agent workspace at `skills/roblox-hit-evaluator/`.
 
-目录内必须有`SKILL.md`，保留`references/`、`scripts/`和`templates/`。依据是官方Skills文档，链接在`references/research-basis.md`。安装后使用新会话；若未发现Skill，检查当前Agent工作区/权限/技能列表。不同部署的实际根目录由Agent核实，不擅自修改全局配置。
+The directory must contain `SKILL.md`, preserving `references/`, `scripts/`, and `templates/`. This structure is based on the official Skills documentation referenced in `references/research-basis.md`. Start a new session after installation; if the Skill is not detected, verify the current Agent workspace, permissions, and skill inventory. The actual root directory across different deployment environments must be confirmed by the Agent; do not alter global configuration without authorization.
 
-### 交给Codex安装
-
-```text
-读取我提供的 roblox-hit-evaluator 完整目录。
-将它安装为当前项目可用的本地Skill，保持SKILL.md、references、scripts和templates结构。
-先核验当前工具实际使用的Skill目录，只新增这个Skill的文件，不修改业务代码、依赖、全局配置和现有Skill。
-安装完成后确认能够读取主指令和引用文件，并运行附带测试。
-不要重构机会雷达，不要建立调度系统，不要部署。
-```
-
-### 单游戏研究
+### Install for Codex
 
 ```text
-使用 $roblox-hit-evaluator 评估这个 Roblox 游戏：
-[粘贴官方游戏链接]
-
-先真实采集，再计算评分和输出报告，不要只给研究计划。
-缺少API Key时使用现有搜索/浏览器，不要把任务丢回给我。
-给出潜力分、证据覆盖、缺失界限、主要支持与反证，并保存本次预测。
-没有历史就给早期候选判断，不伪造7日曲线。
-本次不做SEO建站建议，不设置定时任务，不修改业务代码。
+Read the complete roblox-hit-evaluator directory I provided.
+Install it as a local Skill available to the current project, preserving the SKILL.md, references, scripts, and templates structure.
+First verify the Skill directory actually utilized by current tools, and only add files for this Skill without modifying business code, dependencies, global configurations, or existing Skills.
+Once installed, confirm that primary instructions and reference files can be read, and run the included tests.
+Do not refactor the opportunity radar, do not build scheduling systems, and do not deploy.
 ```
 
-### 复查同一游戏
+### Single Game Research
 
 ```text
-使用 roblox-hit-evaluator 的 recheck/review 流程。
-先读取这个游戏上一次保存的 assessment.json 和 scored.json，再采集最新资料。
-将新评估写入新目录，不覆盖原始预测。
-对已到期目标输出实际命中/未命中；未到期写PENDING，缺数据写INCOMPLETE。
-说明本轮新证据让原判断增强还是减弱，不用事后资料改写旧分数。
+Use $roblox-hit-evaluator to evaluate this Roblox game:
+[Paste official game link]
+
+Collect real evidence first, then compute the score and output the report; do not merely return a research plan.
+When an API key is missing, use existing search/browser capabilities; do not toss the task back to me.
+Provide the potential score, evidence coverage, missing-data bounds, primary support, and counter-evidence, and freeze this forecast.
+If historical data is missing, provide an early-stage candidate judgment without fabricating a 7-day curve.
+Do not provide SEO site-building suggestions this round, do not set cron jobs, and do not modify business code.
 ```
 
-### 多候选比较
+### Rechecking the Same Game
 
 ```text
-使用 roblox-hit-evaluator 比较以下游戏：[链接列表]。
-先逐个消歧，采用同一模型、数据截止和查询范围。
-分别展示完整分/局部分/证据覆盖，不把缺资料的新游戏直接判低潜力。
-给出值得继续研究的排序及一个最重要的下一动作。
-本轮未做完的候选明确列出，不用只读介绍页的结果冒充深度研究。
+Use the recheck/review workflow of roblox-hit-evaluator.
+First read the previously saved assessment.json and scored.json for this game, then collect the latest information.
+Write the new evaluation to a new directory without overwriting the original forecast.
+Output hit/miss for matured targets; write PENDING if not yet matured, and INCOMPLETE if data is lacking.
+Explain whether new evidence strengthens or weakens the previous judgment, without retroactively altering old scores using hindsight data.
 ```
 
-## 包里有什么
+### Comparing Multiple Candidates
 
-- `SKILL.md`：触发、范围、实际执行步骤和验收。
-- `references/collection.md`：来源矩阵、查询策略、无Key路径、停止条件。
-- `references/metrics-and-scoring.md`：五组15项、数值档位、观察档位、缺失处理。
-- `references/model.json`：当前模型的机器可读导出；执行权威在`evaluate.py`。
-- `references/outcomes.md`：30日目标、冻结预测、7/14/30天复盘口径。
-- `references/research-basis.md`：历史资料采用/纠正与官方文档。
-- `scripts/collect_public.py`：一次性Roblox快照；可选YouTube样本采集。
-- `scripts/evaluate.py`：历史派生指标、输入检查、评分、预测冻结与结果复查。
-- `templates/`：待填评估JSON和中文报告模板。
-- `examples/`：**明确标注的合成示例，不是真实游戏数据**。
-- `tests/`：本地单元测试。
+```text
+Use roblox-hit-evaluator to compare the following games: [List of links].
+Disambiguate each game first, applying the same model, data cutoff, and query scope.
+Display complete score, partial score, and evidence coverage separately for each; do not automatically assign low potential to new games lacking data.
+Provide a ranking of games worth continued research along with the single most important next action.
+Explicitly list any candidates not completed in this cycle; do not masquerade shallow homepage reads as deep research.
+```
 
-## 能力与边界
+## What's in the Box
 
-需要Agent已有的浏览器/搜索/网络权限才能实际调查。Skill不会凭空添加这些能力。
+- `SKILL.md`: Triggers, boundaries, execution steps, and acceptance criteria.
+- `references/collection.md`: Source matrix, query strategies, keyless pathways, and stopping conditions.
+- `references/metrics-and-scoring.md`: 5 groups / 15 metrics, numeric tiers, observation tiers, and missing-data handling.
+- `references/model.json`: Machine-readable export of the current model; runtime authority resides in `evaluate.py`.
+- `references/outcomes.md`: 30-day targets, frozen forecasts, and 7/14/30-day retrospective criteria.
+- `references/research-basis.md`: Historical data adoption/corrections and official documentation links.
+- `scripts/collect_public.py`: One-off Roblox snapshot collection; optional YouTube sample collection.
+- `scripts/evaluate.py`: Historical metric derivation, input validation, scoring, forecast freezing, and outcome review.
+- `templates/`: Assessment JSON template to fill and Chinese report template.
+- `examples/`: **Explicitly labeled synthetic examples, not real game data**.
+- `tests/`: Local unit tests.
 
-Python工具要求Python 3.10或以上，不需要pip安装。YouTube API Key是可选项；未配置时使用已有浏览器/搜索。不要把Skill配置或聊天当密钥仓库。
+## Capabilities and Boundaries
+
+Requires existing browser, search, and network permissions from the Agent to conduct actual investigations. The Skill cannot grant these capabilities out of thin air.
+
+Python utilities require Python 3.10 or higher; no pip installations are required. A YouTube API Key is optional; when unconfigured, the Agent falls back to existing browser/search capabilities. Do not treat Skill configurations or chat logs as secret stores.
 
 ```bash
 python -m unittest discover -s tests -v
-python scripts/evaluate.py score examples/synthetic-assessment.json --out /一个尚不存在的文件路径/scored-demo.json
+python scripts/evaluate.py score examples/synthetic-assessment.json --out /a/nonexistent/path/scored-demo.json
 ```
 
-Windows、macOS、Linux均使用标准库路径处理；实际Python启动命令由Agent根据环境选择。上面的示例路径需要替换。输出文件默认拒绝覆盖。
+Windows, macOS, and Linux all use standard library path handling; the Agent selects the specific Python invocation command based on the environment. Replace the sample path above. Output files reject overwriting by default.
 
-采集脚本只负责部分结构化数据，不自动完成视频观看、社区研究和语义证据核验；这些由加载Skill的Agent按手册继续完成。不能只跑一次快照脚本就宣称“深度研究完成”。
+The collection script is only responsible for extracting a subset of structured data; it does not automatically watch videos, conduct community research, or verify semantic evidence. These tasks must be carried out by the Agent loading the Skill per the manual. Never claim "deep research is complete" simply after running a snapshot script once.
 
-评分是研究优先级，不是爆款概率。30/25/15/20/10权重是本次v0.1设计，未经样本外训练和概率校准。没有进行盈利、收益或排名承诺。
+Scores reflect research priority, not breakout probability. The 30/25/15/20/10 weighting represents this v0.1 design and has not undergone out-of-sample training or probability calibration. No promises of monetization, revenue, or ranking are made.
 
-Skill不自动开始定时任务。需要长期监测时，由用户另行授权现有调度系统调用，不新增常驻服务或框架。
+The Skill does not automatically schedule recurring tasks. When long-term monitoring is required, it must be invoked by an existing scheduling system with explicit user authorization, without creating new persistent background services or frameworks.
 
-## 本次验证
+## Current Validation
 
-本地47项单元测试通过，包括未知不填0、未来时间拒绝、游戏身份混合拒绝、时段采样偏差、单峰不算持续爆发、预测hash检查、密钥脱敏等。2026-09-07还用公开Roblox游戏页完成了一次只读快照采集，Place ID、Universe ID和公开统计字段均成功解析。
+47 local unit tests pass, covering missing-data non-zeroing, rejection of future timestamps, rejection of mixed game identities, time-of-day sampling bias, rejection of isolated peaks as sustained breakouts, forecast hash verification, secret key sanitization, and more. On 2026-09-07, a read-only snapshot collection was performed on a public Roblox game page, successfully parsing Place ID, Universe ID, and public metric fields.
 
-尚未完成YouTube API端到端采集，也没有覆盖所有Codex/OpenClaw部署方式。官方接口和Skill格式已按2026-09-07公开文档核验；当前可靠结论是计算、校验逻辑和一次Roblox公开快照采集通过，不是“已验证能预测爆款”。
+End-to-end YouTube API collection has not yet been executed, nor have all variations of Codex/OpenClaw deployments been covered. Official endpoints and Skill formats were verified against public documentation as of 2026-09-07; the currently substantiated conclusion is that calculation, validation logic, and a single public Roblox snapshot pass, not that the tool is "proven capable of predicting hits."
 
-脚本能检查结构、数字、引用ID与时间，不会自动证明来源文字属实或Agent的观察没有偏差。第一轮应人工抽看证据和关键视频后再用于持续监测。
+The script can validate structures, numbers, reference IDs, and timestamps, but cannot automatically prove that source texts are factual or that Agent observations are free of bias. Evidence and key videos should undergo initial manual spot-checking before being relied upon for continuous monitoring.
 
 ## License
 
-本目录随仓库按 [MIT License](../LICENSE) 发布。Roblox和YouTube名称及商标归各自权利人所有；本项目与其无隶属或背书关系。
+This directory is distributed under the [MIT License](../LICENSE) along with the repository. Roblox and YouTube names and trademarks belong to their respective owners; this project has no affiliation with or endorsement from them.

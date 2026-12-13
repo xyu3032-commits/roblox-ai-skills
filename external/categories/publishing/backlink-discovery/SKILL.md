@@ -1,156 +1,158 @@
 ---
 name: backlink-discovery
 description: |
-  外链机会发现引擎。用户输入目标网址，立即用 web_search 开始多轮关键词派生搜索，
-  目标发现 300 个相关平台后自动停止，结果存入该网址专属数据库。
-  不限外链方式（论坛/GitHub/Wiki/目录等），只发现不执行。
-  触发：用户提供网址，说"发现外链"、"找外链机会"、"发现外链机会"。
+  Backlink opportunity discovery engine. User inputs a target URL, immediately starts multi-round keyword derivative searches using web_search,
+  automatically stops upon discovering 300 relevant platforms, and saves results into a dedicated database for that URL.
+  Unrestricted link building methods (forums/GitHub/Wiki/directories, etc.), discovery only without execution.
+  Triggers: User provides URL, says "discover backlinks", "find backlink opportunities", "discover backlink opportunities".
 ---
 
-# Backlink Discovery — 外链机会发现引擎
+> Translated from the original Chinese (MIT, kennyzir).
 
-## 核心逻辑
+# Backlink Discovery — Backlink Opportunity Discovery Engine
 
-**每个 URL = 独立发现任务，目标 300 个平台。**
+## Core Logic
 
-```
-用户输入 https://xxx.com
-  → 立即用 web_search 开始前台搜索
-  → 多轮关键词派生，持续发现
-  → 达到 300 个平台后停止
-  → 结果存入数据库
-
-下次输入 https://yyy.com
-  → 新的独立发现任务
-  → 各自数据库，互不干扰
-```
-
-## 触发方式
+**Each URL = Independent discovery task, target 300 platforms.**
 
 ```
-发现 https://xxx.com 的外链机会（目标300个）
+User inputs https://xxx.com
+  → Immediately start foreground search using web_search
+  → Multi-round keyword derivation, continuous discovery
+  → Stop after reaching 300 platforms
+  → Save results into database
+
+Next time user inputs https://yyy.com
+  → New independent discovery task
+  → Respective databases, no mutual interference
 ```
 
-## 执行流程（前台 web_search）
+## Triggers
 
-### Step 1：接收任务，提取种子关键词
+```
+Discover backlink opportunities for https://xxx.com (target 300)
+```
 
-解析目标 URL，实时提取种子关键词（不写死）：
+## Execution Workflow (Foreground web_search)
+
+### Step 1: Receive Task, Extract Seed Keywords
+
+Parse target URL and extract seed keywords in real-time (not hardcoded):
 
 ```
 https://robloxcalc.com
   ↓
-种子关键词：roblox, calculator, math, lua, game, game calculator, gaming, education, tool
+Seed keywords: roblox, calculator, math, lua, game, game calculator, gaming, education, tool
 ```
 
-### Step 2：多轮 web_search（前台执行）
+### Step 2: Multi-Round web_search (Foreground Execution)
 
-每轮用 `web_search` 搜索 8-12 个查询，从结果提取平台域名 → 分类 → 判断相关度。
+Each round uses `web_search` to query 8-12 search strings, extracting platform domains from results → classifying → evaluating relevance.
 
-**搜索词思路要宽**，不要只搜"xxx alternatives"：
-- 竞品 + "free tools list"
-- 竞品 + "directory submit"
-- 竞品 + "community"
-- 竞品 + "tutorial resources"
-- 竞品 + "wiki"
-- 竞品 + "github awesome list"
-- 竞品 + "for kids/math/education"
-- 竞品 + "game dev"
-- 竞品 + "fan sites blogs"
-- 竞品 + "similar games"
-- 竞品 + "submit free"
+**Broaden search query thinking**, do not just search "xxx alternatives":
+- Competitor + "free tools list"
+- Competitor + "directory submit"
+- Competitor + "community"
+- Competitor + "tutorial resources"
+- Competitor + "wiki"
+- Competitor + "github me list"
+- Competitor + "for kids/math/education"
+- Competitor + "game dev"
+- Competitor + "fan sites blogs"
+- Competitor + "similar games"
+- Competitor + "submit free"
 
-每轮结束后从发现结果中派生新关键词 → 进入下一轮。
+After each round, derive new keywords from discovered results → proceed to next round.
 
-停止条件：
-- 达到 300 个平台 → 停止
-- 连续 2 轮无新发现 → 停止
+Stop Conditions:
+- Reached 300 platforms → Stop
+- 2 consecutive rounds with zero new discoveries → Stop
 
-### Step 3：结果写入数据库
+### Step 3: Write Results to Database
 
-每个 URL 独立数据库目录：
-
-```
-memory/backlink-discovery/{提取的域名}/
-├── platforms.json      # 所有发现平台（含相关度、方式分类）
-└── summary.md         # 汇总报告
-```
-
-### Step 4：返回结果
-
-发现完成后返回：
-- 总平台数 + P0/P1/P2 分布
-- 外链方式分布
-- Top 10 高相关平台
-- 数据存放路径
-
-用户查询时读数据库返回最新状态。
-
-## 数据库读取
+Each URL has an independent database directory:
 
 ```
-查询 https://xxx.com 的外链发现结果
-→ 读 memory/backlink-discovery/xxx_com/platforms.json
-→ 返回 P0/P1/P2 分类 + 外链方式分布 + 完成状态
+memory/backlink-discovery/{extracted_domain}/
+├── platforms.json      # All discovered platforms (including relevance, method classification)
+└── summary.md         # Summary report
 ```
 
-## 平台分类体系
+### Step 4: Return Results
 
-| 分类 | 相关度 | 说明 |
+Return upon completion of discovery:
+- Total platform count + P0/P1/P2 distribution
+- Link building method distribution
+- Top 10 high-relevance platforms
+- Data storage path
+
+When queried by the user, read database and return latest status.
+
+## Database Reading
+
+```
+Query backlink discovery results for https://xxx.com
+→ Read memory/backlink-discovery/xxx_com/platforms.json
+→ Return P0/P1/P2 classification + link building method distribution + completion status
+```
+
+## Platform Classification System
+
+| Classification | Relevance | Description |
 |------|--------|------|
-| 🔴 P0 | ≥0.7 | 主题高度相关，明显外链机会 |
-| 🟡 P1 | 0.4-0.7 | 较相关，可尝试 |
-| 🟢 P2 | <0.4 | 关联一般 |
+| 🔴 P0 | ≥0.7 | Highly relevant topic, clear backlink opportunity |
+| 🟡 P1 | 0.4-0.7 | Moderately relevant, worth trying |
+| 🟢 P2 | <0.4 | Weak association |
 
-## 外链方式分类
+## Link Building Method Classification
 
-| 方式 | 适用平台 |
+| Method | Applicable Platform |
 |------|---------|
-| forum_post | Reddit、Discord、GameFAQs 等社区 |
-| github_pr | GitHub Awesome Lists、资源列表 |
-| wiki_edit | Wikipedia、Fandom Wiki |
-| alternatives_article | Alternatives/对比文章站 |
-| directory_submit | 目录站、产品提交页 |
-| guest_post | Dev.to、Hashnode、技术博客 |
-| email_outreach | 有联系邮箱的任意平台 |
-| social_post | Twitter、LinkedIn |
-| manual_review | 其他方式 |
+| forum_post | Reddit, Discord, GameFAQs, and other communities |
+| github_pr | GitHub Awesome Lists, resource lists |
+| wiki_edit | Wikipedia, Fandom Wiki |
+| alternatives_article | Alternatives / comparison article sites |
+| directory_submit | Directory sites, product submission pages |
+| guest_post | Dev.to, Hashnode, tech blogs |
+| email_outreach | Any platform with contact emails |
+| social_post | Twitter, LinkedIn |
+| manual_review | Other methods |
 
-## 输出格式
+## Output Format
 
 ```
-# {网站} 外链机会发现报告
+# {Website} Backlink Opportunity Discovery Report
 
-## 发现状态
-- 状态：已完成
-- 平台库：X / 300 个
-- 发现时间：时间
+## Discovery Status
+- Status: Completed
+- Platform Repository: X / 300
+- Discovery Time: Timestamp
 
-## 🔴 P0 高相关平台（X 个）
-[表格]
+## 🔴 P0 High Relevance Platforms (X)
+[Table]
 
-## 🟡 P1 中相关平台（X 个）
-[按类型分组列出]
+## 🟡 P1 Medium Relevance Platforms (X)
+[Listed grouped by type]
 
-## 🟢 P2 低相关平台（X 个）
+## 🟢 P2 Low Relevance Platforms (X)
 
-## 📊 外链方式分布
-- Forum 发帖：X 个
-- GitHub PR：X 个
-- Alternatives Outreach：X 个
-- 目录提交：X 个
-- 其他：X 个
+## 📊 Link Building Method Distribution
+- Forum posting: X
+- GitHub PR: X
+- Alternatives Outreach: X
+- Directory submission: X
+- Others: X
 
-## 🔄 下一步
-建议执行 backlink-executor 处理 P0 平台
+## 🔄 Next Steps
+Recommend executing backlink-executor to process P0 platforms
 ```
 
-## 注意事项
+## Notes
 
-- **前台执行** — 用 web_search 直接跑，不用 sessions_spawn（Playwright 会被搜索引擆拦截）
-- **思路要宽** — 游戏、教育、工具、社区、博客、GitHub、Wiki 都是外链来源
-- **不要笃定"到顶了"** — 相关平台数量往往比第一眼预估的多很多
-- **每个 URL 独立任务** — 不同 URL 互不干扰
-- **目标 300 个平台** — 达到后自动停止
-- **只发现不执行** — 执行放 backlink-executor
-- **长期积累** — 数据库不覆盖，持续追加
+- **Foreground Execution** — Run directly with web_search, do not use sessions_spawn (Playwright gets blocked by search engines)
+- **Broad Thinking** — Games, education, tools, communities, blogs, GitHub, and Wiki are all backlink sources
+- **Do not assume "reached the cap"** — The number of relevant platforms is often much higher than initial estimations
+- **Independent Task per URL** — Different URLs do not interfere with each other
+- **Target 300 Platforms** — Automatically stop upon reaching target
+- **Discovery Only, No Execution** — Execution is left to backlink-executor
+- **Long-term Accumulation** — Database is appended to without overwriting

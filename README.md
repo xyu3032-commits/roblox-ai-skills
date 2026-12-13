@@ -4,7 +4,7 @@
 
 **A fully categorized collection of AI skills for Roblox game development**
 
-516 skills · 25 categories · Click a category to jump, click a name to read the full skill
+528 skills · 25 categories · Click a category to jump, click a name to read the full skill
 
 **[📥 How to import into Claude / ChatGPT / Codex / other AI](INSTALL.md)**
 
@@ -247,7 +247,7 @@
 
 <a id="npc-ai"></a>
 
-## 🤖 NPC & AI (9)
+## 🤖 NPC & AI (11)
 
 | Skill | Purpose | Source |
 |---|---|---|
@@ -260,6 +260,8 @@
 | [rodesignerai-roblox-bots-npcs](external/categories/npc-ai/rodesignerai-roblox-bots-npcs/SKILL.md) | Use when a Roblox game needs NPCs, enemies, allies | RoDesignerAI |
 | [rodesignerai-roblox-character-design](external/categories/npc-ai/rodesignerai-roblox-character-design/SKILL.md) | Use when designing how characters, creatures, enem | RoDesignerAI |
 | [tabooharmony-roblox-npc-ai](external/categories/npc-ai/tabooharmony-roblox-npc-ai/SKILL.md) | Use when building, fixing or reviewing Roblox NPCs | TabooHarmony |
+| [roblox-npc-patrol-aggro](external/categories/npc-ai/roblox-npc-patrol-aggro/SKILL.md) | NPC patrol & aggro: perception, threat tables, leashing, horror fairness | Original |
+| [roblox-npc-pathfinding-crowds](external/categories/npc-ai/roblox-npc-pathfinding-crowds/SKILL.md) | NPC pathfinding at scale: PathfindingService budgets, crowd separation, steering | Original |
 
 <a id="character"></a>
 
@@ -439,17 +441,19 @@
 
 <a id="input-camera"></a>
 
-## 🕹️ Input & Camera (3)
+## 🕹️ Input & Camera (5)
 
 | Skill | Purpose | Source |
 |---|---|---|
 | [jashanmaan28-roblox-camera](external/categories/input-camera/jashanmaan28-roblox-camera/SKILL.md) | Roblox camera: default camera settings, Scriptable cameras, CFrame math, screen  | JashanMaan28 |
 | [jashanmaan28-roblox-input](external/categories/input-camera/jashanmaan28-roblox-input/SKILL.md) | Roblox input: Input Action System, ContextActionService, UserInputService, touch | JashanMaan28 |
 | [roblox-first-person](external/categories/input-camera/roblox-first-person/SKILL.md) | Implement or review a Roblox first-person camera, bodycam look, viewmodels, hand | hh7267695-hash |
+| [roblox-fps-gunfeel-camera](external/categories/input-camera/roblox-fps-gunfeel-camera/SKILL.md) | FPS gun feel: recoil, ADS, FOV kick, viewmodel sway, camera shake limits | Original |
+| [roblox-mobile-touch-controls](external/categories/input-camera/roblox-mobile-touch-controls/SKILL.md) | Mobile touch controls: joystick, ContextActionService, safe areas, thumb zones | Original |
 
 <a id="physics-vehicles"></a>
 
-## 🚗 Physics & Vehicles (5)
+## 🚗 Physics & Vehicles (7)
 
 | Skill | Purpose | Source |
 |---|---|---|
@@ -458,10 +462,12 @@
 | [roblox-racing](external/categories/physics-vehicles/roblox-racing/SKILL.md) | Design Roblox racing rules, track flow, checkpoint validation, vehicle classes,  | hh7267695-hash |
 | [roblox-ragdoll](external/categories/physics-vehicles/roblox-ragdoll/SKILL.md) | Ragdoll physics and procedural hit reactions for Roblox characters (R15, R6 and  | ridhotamma |
 | [roblox-vehicles](external/categories/physics-vehicles/roblox-vehicles/SKILL.md) | Build Roblox vehicles that handle like real ones and play like GTA - cars, karts | ridhotamma |
+| [roblox-vehicle-handling](external/categories/physics-vehicles/roblox-vehicle-handling/SKILL.md) | Vehicle chassis tuning: constraints, suspension, grip vs drift, center of mass | Original |
+| [roblox-physics-ownership](external/categories/physics-vehicles/roblox-physics-ownership/SKILL.md) | Physics assemblies & network ownership: jitter, flinging, collision groups | Original |
 
 <a id="genre"></a>
 
-## 🎲 Genre Specialties (5)
+## 🎲 Genre Specialties (7)
 
 | Skill | Purpose | Source |
 |---|---|---|
@@ -470,10 +476,12 @@
 | [roblox-horror-director](external/categories/genre/roblox-horror-director/SKILL.md) | Define the server-side pacing and client presentation contract for dynamic Roblo | hh7267695-hash |
 | [roblox-simulator-economy](external/categories/genre/roblox-simulator-economy/SKILL.md) | Use when designing, balancing or implementing the economy of a Roblox simulator, | 2328312928-commits |
 | [roblox-tycoon](external/categories/genre/roblox-tycoon/SKILL.md) | Build, review, reskin or tune Roblox tycoon games that are fun, bring players ba | jj-171717 |
+| [roblox-tower-defense](external/categories/genre/roblox-tower-defense/SKILL.md) | Tower defense: waves, pathing, targeting modes, upgrade trees, pooling | Original |
+| [roblox-obby-design](external/categories/genre/roblox-obby-design/SKILL.md) | Obby design: difficulty curve, checkpoints, skip monetization, anti-cheat | Original |
 
 <a id="economy"></a>
 
-## 📈 Economy & Balancing (4)
+## 📈 Economy & Balancing (6)
 
 | Skill | Purpose | Source |
 |---|---|---|
@@ -481,6 +489,8 @@
 | [roblox-economy](external/categories/economy/roblox-economy/SKILL.md) | Design and build a Roblox game's economy from the developer's own vision — curre | mvvthw |
 | [roblox-game-balance](external/categories/economy/roblox-game-balance/SKILL.md) | Design, model, simulate, audit, and tune Roblox combat balance, progression curv | emiliancristea |
 | [roblox-tycoon-economy](external/categories/economy/roblox-tycoon-economy/SKILL.md) | Tycoon idle economy: offline earnings / cost curves / anti-farm | Original |
+| [roblox-balance-spreadsheet](external/categories/economy/roblox-balance-spreadsheet/SKILL.md) | Balance spreadsheets: DPS/TTK curves, upgrade cost growth, pacing anchors | Original |
+| [roblox-live-economy-sinks](external/categories/economy/roblox-live-economy-sinks/SKILL.md) | Live economy health: faucets/sinks, inflation telemetry, fixing without wipes | Original |
 
 <a id="data"></a>
 
@@ -615,7 +625,7 @@
 
 <a id="store-art"></a>
 
-## 🖼️ Store Art & Icons (5)
+## 🖼️ Store Art & Icons (7)
 
 | Skill | Purpose | Source |
 |---|---|---|
@@ -624,6 +634,8 @@
 | [logo-sign](external/categories/store-art/logo-sign/SKILL.md) | Put the game logo from the user's Kitpop pack on a sign in their Roblox place (a | diaboyy |
 | [roblox-icon-design](external/categories/store-art/roblox-icon-design/SKILL.md) | Design and produce consistent Roblox game icon families, including abilities, cu | hh7267695-hash |
 | [roblox-image-generation](external/categories/store-art/roblox-image-generation/SKILL.md) | Plan, prompt, generate or edit 2D images for Roblox games, such as concept art,  | hh7267695-hash |
+| [roblox-thumbnail-composition](external/categories/store-art/roblox-thumbnail-composition/SKILL.md) | Thumbnail/icon composition for CTR at small feed sizes | Original |
+| [roblox-icon-ab-testing](external/categories/store-art/roblox-icon-ab-testing/SKILL.md) | Icon A/B testing with Creator Hub analytics: CTR, sample size, one variable | Original |
 
 <a id="publishing"></a>
 

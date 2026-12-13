@@ -1,26 +1,28 @@
 ---
 name: plugin-architect
-description: 构建 AI Skills/Plugins 的标准方法论 (Based on Anthropic Standard)
+description: Standard methodology for building AI Skills/Plugins (Based on Anthropic Standard)
 metadata:
   version: "1.0"
 ---
 
+> Translated from the original Chinese (MIT, kennyzir).
+
 # 🏗️ Plugin Architect Protocol
 
-本 Skill 定义了本项目构建 **AI Plugins** 的唯一标准。所有 Skill 的创建与修改必须遵循此方法论。
+This Skill defines the sole standard for building **AI Plugins** in this project. All Skill creation and modification must follow this methodology.
 
 ## When This Skill Applies
-*   当用户要求"创建一个新 Skill"时。
-*   当需要重构现有 Skills 以符合标准时。
-*   当需要为 Skill 添加外部工具 (MCP) 或快捷指令 (Slash Commands) 时。
+*   When the user asks to "create a new Skill".
+*   When existing Skills need to be refactored to meet standards.
+*   When external tools (MCP) or shortcut commands (Slash Commands) need to be added to a Skill.
 
 ## Instructions
 
-一个完整的 **Plugin (Skill System)** 由四个核心组件构成。
+A complete **Plugin (Skill System)** consists of four core components.
 
 ### 1. The Identity (`plugin.json`)
-插件的身份证。定义插件在系统中的唯一标识。
-*   **Location**: `.agent/.claude-plugin/plugin.json` (Global) 或 `skill-name/plugin.json` (Local)
+The ID card of the plugin. Defines the unique identifier of the plugin in the system.
+*   **Location**: `.agent/.claude-plugin/plugin.json` (Global) or `skill-name/plugin.json` (Local)
 *   **Schema**:
     ```json
     {
@@ -33,19 +35,19 @@ metadata:
     ```
 
 ### 2. The Logic (`SKILL.md`)
-AI 的思维链。必须包含明确的触发条件 (Trigger) 和结构化指令。
+The chain of thought for the AI. Must include explicit triggers (Contextual Triggers) and structured instructions.
 
 *   **Location**: `.agent/skills/<skill-name>/SKILL.md`
 *   **Frontmatter**: Must include `name` and `description`.
 *   **Mandatory Sections**:
-    1.  `## When This Skill Applies`: 明确的触发条件 (Contextual Triggers)。
+    1.  `## When This Skill Applies`: Explicit contextual triggers.
         *   *Good*: "When the user asks to analyze SEO metadata."
         *   *Bad*: "Use this for SEO."
-    2.  `## Instructions`: 具体的操作步骤、原则或代码规范。
-    3.  `## Actions` (Optional): 可用的工具或脚本引用。
+    2.  `## Instructions`: Specific operational steps, principles, or code specifications.
+    3.  `## Actions` (Optional): References to available tools or scripts.
 
 ### 3. The Interface (`commands/`)
-用户的快捷入口。定义以 `/` 开头的显式调用指令。
+The user's quick entry point. Defines explicit invocation commands starting with `/`.
 
 *   **Location**: `.agent/commands/<command-name>.md`
 *   **Format**:
@@ -64,18 +66,18 @@ AI 的思维链。必须包含明确的触发条件 (Trigger) 和结构化指令
     ```
 
 ### 4. The Tooling (`.mcp.json`)
-外部能力的延伸。通过 Model Context Protocol 连接真实世界。
+Extension of external capabilities. Connects to the real world via the Model Context Protocol.
 
 *   **Location**: `.agent/.mcp.json`
-*   **Usage**: 如果 Skill 需要执行复杂脚本 (e.g., Python Script, Database Query)，需在此注册 MCP Server。
+*   **Usage**: If the Skill needs to execute complex scripts (e.g., Python Script, Database Query), an MCP Server must be registered here.
 
 ---
 
 ## Workflow: How to Build a New Skill
 
-1.  **Define Intent**: 是"思维模式" (Thinking) 还是"具体操作" (Action)?
-    *   *Thinking* -> 重点编写 `SKILL.md` 的 Instructions。
-    *   *Action* -> 重点编写 `commands/` 和 `scripts/`。
+1.  **Define Intent**: Is it a "thinking pattern" (Thinking) or a "specific operation" (Action)?
+    *   *Thinking* -> Focus on writing the Instructions in `SKILL.md`.
+    *   *Action* -> Focus on writing `commands/` and `scripts/`.
 
 2.  **Create Directory**: `mkdir .agent/skills/<skill-name>`
 

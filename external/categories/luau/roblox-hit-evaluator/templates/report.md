@@ -1,68 +1,68 @@
-# {{GAME_NAME}}｜Roblox 爆款潜力评估
+# {{GAME_NAME}} | Roblox Hit Potential Assessment
 
-研究截止：{{UTC_CUTOFF}}｜模型：qilu-hit-v0.1｜阶段：{{STAGE}}
+Research Cutoff: {{UTC_CUTOFF}} | Model: qilu-hit-v0.1 | Stage: {{STAGE}}
 
-## 判断
+## Judgment
 
-**{{一句人能采取动作的结论，而不是“综合来看有潜力”}}**
+**{{One actionable human conclusion, rather than "overall shows potential"}}**
 
-潜力分：{{score或“暂无可比总分”}}；已观察部分：{{observed_subscore}}；证据覆盖：{{coverage}}。
-缺失界限：{{score_bounds}}（未知项带来的理论界限，不是概率区间）。
-采集状态：{{COMPLETE_WITHIN_DECLARED_SCOPE或PARTIAL}}；研究状态：{{STATUS}}。
+Potential Score: {{score or "No comparable total score yet"}}; Observed Subscore: {{observed_subscore}}; Evidence Coverage: {{coverage}}.
+Score Bounds: {{score_bounds}} (Theoretical bounds introduced by unknown items, not a probability interval).
+Collection Status: {{COMPLETE_WITHIN_DECLARED_SCOPE or PARTIAL}}; Research Status: {{STATUS}}.
 
-最大支持：{{最有分量的事实+证据ID/来源链接+日期}}。
-最大不确定性：{{什么不知道，为什么会影响判断}}。
+Strongest Support: {{Most impactful fact + Evidence ID / Source link + Date}}.
+Biggest Uncertainty: {{What is unknown and why it impacts the judgment}}.
 
-## 游戏身份与市场阶段
+## Game Identity and Market Stage
 
-官方链接/Universe/Place/开发者；创建时间和正式开放时间分开。当前CCU与日常基线分开。成熟游戏明确不是提前发现。
+Official Link / Universe / Place / Developer; creation time and official launch time separated. Current CCU separated from baseline CCU. Mature games explicitly noted as not early discovery.
 
-## 五组数据
+## Five Data Groups
 
-| 维度 | 原始指标与数值 | 窗口与样本 | 分数/覆盖 | 支持与反证 | 证据 |
+| Dimension | Raw Metric & Value | Window & Sample | Score / Coverage | Support & Counter-evidence | Evidence |
 |---|---|---|---|---|---|
-| G 增长 | | | | | |
-| C 玩法与内容 | | | | | |
-| D 决策与参与 | | | | | |
-| V 传播 | | | | | |
-| U 更新 | | | | | |
+| G Growth | | | | | |
+| C Gameplay & Content | | | | | |
+| D Decision & Engagement | | | | | |
+| V Virality | | | | | |
+| U Updates | | | | | |
 
-不要只贴总分。缺失项直接写UNKNOWN和原因，不留空暗示通过。
+Do not output only the total score. Write UNKNOWN and the reason directly for missing items; do not leave blank to imply passing.
 
-## 玩家为什么可能继续玩
+## Why Players Might Keep Playing
 
-用实际观察串起来：动作→反馈→下一目标；至少一个视频/实机位置。区分开发者宣称、实际观察和Agent推断。
+Chain together actual observations: Action -> Feedback -> Next Target; at least one video / gameplay timestamp location. Distinguish developer claims, actual observations, and Agent inferences.
 
-## 有哪些相反解释
+## What Alternative Explanations Exist
 
-是否事件尖峰、小基数、推广、单主播、时区、数据截断？没有证据不指控作弊。给最重要判断的失效条件。
+Is it an event spike, small baseline, paid promotion, single streamer, time zone difference, or data truncation? Do not accuse cheating without evidence. Provide invalidation conditions for key judgments.
 
-## 本轮采集与缺口
+## Collection Executed and Gaps
 
-| 来源族 | 实际查询/端点/材料 | 状态 | 取到了什么 | 失败/替代尝试 |
+| Source Family | Actual Query / Endpoint / Material | Status | What Was Obtained | Failed / Alternative Attempts |
 |---|---|---|---|---|
-| 官方身份/数据 | | | | |
-| 历史增长 | | | | |
-| 玩法 | | | | |
-| 更新 | | | | |
-| 视频传播 | | | | |
-| 社区行为 | | | | |
+| Official Identity / Data | | | | |
+| Historical Growth | | | | |
+| Gameplay | | | | |
+| Updates | | | | |
+| Video Virality | | | | |
+| Community Behavior | | | | |
 
-## 冻结的后续验证
+## Frozen Subsequent Verification
 
-主标签是持续起量，不等于十万级爆款。写明确切30日窗口、基线、目标日中位CCU、连续天数、规模标签和采样要求。当前预测：{{POSITIVE/NEGATIVE/ABSTAIN}}，不是概率。
+Primary label is sustained growth, which does not equal a 100k-level hit. State the exact 30-day window, baseline, target daily median CCU, consecutive days, scale label, and sampling requirements. Current prediction: {{POSITIVE/NEGATIVE/ABSTAIN}}, not a probability.
 
-{{原预测路径、hash、此时尚未到期；复查报告才写实际是否达到}}
+{{Original prediction path, hash, not yet expired; actual outcome whether reached goes in review report only}}
 
-## 下一步
+## Next Steps
 
-只给一个最值得做的验证动作，注明观察字段和会改变结论的条件。
-没有调用调度工具，不得写“已安排明天复查”。没有额外授权，不自动建站/买域名。
+Provide only the single most worthwhile verification action, specifying observed fields and conditions that would change the conclusion.
+Unless scheduling tools were invoked, do not write "scheduled for review tomorrow". Without additional authorization, do not automatically build sites or purchase domain names.
 
-## SEO应用（仅请求时保留）
+## SEO Application (Retain only when requested)
 
-单独写真实需求、现有供给、可交付价值和是否值得测试，不回写爆款分。没有关键词素材不让AI凑数。
+Document actual demand, existing supply, deliverable value, and whether testing is worthwhile separately; do not feed back into the hit score. Do not force AI filler without keyword material.
 
-## 说明
+## Disclaimer
 
-本报告是公开证据支持的研究优先级判断。阈值与权重为v0.1启发式规则，未做样本外概率校准；数据缺失和范围限制已列出。
+This report represents a research priority judgment supported by public evidence. Thresholds and weights are v0.1 heuristic rules, without out-of-sample probability calibration; missing data and scope limitations are listed.

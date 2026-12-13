@@ -1,10 +1,10 @@
 # YouTube Game Scout
 
-通过 CDP 自动化抓取 YouTube 订阅频道，识别新游戏发现信号。
+Automate YouTube subscription channel scraping via CDP to identify new game discovery signals.
 
-## 快速开始
+## Quick Start
 
-### 1. 启动 Chrome 远程调试
+### 1. Launch Chrome Remote Debugging
 
 ```bash
 # macOS
@@ -17,48 +17,48 @@ chrome.exe --remote-debugging-port=18800
 google-chrome --remote-debugging-port=18800
 ```
 
-### 2. 安装依赖
+### 2. Install Dependencies
 
 ```bash
 npm install -g ws
 ```
 
-### 3. 运行抓取
+### 3. Run Scraping
 
 ```bash
 NODE_PATH=$HOME/.npm-global/lib/node_modules \
   node scripts/cdp_game_scout.js
 ```
 
-### 4. 分析结果
+### 4. Analyze Results
 
 ```bash
 python3 scripts/analyze_game_discovery.py
 ```
 
-## 目录结构
+## Directory Structure
 
 ```
 youtube-game-scout/
-├── SKILL.md           # 技能说明文档
-├── README.md          # 本文件
+├── SKILL.md           # Skill documentation
+├── README.md          # This file
 └── scripts/
-    ├── cdp_game_scout.js      # CDP 抓取脚本
-    └── analyze_game_discovery.py  # 信号分析器
+    ├── cdp_game_scout.js      # CDP scraping script
+    └── analyze_game_discovery.py  # Signal analyzer
 ```
 
-## 信号评分
+## Signal Scoring
 
-目标：挖掘热门的又热又新的游戏，进行 SEO 流量站套利。
+Goal: Mine trending hot and new games for SEO traffic arbitrage.
 
-| 分数 | 类型 | 说明 |
+| Score | Type | Description |
 |------|------|------|
-| 15-20 | 高确定性 | 新发布 + 强信号 |
-| 8-14 | 中确定性 | 上升期 / 跟随内容 |
-| 0-7 | 低确定性 | 老游戏 / 弱信号 |
+| 15-20 | High Certainty | New release + strong signal |
+| 8-14 | Medium Certainty | Rising phase / follower content |
+| 0-7 | Low Certainty | Old game / weak signal |
 
-## 适用场景
+## Applicable Scenarios
 
-- YouTube 订阅频道批量分析
-- 游戏发现 SEO 内容调研
-- Roblox/Steam/itch.io 新游戏监控
+- YouTube subscription channel batch analysis
+- Game discovery SEO content research
+- Roblox/Steam/itch.io new game monitoring

@@ -1,117 +1,117 @@
-# Survive Zombie Arena — 建站执行参考
+# Survive Zombie Arena — Site Launch Execution Reference
 
-## 项目信息
+## Project Information
 ```
-游戏: Survive Zombie Arena
-开发商: Nectarforge Studios
+Game: Survive Zombie Arena
+Developer: Nectarforge Studios
 Game ID: 114204398207377
-上线: 2025-12-13
-访问量: 170.8M visits
-域名: {site-domain}.net
-临时 CF Pages: https://a1121481.{project-name}.pages.dev
+Release Date: 2025-12-13
+Visits: 170.8M visits
+Domain: {site-domain}.net
+Temporary CF Pages: https://a1121481.{project-name}.pages.dev
 ```
 
-## 关键词研究结论（Step 1）
+## Keyword Research Findings (Step 1)
 
-### 高需求关键词
-| 关键词 | 竞争度 | 优先级 |
+### High-Demand Keywords
+| Keyword | Competition | Priority |
 |--------|--------|--------|
-| survive zombie arena codes | 高 | P0 |
-| survive zombie arena tier list | 中 | P0 |
-| survive zombie arena best class | 中 | P0 |
-| survive zombie arena beginner guide | 低 | P0 |
-| survive zombie arena weapons | 低 | P1 |
-| survive zombie arena wave guide | 低 | P1 |
-| survive zombie arena loadout | 低 | P1 |
-| survive zombie arena necromancer | 低 | P1 |
-| survive zombie arena credits | 低 | P1 |
+| survive zombie arena codes | High | P0 |
+| survive zombie arena tier list | Medium | P0 |
+| survive zombie arena best class | Medium | P0 |
+| survive zombie arena beginner guide | Low | P0 |
+| survive zombie arena weapons | Low | P1 |
+| survive zombie arena wave guide | Low | P1 |
+| survive zombie arena loadout | Low | P1 |
+| survive zombie arena necromancer | Low | P1 |
+| survive zombie arena credits | Low | P1 |
 
-### 竞品分析
-| 竞品 | URL | 弱点 |
+### Competitor Analysis
+| Competitor | URL | Weakness |
 |------|-----|------|
-| {site-domain}.com (wiki) | {site-domain}.com | 有首页但无结构化攻略 |
-| IGN Wiki | ign.com/survive-zombie-arena-roblox | 只有 codes |
-| games.gg | games.gg/roblox/guides | 无专属 codes 页 |
-| ProGameGuides | progameguides.com | 无武器库 |
+| {site-domain}.com (wiki) | {site-domain}.com | Has home page but lacks structured guides |
+| IGN Wiki | ign.com/survive-zombie-arena-roblox | Only has codes |
+| games.gg | games.gg/roblox/guides | No dedicated codes page |
+| ProGameGuides | progameguides.com | No armory/weaponry |
 
-## 路由架构（Hub + Spoke）
+## Route Architecture (Hub + Spoke)
 ```
-/                           主页
-/codes                      Codes 列表 ✅
-/classes                    职业总览 ✅
-/classes/[slug]             职业详情 ×9 ✅
-/tier-list                  排行榜 ✅
-/weapons                    武器表 ✅
-/wave-guide                 波浪攻略 ✅
-/loadouts                   Build 推荐 ✅
-/credits-guide              Credits 路线 ✅
-/beginner-guide             新手指南 ✅
-/updates                    版本动态 ✅
-/about                      关于页 ✅
-/terms                      服务条款 ✅
-/privacy-policy             隐私政策 ✅
+/                           Home page
+/codes                      Codes List ✅
+/classes                    Class Overview ✅
+/classes/[slug]             Class Detail ×9 ✅
+/tier-list                  Tier List ✅
+/weapons                    Weapon List ✅
+/wave-guide                 Wave Guide ✅
+/loadouts                   Build Recommendations ✅
+/credits-guide              Credits Route ✅
+/beginner-guide             Beginner Guide ✅
+/updates                    Version Updates ✅
+/about                      About Page ✅
+/terms                      Terms of Service ✅
+/privacy-policy             Privacy Policy ✅
 /sitemap.xml                ✅
 /robots.txt                 ✅
 /not-found.tsx              404 ✅
 ```
 
-## 技术栈
+## Tech Stack
 - Next.js 15 App Router + `output: 'export'`
 - Tailwind CSS v4 (`@tailwindcss/postcss`)
 - TypeScript
 - Cloudflare Pages (`wrangler pages deploy`)
-- 项目路径: `<project-root>`
+- Project path: `<project-root>`
 
-## 关键陷阱（遇到过的）
+## Key Pitfalls (Encountered)
 
-### 1. `yield` 是 JS 保留字
-data.ts 里对象属性不能用 `yield`，会报 `Expected '</', got 'yield'`。用 `amount` 代替。
+### 1. `yield` is a JS reserved word
+In `data.ts`, object properties cannot use `yield`, which throws `Expected '</', got 'yield'`. Use `amount` instead.
 
-### 2. sitemap.ts 缺 `export const dynamic = 'force-static'`
-Next.js App Router + `output: export` 模式，sitemap 和 robots 路由必须有此 export，否则 build 失败。
+### 2. `sitemap.ts` missing `export const dynamic = 'force-static'`
+In Next.js App Router + `output: export` mode, sitemap and robots routes must have this export, otherwise build fails.
 
-### 3. robots.txt 不能用 `robots.ts`（App Router）
-App Router 的 `robots.ts` 在 `output: export` 模式下需要额外配置。直接放 `public/robots.txt` 更简单。
+### 3. `robots.txt` cannot use `robots.ts` (App Router)
+App Router's `robots.ts` requires extra configuration under `output: export` mode. Placing directly in `public/robots.txt` is simpler.
 
-### 4. Tailwind v4 需要 `@tailwindcss/postcss`
-`postcss.config.mjs` 必须用 `@tailwindcss/postcss`（不是 `tailwindcss/postcss`），package.json 也要对应加 `@tailwindcss/postcss: ^4.0.0`。
+### 4. Tailwind v4 requires `@tailwindcss/postcss`
+`postcss.config.mjs` must use `@tailwindcss/postcss` (not `tailwindcss/postcss`), and `package.json` must correspondingly add `@tailwindcss/postcss: ^4.0.0`.
 
-### 5. 404 页面文件名必须是 `not-found.tsx`
-不是 `404.tsx`。Next.js App Router 用 `not-found.tsx` 处理 404。
+### 5. 404 page filename must be `not-found.tsx`
+Not `404.tsx`. Next.js App Router uses `not-found.tsx` to handle 404.
 
-## 部署命令
+## Deployment Commands
 ```bash
 cd <project-root>
 
-# 首次创建 Cloudflare Pages 项目
+# Create Cloudflare Pages project for the first time
 npx wrangler pages project create {project-name} --production-branch=main
 
-# 部署（每次更新）
+# Deploy (on every update)
 npx wrangler pages deploy out/ --project-name={project-name}
 
-# 域名绑定（需要 Cloudflare Dashboard 手动操作）
-# Pages → {project-name} → Custom domains → 添加 {site-domain}.net
-# CNAME 指向: a1121481.{project-name}.pages.dev
+# Custom domain binding (requires manual operation in Cloudflare Dashboard)
+# Pages → {project-name} → Custom domains → Add {site-domain}.net
+# CNAME points to: a1121481.{project-name}.pages.dev
 ```
 
-## 验证命令
+## Verification Commands
 ```bash
-# 所有页面 HTTP 200
+# All pages return HTTP 200
 for page in codes tier-list classes weapons wave-guide loadouts credits-guide beginner-guide updates about terms privacy-policy; do
   echo -n "$page: "; curl -s -o /dev/null -w "%{http_code}" "https://a1121481.{project-name}.pages.dev/$page"
 done
 
-# sitemap 包含所有页面
+# sitemap contains all pages
 curl -s https://a1121481.{project-name}.pages.dev/sitemap.xml | grep -o '<loc>[^<]*</loc>' | wc -l
-# 应输出 26+
+# Should output 26+
 ```
 
-## Sitemap 内容（26 页）
-- 13 个静态路由
-- 9 个职业详情页（`/classes/[slug]`）
-- 4 个武器详情页（`/weapons/[slug]`）— 注：本次未实现 weapons/[slug]，可直接访问 `/weapons` 总览页
+## Sitemap Content (26 pages)
+- 13 static routes
+- 9 class detail pages (`/classes/[slug]`)
+- 4 weapon detail pages (`/weapons/[slug]`) — Note: `weapons/[slug]` was not implemented this time, direct access available via `/weapons` overview page
 
-## data.ts 结构
+## data.ts Structure
 ```ts
 export const GAME_CONFIG = { seo, stats, links }
 export const ACTIVE_CODES = [{ code, reward, source, reliability }]
@@ -122,7 +122,7 @@ export const WAVE_STRATEGY = { early, mid, late }
 export const LOADOUTS = [{ slug, name, description, class, weapons, upgrades, creditsGoal, tier }]
 ```
 
-## Footer 导航模板
+## Footer Navigation Template
 ```tsx
 <Link href="/about">About</Link>
 <Link href="/terms">Terms</Link>

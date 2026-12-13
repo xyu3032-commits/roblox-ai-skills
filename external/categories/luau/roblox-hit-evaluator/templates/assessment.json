@@ -16,7 +16,7 @@
     "ccu_g7": {
       "status": "not_collected",
       "value": null,
-      "reason": "尚未执行本项采集；Agent必须更新。",
+      "reason": "Collection not yet executed for this metric; Agent must update.",
       "evidence_ids": [],
       "method": null,
       "window_start": null,
@@ -25,7 +25,7 @@
     "ccu_floor_g7": {
       "status": "not_collected",
       "value": null,
-      "reason": "尚未执行本项采集；Agent必须更新。",
+      "reason": "Collection not yet executed for this metric; Agent must update.",
       "evidence_ids": [],
       "method": null,
       "window_start": null,
@@ -34,7 +34,7 @@
     "visits_accel7": {
       "status": "not_collected",
       "value": null,
-      "reason": "尚未执行本项采集；Agent必须更新。",
+      "reason": "Collection not yet executed for this metric; Agent must update.",
       "evidence_ids": [],
       "method": null,
       "window_start": null,
@@ -43,7 +43,7 @@
     "favorites_accel7": {
       "status": "not_collected",
       "value": null,
-      "reason": "尚未执行本项采集；Agent必须更新。",
+      "reason": "Collection not yet executed for this metric; Agent must update.",
       "evidence_ids": [],
       "method": null,
       "window_start": null,
@@ -52,7 +52,7 @@
     "core_loop": {
       "status": "not_collected",
       "value": null,
-      "reason": "尚未执行本项采集；Agent必须更新。",
+      "reason": "Collection not yet executed for this metric; Agent must update.",
       "evidence_ids": [],
       "method": null,
       "window_start": null,
@@ -61,7 +61,7 @@
     "replay_depth": {
       "status": "not_collected",
       "value": null,
-      "reason": "尚未执行本项采集；Agent必须更新。",
+      "reason": "Collection not yet executed for this metric; Agent must update.",
       "evidence_ids": [],
       "method": null,
       "window_start": null,
@@ -70,7 +70,7 @@
     "design_difference": {
       "status": "not_collected",
       "value": null,
-      "reason": "尚未执行本项采集；Agent必须更新。",
+      "reason": "Collection not yet executed for this metric; Agent must update.",
       "evidence_ids": [],
       "method": null,
       "window_start": null,
@@ -79,7 +79,7 @@
     "decision_depth": {
       "status": "not_collected",
       "value": null,
-      "reason": "尚未执行本项采集；Agent必须更新。",
+      "reason": "Collection not yet executed for this metric; Agent must update.",
       "evidence_ids": [],
       "method": null,
       "window_start": null,
@@ -88,7 +88,7 @@
     "community_participation": {
       "status": "not_collected",
       "value": null,
-      "reason": "尚未执行本项采集；Agent必须更新。",
+      "reason": "Collection not yet executed for this metric; Agent must update.",
       "evidence_ids": [],
       "method": null,
       "window_start": null,
@@ -97,7 +97,7 @@
     "yt_creators7": {
       "status": "not_collected",
       "value": null,
-      "reason": "尚未执行本项采集；Agent必须更新。",
+      "reason": "Collection not yet executed for this metric; Agent must update.",
       "evidence_ids": [],
       "method": null,
       "window_start": null,
@@ -106,7 +106,7 @@
     "yt_videos_g7": {
       "status": "not_collected",
       "value": null,
-      "reason": "尚未执行本项采集；Agent必须更新。",
+      "reason": "Collection not yet executed for this metric; Agent must update.",
       "evidence_ids": [],
       "method": null,
       "window_start": null,
@@ -115,7 +115,7 @@
     "yt_velocity_ratio": {
       "status": "not_collected",
       "value": null,
-      "reason": "尚未执行本项采集；Agent必须更新。",
+      "reason": "Collection not yet executed for this metric; Agent must update.",
       "evidence_ids": [],
       "method": null,
       "window_start": null,
@@ -124,7 +124,7 @@
     "shareable_moments": {
       "status": "not_collected",
       "value": null,
-      "reason": "尚未执行本项采集；Agent必须更新。",
+      "reason": "Collection not yet executed for this metric; Agent must update.",
       "evidence_ids": [],
       "method": null,
       "window_start": null,
@@ -133,7 +133,7 @@
     "content_updates14": {
       "status": "not_collected",
       "value": null,
-      "reason": "尚未执行本项采集；Agent必须更新。",
+      "reason": "Collection not yet executed for this metric; Agent must update.",
       "evidence_ids": [],
       "method": null,
       "window_start": null,
@@ -142,7 +142,7 @@
     "post_update_baseline": {
       "status": "not_collected",
       "value": null,
-      "reason": "尚未执行本项采集；Agent必须更新。",
+      "reason": "Collection not yet executed for this metric; Agent must update.",
       "evidence_ids": [],
       "method": null,
       "window_start": null,
@@ -163,32 +163,32 @@
     {
       "family": "roblox_identity",
       "status": "not_attempted",
-      "detail": "Agent必须实际尝试并替换本项记录。"
+      "detail": "Agent must actually attempt and replace this record."
     },
     {
       "family": "roblox_history",
       "status": "not_attempted",
-      "detail": "Agent必须实际尝试并替换本项记录。"
+      "detail": "Agent must actually attempt and replace this record."
     },
     {
       "family": "gameplay",
       "status": "not_attempted",
-      "detail": "Agent必须实际尝试并替换本项记录。"
+      "detail": "Agent must actually attempt and replace this record."
     },
     {
       "family": "updates",
       "status": "not_attempted",
-      "detail": "Agent必须实际尝试并替换本项记录。"
+      "detail": "Agent must actually attempt and replace this record."
     },
     {
       "family": "youtube",
       "status": "not_attempted",
-      "detail": "Agent必须实际尝试并替换本项记录。"
+      "detail": "Agent must actually attempt and replace this record."
     },
     {
       "family": "community",
       "status": "not_attempted",
-      "detail": "Agent必须实际尝试并替换本项记录。"
+      "detail": "Agent must actually attempt and replace this record."
     }
   ],
   "seo_assessment": {

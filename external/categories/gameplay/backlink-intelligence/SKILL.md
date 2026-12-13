@@ -1,133 +1,135 @@
 ---
 name: backlink-intelligence
 description: |
-  AI/Tools目录外链情报收集与评估。当需要为项目寻找外链机会时使用，包括：
-  (1) 搜索免费AI工具目录、SaaS目录、创业目录
-  (2) 批量评估目标站点的收费/登录/审核要求
-  (3) 记录外链提交结果到memory文件
-  (4) 生成待提交清单
-  触发场景：用户要求"提交外链"、"找目录"、"增加曝光"、"外链情报"等
+  AI/Tools directory backlink intelligence collection and evaluation. Used when seeking backlink opportunities for projects, including:
+  (1) Search free AI tool directories, SaaS directories, startup directories
+  (2) Batch evaluate target sites' pricing/login/review requirements
+  (3) Record backlink submission results into memory file
+  (4) Generate pending submission lists
+  Trigger scenarios: User requests "submit backlinks", "find directories", "increase exposure", "backlink intelligence", etc.
 ---
+
+> Translated from the original Chinese (MIT, kennyzir).
 
 # Backlink Intelligence
 
 ## Overview
 
-自动收集和评估AI工具目录、SaaS目录等外链机会，提高外链提交效率。
+Automatically collect and evaluate backlink opportunities in AI tool directories, SaaS directories, etc., improving backlink submission efficiency.
 
 ## Workflow
 
-### Step 1: 确定目标项目信息
+### Step 1: Determine Target Project Information
 
-收集待提交的网站信息：
-- 网站URL
-- 一句话描述
-- 详细描述（可选）
-- 类别标签
-- 联系邮箱
+Collect website information to be submitted:
+- Website URL
+- One-line description
+- Detailed description (optional)
+- Category tags
+- Contact email
 
-> 如果用户未提供，使用项目默认信息或询问用户
+> If not provided by the user, use project default information or ask the user
 
-### Step 2: 搜索目录
+### Step 2: Search Directories
 
-使用以下关键词搜索（根据目标类型选择）：
+Search using the following keywords (select based on target type):
 
-**AI/Agent相关**：
+**AI/Agent Related**:
 - `AI tools directory submit free 2026`
 - `AI agent marketplace directory submit`
 - `submit your AI tool free`
 - `LLM agent tools directory`
 
-**通用SaaS/Startup**：
+**General SaaS/Startup**:
 - `SaaS tools directory submit free`
 - `free startup directories submit`
 - `submit your startup free`
 
-**游戏/工具类**：
+**Gaming/Tools**:
 - `gaming tools directory submit free`
 - `Roblox tools directory submit`
 - `developer tools directory free`
 
-**中文目录**：
-- `AI工具导航 提交`
-- `工具导航 收录`
+**Chinese Directories**:
+- `AI tools directory submission` (originally a Chinese-language query)
+- `tools directory listing` (originally a Chinese-language query)
 
-### Step 3: 评估目标
+### Step 3: Evaluate Targets
 
-使用浏览器访问submit页面，评估以下条件：
+Use browser to visit submit pages and evaluate the following conditions:
 
-| 条件 | 评估标准 |
+| Condition | Evaluation Criteria |
 |------|----------|
-| 收费？ | 看pricing页面，$0=免费，其他=收费 |
-| 登录？ | 需要注册/登录=需账号 |
-| 审核？ | 有审核期=记录时间 |
-| 表单？ | 复杂表单=效率低 |
+| Paid? | Check pricing page, $0=free, others=paid |
+| Login? | Registration/login required=account needed |
+| Review? | Review period exists=record duration |
+| Form? | Complex form=low efficiency |
 
-**判断标准**：
-- ✅ 可以提交：无收费、无需登录、表单简单
-- ⚠️ 待处理：需要账号/验证
-- ❌ 放弃：收费、需要复杂登录、上传图片
+**Judgment Criteria**:
+- ✅ Submissible: Free, no login required, simple form
+- ⚠️ Pending: Account/verification required
+- ❌ Abandon: Paid, complex login required, image upload required
 
-### Step 4: 记录结果
+### Step 4: Record Results
 
-将结果写入 `memory/[项目名]-外链记录.md`，格式：
+Write results into `memory/[ProjectName]-BacklinkRecord.md`, format:
 
 ```markdown
-# [项目名] 外链提交记录
+# [ProjectName] Backlink Submission Record
 
-## 网站信息
-- **网站**: [URL]
-- **描述**: [描述]
-- **类别**: [类别]
+## Website Information
+- **Website**: [URL]
+- **Description**: [Description]
+- **Category**: [Category]
 
-## ✅ 成功提交
-| 目录 | URL | 状态 | 备注 |
+## ✅ Successfully Submitted
+| Directory | URL | Status | Notes |
 |------|-----|------|------|
 
-## ❌ 失败/放弃
-| 目录 | 原因 | 日期 |
+## ❌ Failed/Abandoned
+| Directory | Reason | Date |
 |------|------|------|
 
-## 📊 统计
-- **成功**: X个
-- **失败**: X个
+## 📊 Statistics
+- **Successful**: X
+- **Failed**: X
 
-## 🔄 待处理
-- [待办项]
+## 🔄 Pending Items
+- [Todo items]
 ```
 
-### Step 5: 输出清单
+### Step 5: Output Checklist
 
-向用户报告：
-- 成功提交的目录数
-- 失败/放弃的目录及原因
-- 待处理事项（需要用户配合的账号等）
+Report to the user:
+- Number of successfully submitted directories
+- Failed/abandoned directories and reasons
+- Pending items (accounts needing user cooperation, etc.)
 
-## 常用目录参考
+## Common Directory Reference
 
-### 已知免费/简单
-| 目录 | URL | 备注 |
+### Known Free/Simple
+| Directory | URL | Notes |
 |------|-----|------|
-| AI Tool Hunt | https://aitoolshunt.com | 免费，需邮件 |
-| StartupInspire | https://www.startupinspire.com | 有免费选项，需注册 |
+| AI Tool Hunt | https://aitoolshunt.com | Free, email required |
+| StartupInspire | https://www.startupinspire.com | Has free option, registration required |
 
-### 已知收费
-| 目录 | 收费 | 备注 |
+### Known Paid
+| Directory | Pricing | Notes |
 |------|------|------|
-| Futurepedia | $247+ | 贵 |
-| Toolify | $99 | 中 |
-| TAAFT | $49-347 | 中 |
-| Aitoolnet | $9.9 | 便宜 |
+| Futurepedia | $247+ | Expensive |
+| Toolify | $99 | Medium |
+| TAAFT | $49-347 | Medium |
+| Aitoolnet | $9.9 | Cheap |
 
-### 已知需登录
-- BetaList (X登录)
+### Known Login Required
+- BetaList (X login)
 - 600.tools (Google/GitHub)
-- SaaSHub (域名邮箱验证)
+- SaaSHub (Domain email verification)
 
 ## Tips
 
-1. **批量测试**：先测试5-10个目录，快速判断成功概率
-2. **优先免费**：2026年大多数AI目录都收费了，免费的很少
-3. **中文目录**：竞争较少，可能更容易通过
-4. **GitHub列表**：awesome-xxx系列可以提交PR
-5. **社区发帖**：Reddit indiehackers, r/aiagents 等
+1. **Batch Testing**: Test 5-10 directories first to quickly gauge success probability
+2. **Prioritize Free**: Most AI directories charge fees in 2026; free ones are rare
+3. **Chinese Directories**: Less competition, potentially easier to pass review
+4. **GitHub Lists**: awesome-xxx series allow submitting PRs
+5. **Community Posting**: Reddit indiehackers, r/aiagents, etc.

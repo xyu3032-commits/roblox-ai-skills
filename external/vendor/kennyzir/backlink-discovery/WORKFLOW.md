@@ -1,96 +1,96 @@
-# Backlink Discovery — 执行流程
+# Backlink Discovery — Execution Workflow
 
-## 触发
+## Trigger
 
-用户说"发现 [URL] 的外链机会"或"找 [URL] 的外链平台"
+User says "discover backlink opportunities for [URL]" or "find backlink platforms for [URL]"
 
-## Step 1：解析 URL
+## Step 1: Parse URL
 
-从用户输入提取目标 URL。
+Extract target URL from user input.
 
-## Step 2：生成发现任务 Prompt
+## Step 2: Generate Discovery Task Prompt
 
-生成一个完整的发现任务 prompt，包含：
-- 目标 URL
-- 种子关键词（从 URL 实时提取）
-- 搜索指令（多轮搜索，每轮派生长尾词）
-- 输出指令（写入 platforms.json + 生成 summary.md）
+Generate a complete discovery task prompt, containing:
+- Target URL
+- Seed keywords (extracted in real-time from URL)
+- Search instructions (multi-round search, deriving long-tail words each round)
+- Output instructions (write to platforms.json + generate summary.md)
 
-## Step 3：触发发现 Agent
+## Step 3: Trigger Discovery Agent
 
 ```javascript
 sessions_spawn(
-  task: "【发现任务 prompt】",
+  task: "【Discovery task prompt】",
   runtime: "isolated",
-  cleanup: "keep"  // 保留 session，用户可查询状态
+  cleanup: "keep"  // Retain session so user can query status
 )
 ```
 
-## Step 4：立即返回
+## Step 4: Immediate Return
 
 ```
-已启动 {URL} 的外链发现任务
-- 目标：300 个平台
-- 发现中，后台运行
-- 查询结果：skills/backlink-discovery/memory/{域名}/platforms.json
-完成后自动写入 summary.md
+Started backlink discovery task for {URL}
+- Target: 300 platforms
+- Discovering, running in background
+- Query results: skills/backlink-discovery/memory/{domain}/platforms.json
+Automatically write to summary.md upon completion
 ```
 
-## Step 5：Agent 端执行（隔离 session 内部）
+## Step 5: Agent Execution (Inside Isolated Session)
 
-Agent 内部执行以下任务：
+Agent executes the following tasks internally:
 
-### 关键词提取
+### Keyword Extraction
 
-从 URL 提取种子关键词：
+Extract seed keywords from URL:
 
 ```
 https://robloxcalc.com
 → roblox, calculator, math, lua, game calculator, game, tool
 ```
 
-### 多轮搜索（使用 web_search 工具）
+### Multi-Round Search (Using web_search Tool)
 
-Round 1: 用种子关键词搜索，发现初始平台
-Round 2: 从 Round 1 结果派生新关键词，继续搜索
-Round 3+: 重复，直到 300 个平台或无新发现
+Round 1: Search using seed keywords to discover initial platforms
+Round 2: Derive new keywords from Round 1 results, continue search
+Round 3+: Repeat until 300 platforms or no new discoveries
 
-每轮至少搜索 5 个不同查询。
+Search at least 5 different queries per round.
 
-### 分类判断
+### Classification & Judgment
 
-对每个发现的平台判断：
-- 平台类型（论坛/GitHub/Wiki/Alternatives/目录等）
-- 最佳外链方式
-- 相关度分数（0-1）
+Evaluate each discovered platform:
+- Platform type (Forum / GitHub / Wiki / Alternatives / Directory, etc.)
+- Best link building method
+- Relevance score (0-1)
 
-### 写入数据库
+### Write to Database
 
-每轮结束后写入 platforms.json（避免丢失进度）。
+Write to platforms.json after each round (prevents loss of progress).
 
-### 达到 300 个平台 → 停止
+### Reached 300 Platforms → Stop
 
-生成 summary.md，输出最终报告。
+Generate summary.md and output final report.
 
-## Step 6：用户查询
+## Step 6: User Query
 
-用户说"查询 https://xxx.com 的发现结果"
+User says "query discovery results for https://xxx.com"
 
-→ 读 platforms.json → 返回汇总
+→ Read platforms.json → Return summary
 
-## 数据存储
+## Data Storage
 
 ```
-memory/backlink-discovery/{提取的域名}/
-├── platforms.json      # 所有发现平台
-├── keywords.json      # 用过的关键词
-├── search_rounds.json # 每轮记录
-└── summary.md        # 最终报告
+memory/backlink-discovery/{extracted_domain}/
+├── platforms.json      # All discovered platforms
+├── keywords.json      # Keywords used
+├── search_rounds.json # Records per round
+└── summary.md        # Final report
 ```
 
-## 注意事项
+## Notes
 
-- 触发后立即返回，不等待发现完成
-- 发现 session 在后台独立运行
-- 不同 URL 的发现任务互不干扰
-- platforms.json 每轮追加，不覆盖
+- Return immediately upon trigger; do not wait for discovery completion
+- Discovery session runs independently in the background
+- Discovery tasks for different URLs do not interfere with each other
+- platforms.json appends each round without overwriting

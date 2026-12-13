@@ -13,11 +13,11 @@ Developer: Popular Marketplace
 | Creator | Subs | Role |
 |---------|------|------|
 | Bax | 3.18M | Major coverage — "I Took {Game Name} TOO FAR" (38,997 views in 3 days) |
-| AlphaShoe | 185 | Early game mechanics — "I Bought 1,500 PICKAXES"揭露升级路径 |
+| AlphaShoe | 185 | Early game mechanics — "I Bought 1,500 PICKAXES" reveals upgrade path |
 | RBXPLAYZ07 | small | Tier progression series — "Reaching Pickaxe Tier 10" |
 | Darklord | 16.4K | Codes coverage |
 
-**Bax's Roblox Support Code**: `Baxtrix`（创作者码，不是游戏兑换码）
+**Bax's Roblox Support Code**: `Baxtrix` (Creator code, not game redeem code)
 
 ---
 
@@ -64,11 +64,11 @@ Letter grades (S/A/B/C/D) are a content presentation layer — the game uses num
 
 | Keyword | Views | Opportunity |
 |---------|-------|-------------|
-| {Game Name} script auto collect | 6,854 | Script/exploit流量，高竞争 |
+| {Game Name} script auto collect | 6,854 | Script/exploit traffic, high competition |
 | "I Took {Game Name} TOO FAR" | 38,997 (3 days) | Bax 3.18M subscriber video |
-| {Game Name} merge | 0 results | **高机会低竞争** |
-| {Game Name} Tier 10 | confirmed demand | 无好结果 |
-| {Game Name} codes | active search | Codes页核心词 |
+| {Game Name} merge | 0 results | **High opportunity, low competition** |
+| {Game Name} Tier 10 | confirmed demand | No good results |
+| {Game Name} codes | active search | Core term for codes page |
 
 ---
 

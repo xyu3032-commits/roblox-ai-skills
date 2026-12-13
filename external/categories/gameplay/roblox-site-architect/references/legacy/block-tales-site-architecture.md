@@ -1,50 +1,50 @@
 # Block Tales Site — Architecture Reference
 
-**用途：** 对照清单。建新游戏站时，逐项核对是否已在模板站里覆盖。
+**Purpose:** Verification checklist. When building a new game site, check item-by-item whether it has been covered in the template site.
 
 ---
 
-## 目录结构
+## Directory Structure
 
 ```
-{site-a}/ 或 {site-b}/
+{site-a}/ or {site-b}/
 ├── src/
 │   ├── app/
-│   │   ├── layout.tsx              ← 根布局（必须）
-│   │   ├── page.tsx               ← 首页
+│   │   ├── layout.tsx              ← Root layout (required)
+│   │   ├── page.tsx               ← Home page
 │   │   ├── not-found.tsx          ← 404
-│   │   ├── sitemap.ts             ← 动态 sitemap（必须）
-│   │   ├── robots.txt             ← 或 robots.ts
-│   │   ├── codes/page.tsx         ← Hub 页面
-│   │   ├── calculator/page.tsx     ← Hub 页面
+│   │   ├── sitemap.ts             ← Dynamic sitemap (required)
+│   │   ├── robots.txt             ← or robots.ts
+│   │   ├── codes/page.tsx         ← Hub page
+│   │   ├── calculator/page.tsx     ← Hub page
 │   │   ├── tier-list/
-│   │   │   ├── page.tsx           ← 列表总页
-│   │   │   └── [slug]/page.tsx   ← 动态详情页（必须）
+│   │   │   ├── page.tsx           ← Main list page
+│   │   │   └── [slug]/page.tsx   ← Dynamic detail page (required)
 │   │   ├── beginner-guide/page.tsx
 │   │   ├── updates/page.tsx
 │   │   ├── about/page.tsx
 │   │   ├── terms/page.tsx
 │   │   └── privacy-policy/page.tsx
 │   ├── components/
-│   │   ├── Header.tsx             ← 顶部导航（必须）
-│   │   └── Footer.tsx             ← 底部免责（必须）
+│   │   ├── Header.tsx             ← Top navigation (required)
+│   │   └── Footer.tsx             ← Bottom disclaimer (required)
 │   ├── data/
-│   │   ├── game.config.json       ← 游戏配置（必须）
-│   │   ├── pickaxes.json          ← 主数据（必须）
-│   │   └── codes.json             ← codes 数据
+│   │   ├── game.config.json       ← Game configuration (required)
+│   │   ├── pickaxes.json          ← Main data (required)
+│   │   └── codes.json             ← codes data
 │   └── lib/
-│       ├── data.ts                ← getter 函数（必须）
-│       └── seo.ts                 ← Schema 构建函数（必须）
+│       ├── data.ts                ← getter functions (required)
+│       └── seo.ts                 ← Schema builder functions (required)
 ├── public/
 │   ├── robots.txt
-│   └── og-default.svg             ← OG 默认图（必须）
+│   └── og-default.svg             ← OG default image (required)
 └── scripts/
-    └── git-deploy.py              ← 部署脚本（必须）
+    └── git-deploy.py              ← Deployment script (required)
 ```
 
 ---
 
-## layout.tsx 标准模板
+## layout.tsx Standard Template
 
 ```tsx
 import type { Metadata } from 'next';
@@ -99,7 +99,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
 ---
 
-## Header.tsx 标准模板
+## Header.tsx Standard Template
 
 ```tsx
 import Link from 'next/link';
@@ -139,7 +139,7 @@ export default function Header() {
 
 ---
 
-## Footer.tsx 标准模板
+## Footer.tsx Standard Template
 
 ```tsx
 export default function Footer() {
@@ -158,7 +158,7 @@ export default function Footer() {
 
 ---
 
-## lib/data.ts 标准结构
+## lib/data.ts Standard Structure
 
 ```typescript
 import mainData from '@/data/{type}.json';
@@ -168,7 +168,7 @@ export interface ItemType {
   id: string;
   slug: string;
   name: string;
-  // ... 其他字段
+  // ... other fields
 }
 
 const items: ItemType[] = (mainData as { items: ItemType[] }).items;
@@ -179,14 +179,14 @@ export function getItemBySlug(slug: string): ItemType | undefined {
   return items.find((i) => i.slug === slug);
 }
 export function getGameConfig(): GameConfig { return config; }
-// ... 其他 helper 函数
+// ... other helper functions
 ```
 
 ---
 
-## lib/seo.ts 标准结构
+## lib/seo.ts Standard Structure
 
-必须导出：`buildBreadcrumbSchema`、`buildFAQSchema`（或 `generateFAQSchema`）
+Must export: `buildBreadcrumbSchema`, `buildFAQSchema` (or `generateFAQSchema`)
 
 ```typescript
 export function buildBreadcrumbSchema(items: { name: string; item: string }[]) {
@@ -217,7 +217,7 @@ export function buildFAQSchema(faqs: { question: string; answer: string }[]) {
 
 ---
 
-## sitemap.ts 动态模板
+## sitemap.ts Dynamic Template
 
 ```typescript
 import { MetadataRoute } from 'next';
@@ -251,7 +251,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
 ---
 
-## 动态 [slug]/page.tsx 标准结构
+## Dynamic [slug]/page.tsx Standard Structure
 
 ```typescript
 import type { Metadata } from 'next';
@@ -300,7 +300,7 @@ export default async function ItemDetailPage({ params }: { params: Promise<{ slu
 
 ---
 
-## scripts/git-deploy.py 标准脚本
+## scripts/git-deploy.py Standard Script
 
 ```python
 #!/usr/bin/env python3

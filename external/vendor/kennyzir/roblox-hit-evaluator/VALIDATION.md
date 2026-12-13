@@ -1,19 +1,19 @@
-# 验证记录
+# Validation Record
 
-生成/核验日期：2026-09-07。
+Generated/Verified date: 2026-09-07.
 
-## 已执行
+## Executed
 
-- Python语法检查：`scripts/evaluate.py`、`scripts/collect_public.py`。
-- `python -m unittest discover -s tests -v`：47 tests，全部通过。
-- 合成样本确定性评分：72.7；权重合计100；模型导出与脚本一致。
-- 测试只使用明确标注的合成数据/网络错误模拟，不混入真实预测结果。
-- 公开Roblox只读采集：使用官方游戏页成功解析Place ID、Universe ID及公开统计字段；测试输出保存在系统临时目录，未提交仓库。
+- Python syntax checks: `scripts/evaluate.py`, `scripts/collect_public.py`.
+- `python -m unittest discover -s tests -v`: 47 tests, all passed.
+- Synthetic sample deterministic scoring: 72.7; total weight 100; model export matches script logic.
+- Tests only use explicitly marked synthetic data and simulated network errors, never blending in live forecast outcomes.
+- Public Roblox read-only collection: Successfully parsed Place ID, Universe ID, and public statistical fields from an official game page; test output was saved to the system temporary directory and not committed to the repository.
 
-## 未完成
+## Pending / Incomplete
 
-- YouTube API端到端采集：未提供可选的`YOUTUBE_API_KEY`，未消耗外部配额。
-- Codex/OpenClaw具体部署中的Skill发现、工具授权及工作区适配。
-- 实际游戏的人工证据质量复核、前瞻30日预测、样本外验证、概率校准。
+- YouTube API end-to-end collection: Optional `YOUTUBE_API_KEY` was not provided; no external quota was consumed.
+- Skill discovery, tool authorization, and workspace adaptation in specific Codex/OpenClaw deployment environments.
+- Manual evidence quality auditing on live games, prospective 30-day forecasting, out-of-sample validation, and probability calibration.
 
-这些限制不靠“测试PASS”消除。分数是探索性研究工具，不是可靠成功概率。
+These limitations are not eliminated merely because tests pass. Scores serve as an exploratory research tool, not a reliable probability of success.
