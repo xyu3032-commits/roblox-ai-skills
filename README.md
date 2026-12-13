@@ -6,6 +6,8 @@
 
 516 skills · 25 categories · Click a category to jump, click a name to read the full skill
 
+**[📥 How to import into Claude / ChatGPT / Codex / other AI](INSTALL.md)**
+
 </div>
 
 ---
