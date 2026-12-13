@@ -1,171 +1,211 @@
-# Roblox AI Skills 目录
+<div align="center">
 
-Roblox 游戏开发 AI skill 全分类收录，分自制和别人的。点分类跳到对应区，再点 skill 名看全文。
+# 🎲 Roblox AI Skills
 
-**分类：** [设计策划](#设计策划) · [UI-界面](#ui-界面) · [变现运营](#变现运营) · [玩法系统](#玩法系统) · [美术资产建模](#美术资产建模) · [音频动画](#音频动画) · [性能优化](#性能优化) · [网络多人](#网络多人) · [安全反作弊](#安全反作弊) · [发布上架](#发布上架) · [工具流程](#工具流程) · [数据存档](#数据存档) · [自制](#自制)
+**Roblox 游戏开发 AI Skill 全分类收录**
 
----
+自制 16 · 外部 121 · 12 个分类 · 点分类跳转，点名字看全文
 
-## 设计策划
-
-- [crusherfire_roblox-testing](external/categories/design/crusherfire_roblox-testing/SKILL.md) — Roblox 测试相关规范与做法 · 来源：[Crusherfire-Media/roblox-skills](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-testing)（MIT，全文在本仓 vendor/Crusherfire-Media/，原仓：https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-testing）
-- [roblox-admin-tools-observability](external/categories/design/roblox-admin-tools-observability/SKILL.md) — Roblox 管理工具、可观测性、工具相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-admin-tools-observability)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-admin-tools-observability）
-- [roblox-architecture](external/categories/design/roblox-architecture/SKILL.md) — Roblox 架构相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-architecture)（MIT，全文在本仓 vendor/EL4CTEO/，原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-architecture）
-- [roblox-code-maintenance-refactor](external/categories/design/roblox-code-maintenance-refactor/SKILL.md) — Roblox 代码维护、重构、代码、AI相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-code-maintenance-refactor)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-code-maintenance-refactor）
-- [roblox-code-review](external/categories/design/roblox-code-review/SKILL.md) — Roblox 代码审查、代码相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-code-review)（MIT，全文在本仓 vendor/EL4CTEO/，原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-code-review）
-- [roblox-debugging-bugfix](external/categories/design/roblox-debugging-bugfix/SKILL.md) — Roblox 调试相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-debugging-bugfix)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-debugging-bugfix）
-- [roblox-dev](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-dev) — Roblox 开发相关规范与做法 · 来源：[github774/roblox-claude-skills](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-dev)（无许可证，外链原仓）
-- [roblox-dev-workflow](external/categories/design/roblox-dev-workflow/SKILL.md) — Roblox 工作流、开发相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-dev-workflow)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-dev-workflow）
-- [roblox-docs](https://github.com/zilibobi/roblox-skills/tree/main/skills/roblox-docs) — Roblox 文档查询相关规范与做法 · 来源：[zilibobi/roblox-skills](https://github.com/zilibobi/roblox-skills/tree/main/skills/roblox-docs)（无许可证，外链原仓）
-- [roblox-engine-2026](external/categories/design/roblox-engine-2026/SKILL.md) — Roblox 引擎相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-engine-2026)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-engine-2026）
-- [roblox-game](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-game) — Roblox 游戏开发相关规范与做法 · 来源：[github774/roblox-claude-skills](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-game)（无许可证，外链原仓）
-- [roblox-game-development-lifecycle](external/categories/design/roblox-game-development-lifecycle/SKILL.md) — Roblox 开发生命周期、游戏开发、开发相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-game-development-lifecycle)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-game-development-lifecycle）
-- [roblox-game-ideas](external/categories/design/roblox-game-ideas/SKILL.md) — Roblox 创意、游戏开发相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-game-ideas)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-game-ideas）
-- [roblox-game-pipeline](external/categories/design/roblox-game-pipeline/SKILL.md) — Roblox 开发流水线、游戏开发相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-game-pipeline)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-game-pipeline）
-- [roblox-luau](external/categories/design/roblox-luau/SKILL.md) — Roblox Luau编程相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-luau)（MIT，全文在本仓 vendor/EL4CTEO/，原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-luau）
-- [roblox-luau-architecture](external/categories/design/roblox-luau-architecture/SKILL.md) — Roblox 架构、Luau编程相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-luau-architecture)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-luau-architecture）
-- [roblox-market-research](external/categories/design/roblox-market-research/SKILL.md) — Roblox 市场调研相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-market-research)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-market-research）
-- [roblox-open-cloud](external/categories/design/roblox-open-cloud/SKILL.md) — Roblox Open Cloud相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-open-cloud)（MIT，全文在本仓 vendor/EL4CTEO/，原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-open-cloud）
-- [roblox-project-intake](external/categories/design/roblox-project-intake/SKILL.md) — Roblox 项目接入相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-project-intake)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-project-intake）
-- [roblox-studio-ai-tools](external/categories/design/roblox-studio-ai-tools/SKILL.md) — Roblox Studio工作流、工具、AI相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-studio-ai-tools)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-studio-ai-tools）
-- [roblox-studio-mcp](external/categories/design/roblox-studio-mcp/SKILL.md) — Roblox Studio工作流、MCP工具相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-studio-mcp)（MIT，全文在本仓 vendor/EL4CTEO/，原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-studio-mcp）
-- [roblox-studio-workflow](external/categories/design/roblox-studio-workflow/SKILL.md) — Roblox Studio工作流、工作流相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-studio-workflow)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-studio-workflow）
-- [roblox-testing](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-testing) — Roblox 测试相关规范与做法 · 来源：[Crusherfire-Media/roblox-skills](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-testing) / [EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-testing)（无许可证，外链原仓）
-- [roblox-to-issues](external/categories/design/roblox-to-issues/SKILL.md) — Roblox 转Issue相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-to-issues)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-to-issues）
-- [roblox-to-prd](external/categories/design/roblox-to-prd/SKILL.md) — Roblox 转PRD相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-to-prd)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-to-prd）
-- [roblox-toolchain](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-toolchain) — Roblox 工具链、AI相关规范与做法 · 来源：[github774/roblox-claude-skills](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-toolchain)（无许可证，外链原仓）
-- [roblox-tooling](external/categories/design/roblox-tooling/SKILL.md) — Roblox 工具相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-tooling)（MIT，全文在本仓 vendor/EL4CTEO/，原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-tooling）
-- [roblox_panel_interaction_audit](external/categories/design/roblox_panel_interaction_audit/SKILL.md)（自制，全文在本仓）— Roblox 面板交互相关规范与做法
-- [roblox_startup_robustness](external/categories/design/roblox_startup_robustness/SKILL.md)（自制，全文在本仓）— Roblox 启动健壮性、美术相关规范与做法
-- [setup-roblox-skills](external/categories/design/setup-roblox-skills/SKILL.md) — Roblox 技能安装配置相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/setup-roblox-skills)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/setup-roblox-skills）
-
-## UI-界面
-
-- [gh774_roblox-ui](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-ui) — Roblox 界面构建相关规范与做法 · 来源：[github774/roblox-claude-skills](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-ui)（无许可证，外链原仓）
-- [roblox-gui](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-gui) — Roblox 界面构建、图形界面相关规范与做法 · 来源：[sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-gui)（无许可证，外链原仓）
-- [roblox-mobile-playtest](external/categories/ui/roblox-mobile-playtest/SKILL.md) — Roblox 移动端、试玩测试相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-mobile-playtest)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-mobile-playtest）
-- [roblox-ui](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-ui) — Roblox 界面构建相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-ui) / [github774/roblox-claude-skills](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-ui)（无许可证，外链原仓）
-- [roblox-ui-genre-scifi](external/categories/ui/roblox-ui-genre-scifi/SKILL.md) — Roblox 界面构建、品类模式相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-genre-scifi)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-genre-scifi）
-- [roblox-ui-genre-studs](external/categories/ui/roblox-ui-genre-studs/SKILL.md) — Roblox 界面构建、品类模式相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-genre-studs)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-genre-studs）
-- [roblox-ui-implementation](external/categories/ui/roblox-ui-implementation/SKILL.md) — Roblox 界面构建相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-ui-implementation)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-ui-implementation）
-- [roblox-ui-layout](external/categories/ui/roblox-ui-layout/SKILL.md) — Roblox 界面构建、布局相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-layout)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-layout）
-- [roblox-ui-mobile](external/categories/ui/roblox-ui-mobile/SKILL.md) — Roblox 界面构建、移动端相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-mobile)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-mobile）
-- [roblox-ui-typography](external/categories/ui/roblox-ui-typography/SKILL.md) — Roblox 界面构建、字体排版相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-typography)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-typography）
-- [roblox-world-building](external/categories/ui/roblox-world-building/SKILL.md) — Roblox 界面构建、世界构建相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-world-building)（MIT，全文在本仓 vendor/EL4CTEO/，原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-world-building）
-
-## 变现运营
-
-- [roblox-analytics-instrumentation](external/categories/monetization-liveops/roblox-analytics-instrumentation/SKILL.md) — Roblox 数据分析、埋点相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-analytics-instrumentation)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-analytics-instrumentation）
-- [roblox-analytics-liveops](external/categories/monetization-liveops/roblox-analytics-liveops/SKILL.md) — Roblox 数据分析、运营活动相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-analytics-liveops)（MIT，全文在本仓 vendor/EL4CTEO/，原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-analytics-liveops）
-- [roblox-community-ops](external/categories/monetization-liveops/roblox-community-ops/SKILL.md) — Roblox 社区运营相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-community-ops)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-community-ops）
-- [roblox-economy-balancing](external/categories/monetization-liveops/roblox-economy-balancing/SKILL.md) — Roblox 经济平衡、数值平衡相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-economy-balancing)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-economy-balancing）
-- [roblox-growth-marketing](external/categories/monetization-liveops/roblox-growth-marketing/SKILL.md) — Roblox 增长营销、市场调研、增长相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-growth-marketing)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-growth-marketing）
-- [roblox-liveops-roadmap](external/categories/monetization-liveops/roblox-liveops-roadmap/SKILL.md) — Roblox 运营活动相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-liveops-roadmap)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-liveops-roadmap）
-- [roblox-monetization](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-monetization) — Roblox 变现相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-monetization) / [sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-monetization)（无许可证，外链原仓）
-- [roblox-retention-monetization](external/categories/monetization-liveops/roblox-retention-monetization/SKILL.md) — Roblox 变现、留存相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-retention-monetization)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-retention-monetization）
-- [sentinel_roblox-monetization](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-monetization) — Roblox 变现相关规范与做法 · 来源：[sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-monetization)（无许可证，外链原仓）
-
-## 玩法系统
-
-- [roblox-combat-systems](external/categories/gameplay/roblox-combat-systems/SKILL.md) — Roblox 战斗、系统相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-combat-systems)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-combat-systems）
-- [roblox-combat-tools](external/categories/gameplay/roblox-combat-tools/SKILL.md) — Roblox 战斗、工具相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-combat-tools)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-combat-tools）
-- [roblox-game-systems](external/categories/gameplay/roblox-game-systems/SKILL.md) — Roblox 系统、游戏开发相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-game-systems)（MIT，全文在本仓 vendor/EL4CTEO/，原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-game-systems）
-- [roblox-game-ux](external/categories/gameplay/roblox-game-ux/SKILL.md) — Roblox 游戏开发相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-game-ux)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-game-ux）
-- [roblox-genre-patterns](external/categories/gameplay/roblox-genre-patterns/SKILL.md) — Roblox 品类模式相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-genre-patterns)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-genre-patterns）
-- [roblox-input](external/categories/gameplay/roblox-input/SKILL.md) — Roblox 输入相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-input)（MIT，全文在本仓 vendor/EL4CTEO/，原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-input）
-- [roblox-match-flow](external/categories/gameplay/roblox-match-flow/SKILL.md) — Roblox 对局流程相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-match-flow)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-match-flow）
-- [roblox-physics](external/categories/gameplay/roblox-physics/SKILL.md) — Roblox 物理相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-physics)（MIT，全文在本仓 vendor/EL4CTEO/，原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-physics）
-- [roblox-quest-progression-systems](external/categories/gameplay/roblox-quest-progression-systems/SKILL.md) — Roblox 任务、成长进度、系统相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-quest-progression-systems)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-quest-progression-systems）
-
-## 美术资产建模
-
-- [figma-to-roblox](external/categories/art-assets/figma-to-roblox/SKILL.md) — Roblox Figma转Roblox相关规范与做法 · 来源：[Crusherfire-Media/roblox-skills](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/figma-to-roblox)（MIT，全文在本仓 vendor/Crusherfire-Media/，原仓：https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/figma-to-roblox）
-- [roblox-asset-pipeline](external/categories/art-assets/roblox-asset-pipeline/SKILL.md) — Roblox 资产管线、开发流水线相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-asset-pipeline)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-asset-pipeline）
-- [roblox-blender-export](external/categories/art-assets/roblox-blender-export/SKILL.md) — Roblox Blender管线相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-blender-export)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-blender-export）
-- [roblox-blender-pipeline](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-blender-pipeline) — Roblox Blender管线、开发流水线相关规范与做法 · 来源：[github774/roblox-claude-skills](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-blender-pipeline)（无许可证，外链原仓）
-- [roblox-character-design](external/categories/art-assets/roblox-character-design/SKILL.md) — Roblox 角色、设计相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-character-design)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-character-design）
-- [roblox-cinematics](external/categories/art-assets/roblox-cinematics/SKILL.md) — Roblox 过场动画相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-cinematics)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-cinematics）
-- [roblox-store-art-pack](external/categories/art-assets/roblox-store-art-pack/SKILL.md) — Roblox 商店、美术相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-store-art-pack)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-store-art-pack）
-- [roblox-world-level-design](external/categories/art-assets/roblox-world-level-design/SKILL.md) — Roblox 世界构建、设计相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-world-level-design)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-world-level-design）
-
-## 音频动画
-
-- [jocoding_roblox-audio](external/categories/audio-animation/jocoding_roblox-audio/SKILL.md) — Roblox 音频相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-audio)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-audio）
-- [roblox-animation-audio-feedback](external/categories/audio-animation/roblox-animation-audio-feedback/SKILL.md) — Roblox 音频、动画相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-animation-audio-feedback)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-animation-audio-feedback）
-- [roblox-animations](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-animations) — Roblox 动画相关规范与做法 · 来源：[sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-animations)（无许可证，外链原仓）
-- [roblox-audio](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-audio) — Roblox 音频相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-audio) / [JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-audio)（无许可证，外链原仓）
-- [roblox-character-motion](external/categories/audio-animation/roblox-character-motion/SKILL.md) — Roblox 角色、动作相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-character-motion)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-character-motion）
-- [roblox-characters-animation](external/categories/audio-animation/roblox-characters-animation/SKILL.md) — Roblox 动画、角色、角色系统相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-characters-animation)（MIT，全文在本仓 vendor/EL4CTEO/，原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-characters-animation）
-- [roblox-feel-audio-vfx](external/categories/audio-animation/roblox-feel-audio-vfx/SKILL.md) — Roblox 音频、打击感、视觉特效相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-feel-audio-vfx)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-feel-audio-vfx）
-- [roblox-fun-effects](external/categories/audio-animation/roblox-fun-effects/SKILL.md) — Roblox 特效、趣味效果相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-fun-effects)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-fun-effects）
-
-## 性能优化
-
-- [crusherfire_roblox-performance](external/categories/performance/crusherfire_roblox-performance/SKILL.md) — Roblox 性能相关规范与做法 · 来源：[Crusherfire-Media/roblox-skills](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-performance)（MIT，全文在本仓 vendor/Crusherfire-Media/，原仓：https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-performance）
-- [roblox-launch-benchmarks](external/categories/performance/roblox-launch-benchmarks/SKILL.md) — Roblox 基准测试相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-launch-benchmarks)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-launch-benchmarks）
-- [roblox-monetization-optimization](external/categories/performance/roblox-monetization-optimization/SKILL.md) — Roblox 变现相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-monetization-optimization)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-monetization-optimization）
-- [roblox-performance](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-performance) — Roblox 性能相关规范与做法 · 来源：[Crusherfire-Media/roblox-skills](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-performance) / [EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-performance) / [sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-performance)（无许可证，外链原仓）
-- [roblox-performance-optimization](external/categories/performance/roblox-performance-optimization/SKILL.md) — Roblox 性能相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-performance-optimization)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-performance-optimization）
-- [sentinel_roblox-performance](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-performance) — Roblox 性能相关规范与做法 · 来源：[sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-performance)（无许可证，外链原仓）
-
-## 网络多人
-
-- [roblox-bots-npcs](external/categories/networking/roblox-bots-npcs/SKILL.md) — Roblox NPC、机器人NPC相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-bots-npcs)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-bots-npcs）
-- [roblox-networking](external/categories/networking/roblox-networking/SKILL.md) — Roblox 网络同步相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-networking)（MIT，全文在本仓 vendor/EL4CTEO/，原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-networking）
-- [roblox-npc-ai](external/categories/networking/roblox-npc-ai/SKILL.md) — Roblox NPC、AI相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-npc-ai)（MIT，全文在本仓 vendor/EL4CTEO/，原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-npc-ai）
-- [roblox-remote-events](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-remote-events) — Roblox 远程事件、事件相关规范与做法 · 来源：[sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-remote-events)（无许可证，外链原仓）
-- [roblox-teleport-matchmaking](external/categories/networking/roblox-teleport-matchmaking/SKILL.md) — Roblox 传送匹配、匹配、对局流程相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-teleport-matchmaking)（MIT，全文在本仓 vendor/EL4CTEO/，原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-teleport-matchmaking）
-
-## 安全反作弊
-
-- [roblox-creator-store-security-audit](external/categories/security/roblox-creator-store-security-audit/SKILL.md) — Roblox 安全、商店相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-creator-store-security-audit)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-creator-store-security-audit）
-- [roblox-policy-compliance](external/categories/security/roblox-policy-compliance/SKILL.md) — Roblox 合规、政策相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-policy-compliance)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-policy-compliance）
-- [roblox-security](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-security) — Roblox 安全相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-security) / [sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-security)（无许可证，外链原仓）
-- [roblox-security-economy](external/categories/security/roblox-security-economy/SKILL.md) — Roblox 安全、经济平衡相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-security-economy)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-security-economy）
-- [sentinel_roblox-security](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-security) — Roblox 安全相关规范与做法 · 来源：[sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-security)（无许可证，外链原仓）
-
-## 发布上架
-
-- [roblox-design-and-launch](external/categories/publishing/roblox-design-and-launch/SKILL.md) — Roblox 设计相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-design-and-launch)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-design-and-launch）
-- [roblox-localization-accessibility](external/categories/publishing/roblox-localization-accessibility/SKILL.md) — Roblox 本地化、无障碍相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-localization-accessibility)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-localization-accessibility）
-- [roblox-publishing-discovery](external/categories/publishing/roblox-publishing-discovery/SKILL.md) — Roblox 发布、曝光发现相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-publishing-discovery)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-publishing-discovery）
-- [roblox-release-automation](external/categories/publishing/roblox-release-automation/SKILL.md) — Roblox 发版、自动化相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-release-automation)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-release-automation）
-- [roblox-release-operations](external/categories/publishing/roblox-release-operations/SKILL.md) — Roblox 发版、运营相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-release-operations)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-release-operations）
-
-## 工具流程
-
-- [roblox-pitfalls](external/categories/tools-workflow/roblox-pitfalls/SKILL.md) — Roblox 避坑相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-pitfalls)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-pitfalls）
-- [roblox-playtest-qa](external/categories/tools-workflow/roblox-playtest-qa/SKILL.md) — Roblox 试玩测试、质量保证相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-playtest-qa)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-playtest-qa）
-- [roblox-social-systems](external/categories/tools-workflow/roblox-social-systems/SKILL.md) — Roblox 系统相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-social-systems)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-social-systems）
-- [roblox-text-chat](external/categories/tools-workflow/roblox-text-chat/SKILL.md) — Roblox Roblox开发相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-text-chat)（MIT，全文在本仓 vendor/EL4CTEO/，原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-text-chat）
-- [roblox-triage](external/categories/tools-workflow/roblox-triage/SKILL.md) — Roblox Roblox开发相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-triage)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-triage）
-
-## 数据存档
-
-- [roblox-data-saves](external/categories/data/roblox-data-saves/SKILL.md) — Roblox 数据、存档相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-data-saves)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-data-saves）
-- [roblox-data-stores](external/categories/data/roblox-data-stores/SKILL.md) — Roblox 数据、商店相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-data-stores)（MIT，全文在本仓 vendor/EL4CTEO/，原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-data-stores）
-- [roblox-datastore-persistence](external/categories/data/roblox-datastore-persistence/SKILL.md) — Roblox 数据存储、数据、商店、持久化相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-datastore-persistence)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-datastore-persistence）
-- [roblox-datastores](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-datastores) — Roblox 数据存储、数据、商店相关规范与做法 · 来源：[sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-datastores)（无许可证，外链原仓）
-
-## 自制
-
-- [ai_manju_router](own/skills/ai_manju_router/SKILL.md)
-- [code_router](own/skills/code_router/SKILL.md)
-- [derive_expected_from_live_source](own/skills/derive_expected_from_live_source/SKILL.md)
-- [external_ai_production_flow](own/skills/external_ai_production_flow/SKILL.md)
-- [functional_gap_list_discipline](own/skills/functional_gap_list_discipline/SKILL.md)
-- [gh_batch_router](own/skills/gh_batch_router/SKILL.md)
-- [list_existence_audit](own/skills/list_existence_audit/SKILL.md)
-- [mod_visual_verification](own/skills/mod_visual_verification/SKILL.md)
-- [probe_true_user_path](own/skills/probe_true_user_path/SKILL.md)
-- [roblox_panel_interaction_audit](own/skills/roblox_panel_interaction_audit/SKILL.md)
-- [roblox_startup_robustness](own/skills/roblox_startup_robustness/SKILL.md)
-- [rojo_meshid_preservation](own/skills/rojo_meshid_preservation/SKILL.md)
-- [sync_duplicated_classification_lists](own/skills/sync_duplicated_classification_lists/SKILL.md)
-- [verify_against_live_truth](own/skills/verify_against_live_truth/SKILL.md)
-- [verify_mechanism_before_asserting](own/skills/verify_mechanism_before_asserting/SKILL.md)
-- [verify_real_effect](own/skills/verify_real_effect/SKILL.md)
+</div>
 
 ---
 
-外部 skill 中 MIT 许可证的全文收录在本仓并附原作者 LICENSE（external/vendor/）；无许可证的只外链原仓。按来源仓库拆分见 [external/sources/](external/sources/README.md)。
+**📂 分类导航**
+
+[🎨 设计策划](#设计策划) · [🖥️ UI-界面](#ui-界面) · [💰 变现运营](#变现运营) · [🎮 玩法系统](#玩法系统) · [🧊 美术资产建模](#美术资产建模) · [🎵 音频动画](#音频动画) · [⚡ 性能优化](#性能优化) · [🌐 网络多人](#网络多人) · [🛡️ 安全反作弊](#安全反作弊) · [🚀 发布上架](#发布上架) · [🛠️ 工具流程](#工具流程) · [💾 数据存档](#数据存档) · [✍️ 自制](#-自制)
+
+---
+
+## 🎨 设计策划
+
+| Skill | 用途 | 来源 |
+|---|---|---|
+| [crusherfire_roblox-testing](external/categories/design/crusherfire_roblox-testing/SKILL.md) | 测试相关规范与做法 | Crusherfire-Media |
+| [roblox-admin-tools-observability](external/categories/design/roblox-admin-tools-observability/SKILL.md) | 管理工具、可观测性、工具相关规范与做法 | AshExplained |
+| [roblox-architecture](external/categories/design/roblox-architecture/SKILL.md) | 架构相关规范与做法 | EL4CTEO |
+| [roblox-code-maintenance-refactor](external/categories/design/roblox-code-maintenance-refactor/SKILL.md) | 代码维护、重构、代码、AI相关规范与做法 | AshExplained |
+| [roblox-code-review](external/categories/design/roblox-code-review/SKILL.md) | 代码审查、代码相关规范与做法 | EL4CTEO |
+| [roblox-debugging-bugfix](external/categories/design/roblox-debugging-bugfix/SKILL.md) | 调试相关规范与做法 | AshExplained |
+| [roblox-dev](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-dev) | 开发相关规范与做法 | github774 |
+| [roblox-dev-workflow](external/categories/design/roblox-dev-workflow/SKILL.md) | 工作流、开发相关规范与做法 | JoCoding-Inc |
+| [roblox-docs](https://github.com/zilibobi/roblox-skills/tree/main/skills/roblox-docs) | 文档查询相关规范与做法 | zilibobi |
+| [roblox-engine-2026](external/categories/design/roblox-engine-2026/SKILL.md) | 引擎相关规范与做法 | JoCoding-Inc |
+| [roblox-game](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-game) | 游戏开发相关规范与做法 | github774 |
+| [roblox-game-development-lifecycle](external/categories/design/roblox-game-development-lifecycle/SKILL.md) | 开发生命周期、游戏开发、开发相关规范与做法 | AshExplained |
+| [roblox-game-ideas](external/categories/design/roblox-game-ideas/SKILL.md) | 创意、游戏开发相关规范与做法 | AshExplained |
+| [roblox-game-pipeline](external/categories/design/roblox-game-pipeline/SKILL.md) | 开发流水线、游戏开发相关规范与做法 | JoCoding-Inc |
+| [roblox-luau](external/categories/design/roblox-luau/SKILL.md) | Luau编程相关规范与做法 | EL4CTEO |
+| [roblox-luau-architecture](external/categories/design/roblox-luau-architecture/SKILL.md) | 架构、Luau编程相关规范与做法 | AshExplained |
+| [roblox-market-research](external/categories/design/roblox-market-research/SKILL.md) | 市场调研相关规范与做法 | JoCoding-Inc |
+| [roblox-open-cloud](external/categories/design/roblox-open-cloud/SKILL.md) | Open Cloud相关规范与做法 | EL4CTEO |
+| [roblox-project-intake](external/categories/design/roblox-project-intake/SKILL.md) | 项目接入相关规范与做法 | JoCoding-Inc |
+| [roblox-studio-ai-tools](external/categories/design/roblox-studio-ai-tools/SKILL.md) | Studio工作流、工具、AI相关规范与做法 | JoCoding-Inc |
+| [roblox-studio-mcp](external/categories/design/roblox-studio-mcp/SKILL.md) | Studio工作流、MCP工具相关规范与做法 | EL4CTEO |
+| [roblox-studio-workflow](external/categories/design/roblox-studio-workflow/SKILL.md) | Studio工作流、工作流相关规范与做法 | AshExplained |
+| [roblox-testing](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-testing) | 测试相关规范与做法 | Crusherfire-Media |
+| [roblox-to-issues](external/categories/design/roblox-to-issues/SKILL.md) | 转Issue相关规范与做法 | AshExplained |
+| [roblox-to-prd](external/categories/design/roblox-to-prd/SKILL.md) | 转PRD相关规范与做法 | AshExplained |
+| [roblox-toolchain](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-toolchain) | 工具链、AI相关规范与做法 | github774 |
+| [roblox-tooling](external/categories/design/roblox-tooling/SKILL.md) | 工具相关规范与做法 | EL4CTEO |
+| [setup-roblox-skills](external/categories/design/setup-roblox-skills/SKILL.md) | 技能安装配置相关规范与做法 | AshExplained |
+
+## 🖥️ UI-界面
+
+| Skill | 用途 | 来源 |
+|---|---|---|
+| [gh774_roblox-ui](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-ui) | 界面构建相关规范与做法 | github774 |
+| [roblox-gui](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-gui) | 界面构建、图形界面相关规范与做法 | sentinelcore |
+| [roblox-mobile-playtest](external/categories/ui/roblox-mobile-playtest/SKILL.md) | 移动端、试玩测试相关规范与做法 | AshExplained |
+| [roblox-ui](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-ui) | 界面构建相关规范与做法 | EL4CTEO |
+| [roblox-ui-genre-scifi](external/categories/ui/roblox-ui-genre-scifi/SKILL.md) | 界面构建、品类模式相关规范与做法 | JoCoding-Inc |
+| [roblox-ui-genre-studs](external/categories/ui/roblox-ui-genre-studs/SKILL.md) | 界面构建、品类模式相关规范与做法 | JoCoding-Inc |
+| [roblox-ui-implementation](external/categories/ui/roblox-ui-implementation/SKILL.md) | 界面构建相关规范与做法 | AshExplained |
+| [roblox-ui-layout](external/categories/ui/roblox-ui-layout/SKILL.md) | 界面构建、布局相关规范与做法 | JoCoding-Inc |
+| [roblox-ui-mobile](external/categories/ui/roblox-ui-mobile/SKILL.md) | 界面构建、移动端相关规范与做法 | JoCoding-Inc |
+| [roblox-ui-typography](external/categories/ui/roblox-ui-typography/SKILL.md) | 界面构建、字体排版相关规范与做法 | JoCoding-Inc |
+| [roblox-world-building](external/categories/ui/roblox-world-building/SKILL.md) | 界面构建、世界构建相关规范与做法 | EL4CTEO |
+
+## 💰 变现运营
+
+| Skill | 用途 | 来源 |
+|---|---|---|
+| [roblox-analytics-instrumentation](external/categories/monetization-liveops/roblox-analytics-instrumentation/SKILL.md) | 数据分析、埋点相关规范与做法 | AshExplained |
+| [roblox-analytics-liveops](external/categories/monetization-liveops/roblox-analytics-liveops/SKILL.md) | 数据分析、运营活动相关规范与做法 | EL4CTEO |
+| [roblox-community-ops](external/categories/monetization-liveops/roblox-community-ops/SKILL.md) | 社区运营相关规范与做法 | AshExplained |
+| [roblox-economy-balancing](external/categories/monetization-liveops/roblox-economy-balancing/SKILL.md) | 经济平衡、数值平衡相关规范与做法 | AshExplained |
+| [roblox-growth-marketing](external/categories/monetization-liveops/roblox-growth-marketing/SKILL.md) | 增长营销、市场调研、增长相关规范与做法 | AshExplained |
+| [roblox-liveops-roadmap](external/categories/monetization-liveops/roblox-liveops-roadmap/SKILL.md) | 运营活动相关规范与做法 | AshExplained |
+| [roblox-monetization](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-monetization) | 变现相关规范与做法 | EL4CTEO |
+| [roblox-retention-monetization](external/categories/monetization-liveops/roblox-retention-monetization/SKILL.md) | 变现、留存相关规范与做法 | AshExplained |
+| [sentinel_roblox-monetization](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-monetization) | 变现相关规范与做法 | sentinelcore |
+
+## 🎮 玩法系统
+
+| Skill | 用途 | 来源 |
+|---|---|---|
+| [roblox-combat-systems](external/categories/gameplay/roblox-combat-systems/SKILL.md) | 战斗、系统相关规范与做法 | AshExplained |
+| [roblox-combat-tools](external/categories/gameplay/roblox-combat-tools/SKILL.md) | 战斗、工具相关规范与做法 | JoCoding-Inc |
+| [roblox-game-systems](external/categories/gameplay/roblox-game-systems/SKILL.md) | 系统、游戏开发相关规范与做法 | EL4CTEO |
+| [roblox-game-ux](external/categories/gameplay/roblox-game-ux/SKILL.md) | 游戏开发相关规范与做法 | AshExplained |
+| [roblox-genre-patterns](external/categories/gameplay/roblox-genre-patterns/SKILL.md) | 品类模式相关规范与做法 | AshExplained |
+| [roblox-input](external/categories/gameplay/roblox-input/SKILL.md) | 输入相关规范与做法 | EL4CTEO |
+| [roblox-match-flow](external/categories/gameplay/roblox-match-flow/SKILL.md) | 对局流程相关规范与做法 | JoCoding-Inc |
+| [roblox-physics](external/categories/gameplay/roblox-physics/SKILL.md) | 物理相关规范与做法 | EL4CTEO |
+| [roblox-quest-progression-systems](external/categories/gameplay/roblox-quest-progression-systems/SKILL.md) | 任务、成长进度、系统相关规范与做法 | AshExplained |
+
+## 🧊 美术资产建模
+
+| Skill | 用途 | 来源 |
+|---|---|---|
+| [figma-to-roblox](external/categories/art-assets/figma-to-roblox/SKILL.md) | Figma转Roblox相关规范与做法 | Crusherfire-Media |
+| [roblox-asset-pipeline](external/categories/art-assets/roblox-asset-pipeline/SKILL.md) | 资产管线、开发流水线相关规范与做法 | AshExplained |
+| [roblox-blender-export](external/categories/art-assets/roblox-blender-export/SKILL.md) | Blender管线相关规范与做法 | JoCoding-Inc |
+| [roblox-blender-pipeline](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-blender-pipeline) | Blender管线、开发流水线相关规范与做法 | github774 |
+| [roblox-character-design](external/categories/art-assets/roblox-character-design/SKILL.md) | 角色、设计相关规范与做法 | JoCoding-Inc |
+| [roblox-cinematics](external/categories/art-assets/roblox-cinematics/SKILL.md) | 过场动画相关规范与做法 | JoCoding-Inc |
+| [roblox-store-art-pack](external/categories/art-assets/roblox-store-art-pack/SKILL.md) | 商店、美术相关规范与做法 | JoCoding-Inc |
+| [roblox-world-level-design](external/categories/art-assets/roblox-world-level-design/SKILL.md) | 世界构建、设计相关规范与做法 | AshExplained |
+
+## 🎵 音频动画
+
+| Skill | 用途 | 来源 |
+|---|---|---|
+| [jocoding_roblox-audio](external/categories/audio-animation/jocoding_roblox-audio/SKILL.md) | 音频相关规范与做法 | JoCoding-Inc |
+| [roblox-animation-audio-feedback](external/categories/audio-animation/roblox-animation-audio-feedback/SKILL.md) | 音频、动画相关规范与做法 | AshExplained |
+| [roblox-animations](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-animations) | 动画相关规范与做法 | sentinelcore |
+| [roblox-audio](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-audio) | 音频相关规范与做法 | EL4CTEO |
+| [roblox-character-motion](external/categories/audio-animation/roblox-character-motion/SKILL.md) | 角色、动作相关规范与做法 | JoCoding-Inc |
+| [roblox-characters-animation](external/categories/audio-animation/roblox-characters-animation/SKILL.md) | 动画、角色、角色系统相关规范与做法 | EL4CTEO |
+| [roblox-feel-audio-vfx](external/categories/audio-animation/roblox-feel-audio-vfx/SKILL.md) | 音频、打击感、视觉特效相关规范与做法 | JoCoding-Inc |
+| [roblox-fun-effects](external/categories/audio-animation/roblox-fun-effects/SKILL.md) | 特效、趣味效果相关规范与做法 | JoCoding-Inc |
+
+## ⚡ 性能优化
+
+| Skill | 用途 | 来源 |
+|---|---|---|
+| [crusherfire_roblox-performance](external/categories/performance/crusherfire_roblox-performance/SKILL.md) | 性能相关规范与做法 | Crusherfire-Media |
+| [roblox-launch-benchmarks](external/categories/performance/roblox-launch-benchmarks/SKILL.md) | 基准测试相关规范与做法 | JoCoding-Inc |
+| [roblox-monetization-optimization](external/categories/performance/roblox-monetization-optimization/SKILL.md) | 变现相关规范与做法 | AshExplained |
+| [roblox-performance](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-performance) | 性能相关规范与做法 | Crusherfire-Media |
+| [roblox-performance-optimization](external/categories/performance/roblox-performance-optimization/SKILL.md) | 性能相关规范与做法 | AshExplained |
+| [sentinel_roblox-performance](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-performance) | 性能相关规范与做法 | sentinelcore |
+
+## 🌐 网络多人
+
+| Skill | 用途 | 来源 |
+|---|---|---|
+| [roblox-bots-npcs](external/categories/networking/roblox-bots-npcs/SKILL.md) | NPC、机器人NPC相关规范与做法 | JoCoding-Inc |
+| [roblox-networking](external/categories/networking/roblox-networking/SKILL.md) | 网络同步相关规范与做法 | EL4CTEO |
+| [roblox-npc-ai](external/categories/networking/roblox-npc-ai/SKILL.md) | NPC、AI相关规范与做法 | EL4CTEO |
+| [roblox-remote-events](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-remote-events) | 远程事件、事件相关规范与做法 | sentinelcore |
+| [roblox-teleport-matchmaking](external/categories/networking/roblox-teleport-matchmaking/SKILL.md) | 传送匹配、匹配、对局流程相关规范与做法 | EL4CTEO |
+
+## 🛡️ 安全反作弊
+
+| Skill | 用途 | 来源 |
+|---|---|---|
+| [roblox-creator-store-security-audit](external/categories/security/roblox-creator-store-security-audit/SKILL.md) | 安全、商店相关规范与做法 | AshExplained |
+| [roblox-policy-compliance](external/categories/security/roblox-policy-compliance/SKILL.md) | 合规、政策相关规范与做法 | AshExplained |
+| [roblox-security](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-security) | 安全相关规范与做法 | EL4CTEO |
+| [roblox-security-economy](external/categories/security/roblox-security-economy/SKILL.md) | 安全、经济平衡相关规范与做法 | AshExplained |
+| [sentinel_roblox-security](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-security) | 安全相关规范与做法 | sentinelcore |
+
+## 🚀 发布上架
+
+| Skill | 用途 | 来源 |
+|---|---|---|
+| [roblox-design-and-launch](external/categories/publishing/roblox-design-and-launch/SKILL.md) | 设计相关规范与做法 | JoCoding-Inc |
+| [roblox-localization-accessibility](external/categories/publishing/roblox-localization-accessibility/SKILL.md) | 本地化、无障碍相关规范与做法 | AshExplained |
+| [roblox-publishing-discovery](external/categories/publishing/roblox-publishing-discovery/SKILL.md) | 发布、曝光发现相关规范与做法 | AshExplained |
+| [roblox-release-automation](external/categories/publishing/roblox-release-automation/SKILL.md) | 发版、自动化相关规范与做法 | JoCoding-Inc |
+| [roblox-release-operations](external/categories/publishing/roblox-release-operations/SKILL.md) | 发版、运营相关规范与做法 | AshExplained |
+
+## 🛠️ 工具流程
+
+| Skill | 用途 | 来源 |
+|---|---|---|
+| [roblox-pitfalls](external/categories/tools-workflow/roblox-pitfalls/SKILL.md) | 避坑相关规范与做法 | JoCoding-Inc |
+| [roblox-playtest-qa](external/categories/tools-workflow/roblox-playtest-qa/SKILL.md) | 试玩测试、质量保证相关规范与做法 | AshExplained |
+| [roblox-social-systems](external/categories/tools-workflow/roblox-social-systems/SKILL.md) | 系统相关规范与做法 | AshExplained |
+| [roblox-text-chat](external/categories/tools-workflow/roblox-text-chat/SKILL.md) | Roblox开发相关规范与做法 | EL4CTEO |
+| [roblox-triage](external/categories/tools-workflow/roblox-triage/SKILL.md) | Roblox开发相关规范与做法 | AshExplained |
+
+## 💾 数据存档
+
+| Skill | 用途 | 来源 |
+|---|---|---|
+| [roblox-data-saves](external/categories/data/roblox-data-saves/SKILL.md) | 数据、存档相关规范与做法 | JoCoding-Inc |
+| [roblox-data-stores](external/categories/data/roblox-data-stores/SKILL.md) | 数据、商店相关规范与做法 | EL4CTEO |
+| [roblox-datastore-persistence](external/categories/data/roblox-datastore-persistence/SKILL.md) | 数据存储、数据、商店、持久化相关规范与做法 | AshExplained |
+| [roblox-datastores](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-datastores) | 数据存储、数据、商店相关规范与做法 | sentinelcore |
+
+## ✍️ 自制
+
+| Skill |
+|---|
+| [ai_manju_router](own/skills/ai_manju_router/SKILL.md) |
+| [code_router](own/skills/code_router/SKILL.md) |
+| [derive_expected_from_live_source](own/skills/derive_expected_from_live_source/SKILL.md) |
+| [external_ai_production_flow](own/skills/external_ai_production_flow/SKILL.md) |
+| [functional_gap_list_discipline](own/skills/functional_gap_list_discipline/SKILL.md) |
+| [gh_batch_router](own/skills/gh_batch_router/SKILL.md) |
+| [list_existence_audit](own/skills/list_existence_audit/SKILL.md) |
+| [mod_visual_verification](own/skills/mod_visual_verification/SKILL.md) |
+| [probe_true_user_path](own/skills/probe_true_user_path/SKILL.md) |
+| [roblox_panel_interaction_audit](own/skills/roblox_panel_interaction_audit/SKILL.md) |
+| [roblox_startup_robustness](own/skills/roblox_startup_robustness/SKILL.md) |
+| [rojo_meshid_preservation](own/skills/rojo_meshid_preservation/SKILL.md) |
+| [sync_duplicated_classification_lists](own/skills/sync_duplicated_classification_lists/SKILL.md) |
+| [verify_against_live_truth](own/skills/verify_against_live_truth/SKILL.md) |
+| [verify_mechanism_before_asserting](own/skills/verify_mechanism_before_asserting/SKILL.md) |
+| [verify_real_effect](own/skills/verify_real_effect/SKILL.md) |
+
+---
+
+<div align="center">
+
+外部 skill 中 MIT 许可证的全文收录在本仓（附原作者 LICENSE），无许可证的只外链原仓。
+
+按来源仓库拆分见 [external/sources/](external/sources/README.md)
+
+</div>
