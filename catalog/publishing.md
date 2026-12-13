@@ -1,7 +1,7 @@
 # 发布上架（5）
 
-- **roblox-design-and-launch** — Roblox 设计相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills)
-- **roblox-localization-accessibility** — Roblox 本地化、无障碍相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills)
-- **roblox-publishing-discovery** — Roblox 发布、曝光发现相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills)
-- **roblox-release-automation** — Roblox 发版、自动化相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills)
-- **roblox-release-operations** — Roblox 发版、运营相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills)
+- **[roblox-design-and-launch](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-design-and-launch)** — Roblox 设计相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-design-and-launch)
+- **[roblox-localization-accessibility](https://github.com/AshExplained/roblox-skills/tree/main/roblox-localization-accessibility)** — Roblox 本地化、无障碍相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-localization-accessibility)
+- **[roblox-publishing-discovery](https://github.com/AshExplained/roblox-skills/tree/main/roblox-publishing-discovery)** — Roblox 发布、曝光发现相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-publishing-discovery)
+- **[roblox-release-automation](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-release-automation)** — Roblox 发版、自动化相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-release-automation)
+- **[roblox-release-operations](https://github.com/AshExplained/roblox-skills/tree/main/roblox-release-operations)** — Roblox 发版、运营相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-release-operations)

@@ -1,3 +1,19 @@
 ## [EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills)（17）
 
-`roblox-analytics-liveops`、`roblox-architecture`、`roblox-characters-animation`、`roblox-code-review`、`roblox-data-stores`、`roblox-game-systems`、`roblox-input`、`roblox-luau`、`roblox-networking`、`roblox-npc-ai`、`roblox-open-cloud`、`roblox-physics`、`roblox-studio-mcp`、`roblox-teleport-matchmaking`、`roblox-text-chat`、`roblox-tooling`、`roblox-world-building`
+- **[roblox-analytics-liveops](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-analytics-liveops)**
+- **[roblox-architecture](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-architecture)**
+- **[roblox-characters-animation](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-characters-animation)**
+- **[roblox-code-review](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-code-review)**
+- **[roblox-data-stores](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-data-stores)**
+- **[roblox-game-systems](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-game-systems)**
+- **[roblox-input](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-input)**
+- **[roblox-luau](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-luau)**
+- **[roblox-networking](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-networking)**
+- **[roblox-npc-ai](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-npc-ai)**
+- **[roblox-open-cloud](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-open-cloud)**
+- **[roblox-physics](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-physics)**
+- **[roblox-studio-mcp](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-studio-mcp)**
+- **[roblox-teleport-matchmaking](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-teleport-matchmaking)**
+- **[roblox-text-chat](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-text-chat)**
+- **[roblox-tooling](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-tooling)**
+- **[roblox-world-building](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-world-building)**

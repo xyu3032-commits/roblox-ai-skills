@@ -1,8 +1,8 @@
 # 性能优化（6）
 
-- **crusherfire_roblox-performance** — Roblox 性能相关规范与做法 · 来源：[Crusherfire-Media/roblox-skills](https://github.com/Crusherfire-Media/roblox-skills)
-- **roblox-launch-benchmarks** — Roblox 基准测试相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills)
-- **roblox-monetization-optimization** — Roblox 变现相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills)
-- **roblox-performance** — Roblox 性能相关规范与做法 · 来源：[Crusherfire-Media/roblox-skills](https://github.com/Crusherfire-Media/roblox-skills); [EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills); [sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills)
-- **roblox-performance-optimization** — Roblox 性能相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills)
-- **sentinel_roblox-performance** — Roblox 性能相关规范与做法 · 来源：[sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills)
+- **[crusherfire_roblox-performance](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-performance)** — Roblox 性能相关规范与做法 · 来源：[Crusherfire-Media/roblox-skills](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-performance)
+- **[roblox-launch-benchmarks](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-launch-benchmarks)** — Roblox 基准测试相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-launch-benchmarks)
+- **[roblox-monetization-optimization](https://github.com/AshExplained/roblox-skills/tree/main/roblox-monetization-optimization)** — Roblox 变现相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-monetization-optimization)
+- **[roblox-performance](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-performance)** — Roblox 性能相关规范与做法 · 来源：[Crusherfire-Media/roblox-skills](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-performance) / [EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-performance) / [sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-performance)
+- **[roblox-performance-optimization](https://github.com/AshExplained/roblox-skills/tree/main/roblox-performance-optimization)** — Roblox 性能相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-performance-optimization)
+- **[sentinel_roblox-performance](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-performance)** — Roblox 性能相关规范与做法 · 来源：[sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-performance)

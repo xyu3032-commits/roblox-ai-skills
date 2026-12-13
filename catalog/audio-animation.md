@@ -1,10 +1,10 @@
 # 音频动画（8）
 
-- **jocoding_roblox-audio** — Roblox 音频相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills)
-- **roblox-animation-audio-feedback** — Roblox 音频、动画相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills)
-- **roblox-animations** — Roblox 动画相关规范与做法 · 来源：[sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills)
-- **roblox-audio** — Roblox 音频相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills); [JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills)
-- **roblox-character-motion** — Roblox 角色、动作相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills)
-- **roblox-characters-animation** — Roblox 动画、角色、角色系统相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills)
-- **roblox-feel-audio-vfx** — Roblox 音频、打击感、视觉特效相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills)
-- **roblox-fun-effects** — Roblox 特效、趣味效果相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills)
+- **[jocoding_roblox-audio](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-audio)** — Roblox 音频相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-audio)
+- **[roblox-animation-audio-feedback](https://github.com/AshExplained/roblox-skills/tree/main/roblox-animation-audio-feedback)** — Roblox 音频、动画相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-animation-audio-feedback)
+- **[roblox-animations](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-animations)** — Roblox 动画相关规范与做法 · 来源：[sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-animations)
+- **[roblox-audio](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-audio)** — Roblox 音频相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-audio) / [JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-audio)
+- **[roblox-character-motion](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-character-motion)** — Roblox 角色、动作相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-character-motion)
+- **[roblox-characters-animation](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-characters-animation)** — Roblox 动画、角色、角色系统相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-characters-animation)
+- **[roblox-feel-audio-vfx](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-feel-audio-vfx)** — Roblox 音频、打击感、视觉特效相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-feel-audio-vfx)
+- **[roblox-fun-effects](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-fun-effects)** — Roblox 特效、趣味效果相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-fun-effects)

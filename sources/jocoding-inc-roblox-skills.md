@@ -1,3 +1,29 @@
 ## [JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills)（27）
 
-`jocoding_roblox-audio`、`roblox-blender-export`、`roblox-bots-npcs`、`roblox-character-design`、`roblox-character-motion`、`roblox-cinematics`、`roblox-combat-tools`、`roblox-data-saves`、`roblox-design-and-launch`、`roblox-dev-workflow`、`roblox-engine-2026`、`roblox-feel-audio-vfx`、`roblox-fun-effects`、`roblox-game-pipeline`、`roblox-launch-benchmarks`、`roblox-market-research`、`roblox-match-flow`、`roblox-pitfalls`、`roblox-project-intake`、`roblox-release-automation`、`roblox-store-art-pack`、`roblox-studio-ai-tools`、`roblox-ui-genre-scifi`、`roblox-ui-genre-studs`、`roblox-ui-layout`、`roblox-ui-mobile`、`roblox-ui-typography`
+- **[jocoding_roblox-audio](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-audio)**
+- **[roblox-blender-export](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-blender-export)**
+- **[roblox-bots-npcs](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-bots-npcs)**
+- **[roblox-character-design](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-character-design)**
+- **[roblox-character-motion](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-character-motion)**
+- **[roblox-cinematics](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-cinematics)**
+- **[roblox-combat-tools](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-combat-tools)**
+- **[roblox-data-saves](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-data-saves)**
+- **[roblox-design-and-launch](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-design-and-launch)**
+- **[roblox-dev-workflow](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-dev-workflow)**
+- **[roblox-engine-2026](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-engine-2026)**
+- **[roblox-feel-audio-vfx](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-feel-audio-vfx)**
+- **[roblox-fun-effects](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-fun-effects)**
+- **[roblox-game-pipeline](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-game-pipeline)**
+- **[roblox-launch-benchmarks](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-launch-benchmarks)**
+- **[roblox-market-research](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-market-research)**
+- **[roblox-match-flow](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-match-flow)**
+- **[roblox-pitfalls](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-pitfalls)**
+- **[roblox-project-intake](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-project-intake)**
+- **[roblox-release-automation](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-release-automation)**
+- **[roblox-store-art-pack](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-store-art-pack)**
+- **[roblox-studio-ai-tools](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-studio-ai-tools)**
+- **[roblox-ui-genre-scifi](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-genre-scifi)**
+- **[roblox-ui-genre-studs](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-genre-studs)**
+- **[roblox-ui-layout](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-layout)**
+- **[roblox-ui-mobile](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-mobile)**
+- **[roblox-ui-typography](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-typography)**

@@ -1,10 +1,10 @@
 # 美术资产建模（8）
 
-- **figma-to-roblox** — Roblox Figma转Roblox相关规范与做法 · 来源：[Crusherfire-Media/roblox-skills](https://github.com/Crusherfire-Media/roblox-skills)
-- **roblox-asset-pipeline** — Roblox 资产管线、开发流水线相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills)
-- **roblox-blender-export** — Roblox Blender管线相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills)
-- **roblox-blender-pipeline** — Roblox Blender管线、开发流水线相关规范与做法 · 来源：[github774/roblox-claude-skills](https://github.com/github774/roblox-claude-skills)
-- **roblox-character-design** — Roblox 角色、设计相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills)
-- **roblox-cinematics** — Roblox 过场动画相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills)
-- **roblox-store-art-pack** — Roblox 商店、美术相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills)
-- **roblox-world-level-design** — Roblox 世界构建、设计相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills)
+- **[figma-to-roblox](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/figma-to-roblox)** — Roblox Figma转Roblox相关规范与做法 · 来源：[Crusherfire-Media/roblox-skills](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/figma-to-roblox)
+- **[roblox-asset-pipeline](https://github.com/AshExplained/roblox-skills/tree/main/roblox-asset-pipeline)** — Roblox 资产管线、开发流水线相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-asset-pipeline)
+- **[roblox-blender-export](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-blender-export)** — Roblox Blender管线相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-blender-export)
+- **[roblox-blender-pipeline](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-blender-pipeline)** — Roblox Blender管线、开发流水线相关规范与做法 · 来源：[github774/roblox-claude-skills](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-blender-pipeline)
+- **[roblox-character-design](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-character-design)** — Roblox 角色、设计相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-character-design)
+- **[roblox-cinematics](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-cinematics)** — Roblox 过场动画相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-cinematics)
+- **[roblox-store-art-pack](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-store-art-pack)** — Roblox 商店、美术相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-store-art-pack)
+- **[roblox-world-level-design](https://github.com/AshExplained/roblox-skills/tree/main/roblox-world-level-design)** — Roblox 世界构建、设计相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-world-level-design)

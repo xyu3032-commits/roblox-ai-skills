@@ -1,3 +1,15 @@
 ## [Crusherfire-Media/roblox-skills](https://github.com/Crusherfire-Media/roblox-skills)（13）
 
-`code-comments`（名字不含 roblox）、`crusherfire_roblox-performance`、`crusherfire_roblox-testing`、`figma-to-roblox`（名字不含 roblox）、`game-architecture`（名字不含 roblox）、`game-ui-design`（名字不含 roblox）、`luau-style-guide`（名字不含 roblox）、`rbx-perf-profiling`（名字不含 roblox）、`rojo-workflow`（名字不含 roblox）、`vide`（名字不含 roblox）、`vide-charm`（名字不含 roblox）、`vide-performance`（名字不含 roblox）、`vide-ui-labs`（名字不含 roblox）
+- **[code-comments](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/code-comments)**
+- **[crusherfire_roblox-performance](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-performance)**
+- **[crusherfire_roblox-testing](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-testing)**
+- **[figma-to-roblox](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/figma-to-roblox)**
+- **[game-architecture](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/game-architecture)**
+- **[game-ui-design](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/game-ui-design)**
+- **[luau-style-guide](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/luau-style-guide)**
+- **[rbx-perf-profiling](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/rbx-perf-profiling)**
+- **[rojo-workflow](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/rojo-workflow)**
+- **[vide](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/vide)**
+- **[vide-charm](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/vide-charm)**
+- **[vide-performance](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/vide-performance)**
+- **[vide-ui-labs](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/vide-ui-labs)**
