@@ -14,7 +14,7 @@
 
 **📂 Categories**
 
-[🏗️ Architecture & Code](#architecture) · [📜 Luau Language](#luau) · [🧰 Studio Tools](#studio) · [🧪 Testing & Debugging](#testing) · [🎮 Gameplay Systems](#gameplay) · [⚔️ Combat](#combat) · [🤖 NPC & AI](#npc-ai) · [🧍 Characters](#character) · [🗺️ World & Levels](#world) · [🖥️ UI & Interface](#ui) · [🧊 Art & Modeling](#art) · [🎵 Audio & Animation](#audio-animation) · [✨ VFX](#vfx) · [🕹️ Input & Camera](#input-camera) · [🚗 Physics & Vehicles](#physics-vehicles) · [🎲 Genre Specialties](#genre) · [📈 Economy & Balancing](#economy) · [💾 Data & Saving](#data) · [🌐 Networking & Multiplayer](#networking) · [⚡ Performance](#performance) · [🛡️ Security & Anti-Cheat](#security) · [💰 Monetization & LiveOps](#monetization) · [🖼️ Store Art & Icons](#store-art) · [🚀 Publishing & Growth](#publishing) · [🔁 Workflow & Verification](#workflow)
+[🏗️ Architecture & Code](#architecture) · [📜 Luau Language](#luau) · [🧰 Studio Tools](#studio) · [🧪 Testing & Debugging](#testing) · [🎮 Gameplay Systems](#gameplay) · [⚔️ Combat](#combat) · [🤖 NPC & AI](#npc-ai) · [🧍 Characters](#character) · [🗺️ World & Levels](#world) · [🖥️ UI & Interface](#ui) · [🧊 Art & Modeling](#art) · [🎵 Audio & Animation](#audio-animation) · [✨ VFX](#vfx) · [🕹️ Input & Camera](#input-camera) · [🚗 Physics & Vehicles](#physics-vehicles) · [🎲 Genre Specialties](#genre) · [📈 Economy & Balancing](#economy) · [💾 Data & Saving](#data) · [🌐 Networking & Multiplayer](#networking) · [⚡ Performance](#performance) · [🛡️ Security & Anti-Cheat](#security) · [💰 Monetization & LiveOps](#monetization) · [🖼️ Store Art & Icons](#store-art) · [🚀 Publishing & Growth](#publishing) · [🔁 Workflow & Verification](#workflow) · [🆓 Free AI](#free-ai)
 
 ---
 
@@ -720,6 +720,32 @@
 | [verify_real_effect](external/categories/workflow/verify_real_effect/SKILL.md) | Verify real effect | Original |
 | [write-a-skill](external/categories/workflow/write-a-skill/SKILL.md) | Create new agent skills with proper structure, progressive disclosure, | AshExplained |
 | [zoom-out](external/categories/workflow/zoom-out/SKILL.md) | Tell the agent to zoom out and give broader context or a higher-level  | AshExplained |
+
+
+<a id="free-ai"></a>
+
+## 🆓 Free AI Worth Using
+
+Decent-strength AI you can use for free (no card unless noted). Invite links/codes are the maintainer's — signing up through them may grant bonus credits.
+
+| AI | What you get free | Link / Invite |
+|---|---|---|
+| Muse | Personal AI agent with its own computer, browser and memory | [Join Muse](https://muse.ai/join) · Invite code: `5XK0NH` |
+| Manus | Autonomous agent, 300 credits/day (1,500/month cap), no card | [Manus invitation](https://manus.im/invitation/T19UIUWYMKMZ?utm_source=invitation&utm_medium=social&utm_campaign=copy_link) |
+| Tokenav | OpenAI-compatible API gateway (GPT, Claude, Gemini, GLM), free credits, no card | [Tokenav register](https://www.tokenav.ai/register?aff=CM3WRHVYGT23) |
+| Runable | General agent (sites, slides, images, video), 1,500 credits/day, no card | [runable.com](https://runable.com/ai-for-business) |
+| You.com API | $100 API credits ($10 signup + $90 verify, 60 days), no card | [you.com/platform](https://you.com/platform) |
+| Google Gemini API | Free tier, Flash models, renews daily | [AI Studio](https://aistudio.google.com) |
+| Groq | Free API, very fast open models | [groq.com](https://groq.com) |
+| OpenRouter | `:free` models, 50 requests/day | [openrouter.ai](https://openrouter.ai) |
+| Cloudflare Workers AI | 10,000 Neurons/day, incl. FLUX image gen | [Cloudflare](https://dash.cloudflare.com) |
+| GitHub Copilot Free | Unlimited completions + limited chat/agent | [GitHub Copilot](https://github.com/features/copilot) |
+| ChatGPT Free | Everyday chat + limited Codex quota | [chatgpt.com](https://chatgpt.com) |
+| Claude Free | Sonnet chat, resets every 5 hours | [claude.ai](https://claude.ai) |
+| DeepSeek | Free chat, strong coding/reasoning | [deepseek.com](https://www.deepseek.com) |
+| Mistral Le Chat | Free chat, European models | [chat.mistral.ai](https://chat.mistral.ai) |
+| Hugging Face | Free inference for open models | [huggingface.co](https://huggingface.co) |
+
 
 ---
 
