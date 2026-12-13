@@ -4,7 +4,7 @@
 
 **Roblox 游戏开发 AI Skill 全分类收录**
 
-共 351 个 · 20 个分类 · 点分类跳转，点名字看全文
+共 516 个 · 25 个分类 · 点分类跳转，点名字看全文
 
 </div>
 
@@ -12,13 +12,13 @@
 
 **📂 分类导航**
 
-[🏗️ 架构代码](#architecture) · [📜 Luau语言](#luau) · [🧰 Studio工具](#studio) · [🧪 测试调试](#testing) · [🎮 玩法系统](#gameplay) · [⚔️ 战斗](#combat) · [🤖 NPC-AI](#npc-ai) · [🧍 角色](#character) · [🗺️ 世界关卡](#world) · [🖥️ UI-界面](#ui) · [🧊 美术建模](#art) · [🎵 音频动画](#audio-animation) · [✨ 特效](#vfx) · [💾 数据存档](#data) · [🌐 网络多人](#networking) · [⚡ 性能优化](#performance) · [🛡️ 安全反作弊](#security) · [💰 变现运营](#monetization) · [🚀 发布增长](#publishing) · [🔁 流程验证](#workflow)
+[🏗️ 架构代码](#architecture) · [📜 Luau语言](#luau) · [🧰 Studio工具](#studio) · [🧪 测试调试](#testing) · [🎮 玩法系统](#gameplay) · [⚔️ 战斗](#combat) · [🤖 NPC-AI](#npc-ai) · [🧍 角色](#character) · [🗺️ 世界关卡](#world) · [🖥️ UI-界面](#ui) · [🧊 美术建模](#art) · [🎵 音频动画](#audio-animation) · [✨ 特效](#vfx) · [🕹️ 输入与相机](#input-camera) · [🚗 物理与载具](#physics-vehicles) · [🎲 类型专项](#genre) · [📈 经济与数值](#economy) · [💾 数据存档](#data) · [🌐 网络多人](#networking) · [⚡ 性能优化](#performance) · [🛡️ 安全反作弊](#security) · [💰 变现运营](#monetization) · [🖼️ 商店图与图标](#store-art) · [🚀 发布增长](#publishing) · [🔁 流程验证](#workflow)
 
 ---
 
 <a id="architecture"></a>
 
-## 🏗️ 架构代码（24）
+## 🏗️ 架构代码（30）
 
 | Skill | 用途 | 来源 |
 |---|---|---|
@@ -27,19 +27,25 @@
 | [game-architect](external/categories/architecture/game-architect/SKILL.md) | Design or restructure a Roblox game's architecture | PROROBLOX43 |
 | [game-architecture](external/categories/architecture/game-architecture/SKILL.md) | Architecture rules for Roblox game code run by Module Loader (crusherf | Crusherfire-Media |
 | [goldenyan0-roblox-system-builder](external/categories/architecture/goldenyan0-roblox-system-builder/SKILL.md) | Build a complete Roblox gameplay feature end to end the way the vault' | Goldenyan0 |
+| [hh7267695-hash-roblox-architecture](external/categories/architecture/hh7267695-hash-roblox-architecture/SKILL.md) | Structure Roblox projects and gameplay systems around client, server, and shared | hh7267695-hash |
 | [ivar-anon-roblox-architecture](external/categories/architecture/ivar-anon-roblox-architecture/SKILL.md) | Roblox project architecture — ModuleScript pattern | ivar-anon |
+| [jashanmaan28-roblox-architecture](external/categories/architecture/jashanmaan28-roblox-architecture/SKILL.md) | Roblox project architecture: feature ownership, code layout by runtime, module c | JashanMaan28 |
 | [multi-game-codes-hub](external/categories/architecture/multi-game-codes-hub/SKILL.md) | Generate a Next.js Roblox codes page from validate | kennyzir |
 | [mysticsaba-roblox-gamedev](external/categories/architecture/mysticsaba-roblox-gamedev/SKILL.md) | Skill tout-en-un pour créer, corriger et publier des jeux Roblox avec  | MysticSaba-max |
+| [new-project](external/categories/architecture/new-project/SKILL.md) | Scaffold a new Rojo-based Roblox project wired for Claude Code: pinned toolchain | JashanMaan28 |
 | [new-system](external/categories/architecture/new-system/SKILL.md) | Generate a complete, secure client/server gameplay | ivar-anon |
-| [nonlooped-roblox](external/categories/architecture/nonlooped-roblox/SKILL.md) | Route Roblox Luau tasks to specialist skills. Use for multi-system arc | nonlooped |
 | [nonlooped-roblox-core](external/categories/architecture/nonlooped-roblox-core/SKILL.md) | Choose Roblox services, script locations, RunContext, Input Action Sys | nonlooped |
+| [nonlooped-roblox](external/categories/architecture/nonlooped-roblox/SKILL.md) | Route Roblox Luau tasks to specialist skills. Use for multi-system arc | nonlooped |
 | [proroblox43-roblox-dev](external/categories/architecture/proroblox43-roblox-dev/SKILL.md) | Start here for any Roblox development task (games, | PROROBLOX43 |
 | [roblox-architecture](external/categories/architecture/roblox-architecture/SKILL.md) | Roblox 架构相关规范与做法 | EL4CTEO |
 | [roblox-camera](external/categories/architecture/roblox-camera/SKILL.md) | Use when scripting, fixing or reviewing Roblox cam | TabooHarmony |
 | [roblox-code-maintenance-refactor](external/categories/architecture/roblox-code-maintenance-refactor/SKILL.md) | Roblox 代码维护、重构、代码、AI相关规范与做法 | AshExplained |
 | [roblox-code-review](external/categories/architecture/roblox-code-review/SKILL.md) | Roblox 代码审查、代码相关规范与做法 | EL4CTEO |
+| [roblox-game-developer](external/categories/architecture/roblox-game-developer/SKILL.md) | Implement or refactor substantial Roblox game features and systems, including Lu | emiliancristea |
 | [roblox-game-systems](external/categories/architecture/roblox-game-systems/SKILL.md) | Roblox 系统、游戏开发相关规范与做法 | EL4CTEO |
 | [roblox-genre-patterns](external/categories/architecture/roblox-genre-patterns/SKILL.md) | Roblox 品类模式相关规范与做法 | AshExplained |
+| [roblox-project-setup](external/categories/architecture/roblox-project-setup/SKILL.md) | Set up a Roblox source project with Rojo mapping, rokit tool pins, Selene and on | reliasdomi |
+| [roblox-project-structure](external/categories/architecture/roblox-project-structure/SKILL.md) | Set up, audit and grow a Roblox codebase the way professional Roblox studios do  | ridhotamma |
 | [roblox-quest-progression-systems](external/categories/architecture/roblox-quest-progression-systems/SKILL.md) | Roblox 任务、成长进度、系统相关规范与做法 | AshExplained |
 | [roblox-social-systems](external/categories/architecture/roblox-social-systems/SKILL.md) | Roblox 系统相关规范与做法 | AshExplained |
 | [roblox-text](external/categories/architecture/roblox-text/SKILL.md) | Use when adding, fixing or reviewing player-facing | TabooHarmony |
@@ -49,12 +55,14 @@
 
 <a id="luau"></a>
 
-## 📜 Luau语言（17）
+## 📜 Luau语言（25）
 
 | Skill | 用途 | 来源 |
 |---|---|---|
 | [code-comments](external/categories/luau/code-comments/SKILL.md) | Code comments - the rules for each comment you write, keep, or review, | Crusherfire-Media |
 | [gamedev-roblox-luau](external/categories/luau/gamedev-roblox-luau/SKILL.md) | Roblox Luau scripting and code structure: services, Instances, Script  | gamedev-skills |
+| [hh7267695-hash-roblox-luau](external/categories/luau/hh7267695-hash-roblox-luau/SKILL.md) | Write, debug, or refactor Roblox Luau modules and scripts with strict types, cle | hh7267695-hash |
+| [jamorant404-roblox-luau-const](external/categories/luau/jamorant404-roblox-luau-const/SKILL.md) | >- | jamorant404 |
 | [luau-core](external/categories/luau/luau-core/SKILL.md) | Use for idiomatic, correct pure Luau language work | luumenlabs |
 | [luau-expert](external/categories/luau/luau-expert/SKILL.md) | Modern, strictly-typed Luau. Use whenever writing, | afrxo |
 | [luau-lint](external/categories/luau/luau-lint/SKILL.md) | Static analysis of Luau code. Checks for type anno | CodePhobiia |
@@ -65,21 +73,30 @@
 | [proroblox43-code-review](external/categories/luau/proroblox43-code-review/SKILL.md) | Review Roblox Luau code or a change set like a sen | PROROBLOX43 |
 | [roblox-hit-evaluator](external/categories/luau/roblox-hit-evaluator/SKILL.md) | Evaluate a Roblox game's 30-day breakout potential | kennyzir |
 | [roblox-lessons](external/categories/luau/roblox-lessons/SKILL.md) | Hard-won Roblox/Luau gotchas from shipping real ga | rodrigo-guerraa |
-| [roblox-luau](external/categories/luau/roblox-luau/SKILL.md) | Roblox Luau编程相关规范与做法 | EL4CTEO |
 | [roblox-luau-architecture](external/categories/luau/roblox-luau-architecture/SKILL.md) | Roblox 架构、Luau编程相关规范与做法 | AshExplained |
+| [roblox-luau-const](external/categories/luau/roblox-luau-const/SKILL.md) | >- | jamorant404 |
+| [roblox-luau-core](external/categories/luau/roblox-luau-core/SKILL.md) | Luau language core for Roblox: tables, iteration, closures, strings, buffer, --! | JashanMaan28 |
+| [roblox-luau-patterns](external/categories/luau/roblox-luau-patterns/SKILL.md) | Roblox Luau patterns: module shapes, metatable objects, cleanup (Trove-style), s | JashanMaan28 |
+| [roblox-luau-standards](external/categories/luau/roblox-luau-standards/SKILL.md) | Enforces clean Roblox Rojo project layout, strict Luau typing, consistent naming | evertyege |
+| [roblox-luau-types](external/categories/luau/roblox-luau-types/SKILL.md) | Luau type system: annotations, generics, unions, narrowing, --!strict, exported  | JashanMaan28 |
+| [roblox-luau](external/categories/luau/roblox-luau/SKILL.md) | Roblox Luau编程相关规范与做法 | EL4CTEO |
+| [roblox-ts](external/categories/luau/roblox-ts/SKILL.md) | roblox-ts (TypeScript to Luau) reference: missing JS APIs, typeIs/classIs, DataT | JashanMaan28 |
 | [tabooharmony-roblox-luau](external/categories/luau/tabooharmony-roblox-luau/SKILL.md) | Use when writing, fixing or reviewing Luau: task s | TabooHarmony |
 | [wiki-query](external/categories/luau/wiki-query/SKILL.md) | Answer a Roblox/Luau question by reading the wiki. | CodePhobiia |
 | [wiki-seed](external/categories/luau/wiki-seed/SKILL.md) | One-time bootstrap of the Roblox/Luau wiki from ex | CodePhobiia |
 
 <a id="studio"></a>
 
-## 🧰 Studio工具（32）
+## 🧰 Studio工具（39）
 
 | Skill | 用途 | 来源 |
 |---|---|---|
 | [afrxo-roblox-toolchain](external/categories/studio-tools/afrxo-roblox-toolchain/SKILL.md) | Filesystem-based Roblox development with Rojo + Wa | afrxo |
 | [game-feel](external/categories/studio-tools/game-feel/SKILL.md) | Engine-agnostic game-feel ( | rodrigo-guerraa |
 | [gamedev-roblox-studio-workflow](external/categories/studio-tools/gamedev-roblox-studio-workflow/SKILL.md) | Safely edits an existing Roblox place or Rojo project: finds the sourc | gamedev-skills |
+| [hh7267695-hash-roblox-tooling](external/categories/studio-tools/hh7267695-hash-roblox-tooling/SKILL.md) | Choose and document Roblox Studio MCP, Rojo, Luau CLI or Blender workflows. Use  | hh7267695-hash |
+| [jamorant404-roblox-studio-architect](external/categories/studio-tools/jamorant404-roblox-studio-architect/SKILL.md) | >- | jamorant404 |
+| [jashanmaan28-roblox-tooling](external/categories/studio-tools/jashanmaan28-roblox-tooling/SKILL.md) | Roblox file toolchain: Rojo project files and file mapping, sourcemaps, rojo syn | JashanMaan28 |
 | [luau-engineer](external/categories/studio-tools/luau-engineer/SKILL.md) | Write or modify Luau for Roblox the way an experie | PROROBLOX43 |
 | [luumenlabs-roblox-cloud](external/categories/studio-tools/luumenlabs-roblox-cloud/SKILL.md) | Use for Roblox Open Cloud and external integration | luumenlabs |
 | [nonlooped-roblox-mcp](external/categories/studio-tools/nonlooped-roblox-mcp/SKILL.md) | Connect an AI client to Roblox Studio via the official Studio MCP serv | nonlooped |
@@ -87,12 +104,15 @@
 | [ohzw-roblox-open-cloud](external/categories/studio-tools/ohzw-roblox-open-cloud/SKILL.md) | Resolve and call Roblox Open Cloud REST APIs with  | ohzw |
 | [plugin-architect](external/categories/studio-tools/plugin-architect/SKILL.md) | 构建 AI Skills/Plugins 的标准方法论 (Based on Anthropic St | kennyzir |
 | [rbsmithy](external/categories/studio-tools/rbsmithy/SKILL.md) | Use this skill for professional Roblox game development in Roblox Stud | gogolumo |
+| [reliasdomi-roblox-studio-mcp](external/categories/studio-tools/reliasdomi-roblox-studio-mcp/SKILL.md) | Drive Roblox Studio's built-in MCP over local stdio with explicit targets, read- | reliasdomi |
 | [roblox-api](external/categories/studio-tools/roblox-api/SKILL.md) | Use for Roblox Engine API lookup during implementa | luumenlabs |
-| [roblox-engine](external/categories/studio-tools/roblox-engine/SKILL.md) | The NoCodeHack Roblox Engine (the | nocodehack |
 | [roblox-engine-2026](external/categories/studio-tools/roblox-engine-2026/SKILL.md) | Roblox 引擎相关规范与做法 | JoCoding-Inc |
+| [roblox-engine](external/categories/studio-tools/roblox-engine/SKILL.md) | The NoCodeHack Roblox Engine (the | nocodehack |
 | [roblox-get-started](external/categories/studio-tools/roblox-get-started/SKILL.md) | Get Roblox Studio connected so you can build Roblox games with the use | Roblox |
+| [roblox-kit](external/categories/studio-tools/roblox-kit/SKILL.md) | Start here for any Roblox, Luau or Roblox Studio work. Maps every tool (Studio M | JashanMaan28 |
 | [roblox-open-cloud](external/categories/studio-tools/roblox-open-cloud/SKILL.md) | Roblox Open Cloud相关规范与做法 | EL4CTEO |
 | [roblox-studio-ai-tools](external/categories/studio-tools/roblox-studio-ai-tools/SKILL.md) | Roblox Studio工作流、工具、AI相关规范与做法 | JoCoding-Inc |
+| [roblox-studio-architect](external/categories/studio-tools/roblox-studio-architect/SKILL.md) | >- | jamorant404 |
 | [roblox-studio-mcp](external/categories/studio-tools/roblox-studio-mcp/SKILL.md) | Roblox Studio工作流、MCP工具相关规范与做法 | EL4CTEO |
 | [roblox-studio-workflow](external/categories/studio-tools/roblox-studio-workflow/SKILL.md) | Roblox Studio工作流、工作流相关规范与做法 | AshExplained |
 | [roblox-toolchain](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-toolchain) | Roblox 工具链、AI相关规范与做法 | github774 |
@@ -106,13 +126,14 @@
 | [setup](external/categories/studio-tools/setup/SKILL.md) | Scaffold a professional Roblox project with Rojo,  | ivar-anon |
 | [studio-audit](external/categories/studio-tools/studio-audit/SKILL.md) | Audit a Roblox game that lives in Studio rather th | PROROBLOX43 |
 | [studio-inspect](external/categories/studio-tools/studio-inspect/SKILL.md) | Inspect the current Roblox Studio state via MCP. V | CodePhobiia |
+| [studio-mcp](external/categories/studio-tools/studio-mcp/SKILL.md) | Drive Roblox Studio through its built-in MCP server: studio_id routing, DataMode | JashanMaan28 |
 | [studio-screenshot](external/categories/studio-tools/studio-screenshot/SKILL.md) | Capture a screenshot of the current Roblox Studio  | CodePhobiia |
 | [tabooharmony-roblox-studio-mcp](external/categories/studio-tools/tabooharmony-roblox-studio-mcp/SKILL.md) | Use when working in Roblox Studio through its buil | TabooHarmony |
 | [tabooharmony-roblox-tooling](external/categories/studio-tools/tabooharmony-roblox-tooling/SKILL.md) | Use when setting up, fixing or reviewing Roblox to | TabooHarmony |
 
 <a id="testing"></a>
 
-## 🧪 测试调试（15）
+## 🧪 测试调试（24）
 
 | Skill | 用途 | 来源 |
 |---|---|---|
@@ -121,53 +142,72 @@
 | [excaldev__ro-engineer](external/categories/testing/excaldev__ro-engineer/SKILL.md) | Build, debug, review, and design Roblox/Luau gamep | excaldev |
 | [generate-mutation-spec](https://github.com/RayLuxembourg/roblox-skills/tree/main/skills/generate-mutation-spec) | 变异测试规格生成（无许可证，外链） | RayLuxembourg |
 | [goldenyan0-roblox-debugging](external/categories/testing/goldenyan0-roblox-debugging/SKILL.md) | Debug Roblox games with a fixed method (reproduce, isolate, bisect, ex | Goldenyan0 |
+| [hh7267695-hash-roblox-testing](external/categories/testing/hh7267695-hash-roblox-testing/SKILL.md) | Design tests and QA tooling for Roblox games. Use for unit tests of pure Luau lo | hh7267695-hash |
 | [ivar-anon-roblox-testing](external/categories/testing/ivar-anon-roblox-testing/SKILL.md) | Testing and QA workflows for Roblox games — gated  | ivar-anon |
+| [jashanmaan28-roblox-testing](external/categories/testing/jashanmaan28-roblox-testing/SKILL.md) | Testing Roblox games: pure logic plus thin shell, the kit TestRunner (Studio or  | JashanMaan28 |
 | [nonlooped-roblox-testing](external/categories/testing/nonlooped-roblox-testing/SKILL.md) | Test, debug, or profile Roblox experiences. Use for TestService, Studi | nonlooped |
 | [playtest](external/categories/testing/playtest/SKILL.md) | Playtest Roblox games through the Studio MCP - sta | PROROBLOX43 |
-| [roblox-debugging](external/categories/testing/roblox-debugging/SKILL.md) | Use when finding or fixing a Roblox bug or a faili | TabooHarmony |
+| [qa-playtesting](external/categories/testing/qa-playtesting/SKILL.md) | Use when a milestone's tasks are done and the build needs testing, when the user | moiseseng |
 | [roblox-debugging-bugfix](external/categories/testing/roblox-debugging-bugfix/SKILL.md) | Roblox 调试相关规范与做法 | AshExplained |
+| [roblox-debugging](external/categories/testing/roblox-debugging/SKILL.md) | Use when finding or fixing a Roblox bug or a faili | TabooHarmony |
+| [roblox-device-screenshot-verification](external/categories/testing/roblox-device-screenshot-verification/SKILL.md) | 真机截图判图流程 | 自制 |
+| [roblox-device-testing](external/categories/testing/roblox-device-testing/SKILL.md) | Test and diagnose Roblox UI across Studio Device Simulator presets, custom resol | emiliancristea |
+| [roblox-headless-tests](external/categories/testing/roblox-headless-tests/SKILL.md) | Test Roblox game logic without Studio using LuaJIT, injected services, virtual t | reliasdomi |
+| [roblox-mobile-touch-qa](external/categories/testing/roblox-mobile-touch-qa/SKILL.md) | Drive single-touch Android emulator QA with adb taps, drags, captures, recording | reliasdomi |
 | [roblox-playtest-qa](external/categories/testing/roblox-playtest-qa/SKILL.md) | Roblox 试玩测试、质量保证相关规范与做法 | AshExplained |
+| [roblox-playtesting](external/categories/testing/roblox-playtesting/SKILL.md) | Plan, run, observe, reproduce, analyze, and report Roblox gameplay playtests and | emiliancristea |
 | [roblox-testing](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-testing) | Roblox 测试相关规范与做法 | Crusherfire-Media |
 | [roblox-triage](external/categories/testing/roblox-triage/SKILL.md) | Roblox Roblox开发相关规范与做法 | AshExplained |
+| [roblox-unit-testing](external/categories/testing/roblox-unit-testing/SKILL.md) | Design, add, run, and debug deterministic Luau unit tests for Roblox ModuleScrip | emiliancristea |
 | [rodrigo-guerraa-roblox-debugging-bugfix](external/categories/testing/rodrigo-guerraa-roblox-debugging-bugfix/SKILL.md) | Disciplined debugging for Roblox games kept in git | rodrigo-guerraa |
 | [studio-test](external/categories/testing/studio-test/SKILL.md) | Run a play test in Roblox Studio via MCP and verif | CodePhobiia |
 
 <a id="gameplay"></a>
 
-## 🎮 玩法系统（47）
+## 🎮 玩法系统（57）
 
 | Skill | 用途 | 来源 |
 |---|---|---|
 | [backlink-intelligence](external/categories/gameplay/backlink-intelligence/SKILL.md) | backlink-intelligence | kennyzir |
 | [brainstorm](external/categories/gameplay/brainstorm/SKILL.md) | Creative ideation — genre exploration, mechanic br | CodePhobiia |
 | [changelog](external/categories/gameplay/changelog/SKILL.md) | Generate changelog from git history and design doc | CodePhobiia |
+| [check](external/categories/gameplay/check/SKILL.md) | Run the full Roblox project check without Studio: StyLua, selene, luau-lsp stric | JashanMaan28 |
+| [ecs-design](external/categories/gameplay/ecs-design/SKILL.md) | ECS design with jecs (Luau or roblox-ts): component granularity, tags vs data, r | JashanMaan28 |
+| [emiliancristea-roblox-docs](external/categories/gameplay/emiliancristea-roblox-docs/SKILL.md) | Verify Roblox engine APIs, datatypes, enums, Creator Hub workflows, Cloud APIs,  | emiliancristea |
 | [figma-to-roblox](external/categories/gameplay/figma-to-roblox/SKILL.md) | Roblox Figma转Roblox相关规范与做法 | Crusherfire-Media |
 | [game-polish](external/categories/gameplay/game-polish/SKILL.md) | Polish a Roblox game's feel and presentation - fee | PROROBLOX43 |
+| [game-spec](external/categories/gameplay/game-spec/SKILL.md) | Turn a one-line Roblox game pitch into a complete, buildable game design: a shor | JashanMaan28 |
 | [gamedev-roblox-physics](external/categories/gameplay/gamedev-roblox-physics/SKILL.md) | Roblox physics and spatial queries: assemblies, constraints, collision | gamedev-skills |
 | [gdd](external/categories/gameplay/gdd/SKILL.md) | Create or update a Game Design Document. Use for m | CodePhobiia |
+| [jashanmaan28-new-system](external/categories/gameplay/jashanmaan28-new-system/SKILL.md) | Scaffold a secure client/server gameplay system as one vertical slice: types, ru | JashanMaan28 |
 | [luumenlabs-roblox-data](external/categories/gameplay/luumenlabs-roblox-data/SKILL.md) | Use for Roblox persistent data and cross-server st | luumenlabs |
 | [nonlooped-roblox-physics](external/categories/gameplay/nonlooped-roblox-physics/SKILL.md) | Build or debug Roblox mechanisms, vehicles, assemblies, constraints, s | nonlooped |
 | [onboard](external/categories/gameplay/onboard/SKILL.md) | Onboard a new contributor to the project. Overview | CodePhobiia |
+| [open-cloud](external/categories/gameplay/open-cloud/SKILL.md) | roblox-cloud MCP tools and the opencloud CLI: Creator Docs search, API keys and  | JashanMaan28 |
 | [patch-notes](external/categories/gameplay/patch-notes/SKILL.md) | Generate player-facing patch notes from changelog. | CodePhobiia |
 | [prototype](external/categories/gameplay/prototype/SKILL.md) | Quick prototype workflow — minimal viable implemen | CodePhobiia |
 | [roblox-admin-tools-observability](external/categories/gameplay/roblox-admin-tools-observability/SKILL.md) | Roblox 管理工具、可观测性、工具相关规范与做法 | AshExplained |
 | [roblox-core](external/categories/gameplay/roblox-core/SKILL.md) | Use for foundational Roblox experience development | luumenlabs |
 | [roblox-design-consultant](external/categories/gameplay/roblox-design-consultant/SKILL.md) | Interactive design consultant for Roblox objects.  | ohzw |
-| [roblox-dev](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-dev) | Roblox 开发相关规范与做法 | github774 |
 | [roblox-dev-workflow](external/categories/gameplay/roblox-dev-workflow/SKILL.md) | Roblox 工作流、开发相关规范与做法 | JoCoding-Inc |
+| [roblox-dev](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-dev) | Roblox 开发相关规范与做法 | github774 |
 | [roblox-docs](https://github.com/zilibobi/roblox-skills/tree/main/skills/roblox-docs) | Roblox 文档查询相关规范与做法 | zilibobi |
-| [roblox-game](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-game) | Roblox 游戏开发相关规范与做法 | github774 |
 | [roblox-game-data-scraper](external/categories/gameplay/roblox-game-data-scraper/SKILL.md) | 从 Roblox 游戏的公开 Trello 看板采集卡片，并提取物品与兑换码结构化数据。适用于无需登 | kennyzir |
 | [roblox-game-development-lifecycle](external/categories/gameplay/roblox-game-development-lifecycle/SKILL.md) | Roblox 开发生命周期、游戏开发、开发相关规范与做法 | AshExplained |
 | [roblox-game-ideas](external/categories/gameplay/roblox-game-ideas/SKILL.md) | Roblox 创意、游戏开发相关规范与做法 | AshExplained |
 | [roblox-game-pipeline](external/categories/gameplay/roblox-game-pipeline/SKILL.md) | Roblox 开发流水线、游戏开发相关规范与做法 | JoCoding-Inc |
+| [roblox-game-research](external/categories/gameplay/roblox-game-research/SKILL.md) | Research which Roblox games are going viral and which are truly successful (tren | ridhotamma |
 | [roblox-game-ux](external/categories/gameplay/roblox-game-ux/SKILL.md) | Roblox 游戏开发相关规范与做法 | AshExplained |
+| [roblox-game](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-game) | Roblox 游戏开发相关规范与做法 | github774 |
 | [roblox-homepage-ranking-auditor](external/categories/gameplay/roblox-homepage-ranking-auditor/SKILL.md) | Audit a Roblox or game-site homepage against the R | kennyzir |
+| [roblox-inventory](external/categories/gameplay/roblox-inventory/SKILL.md) | Replace Roblox's built-in backpack and hotbar with a custom, server-authoritativ | ridhotamma |
+| [roblox-layout](external/categories/gameplay/roblox-layout/SKILL.md) | Design the layout of Roblox rooms, buildings and maps so everything is placed ni | ridhotamma |
 | [roblox-market-research](external/categories/gameplay/roblox-market-research/SKILL.md) | Roblox 市场调研相关规范与做法 | JoCoding-Inc |
 | [roblox-match-flow](external/categories/gameplay/roblox-match-flow/SKILL.md) | Roblox 对局流程相关规范与做法 | JoCoding-Inc |
 | [roblox-oauth](external/categories/gameplay/roblox-oauth/SKILL.md) | Use for Roblox OAuth 2.0 work: registering an OAut | luumenlabs |
 | [roblox-pitfalls](external/categories/gameplay/roblox-pitfalls/SKILL.md) | Roblox 避坑相关规范与做法 | JoCoding-Inc |
 | [roblox-project-intake](external/categories/gameplay/roblox-project-intake/SKILL.md) | Roblox 项目接入相关规范与做法 | JoCoding-Inc |
+| [roblox-rpg-quest-system](external/categories/gameplay/roblox-rpg-quest-system/SKILL.md) | RPG 任务系统：状态机/追踪/幂等奖励 | 自制 |
 | [roblox-site-architect](external/categories/gameplay/roblox-site-architect/SKILL.md) | Orchestrate an evidence-backed seven-stage Roblox  | kennyzir |
 | [roblox-text-chat](external/categories/gameplay/roblox-text-chat/SKILL.md) | Roblox Roblox开发相关规范与做法 | EL4CTEO |
 | [roblox-to-issues](external/categories/gameplay/roblox-to-issues/SKILL.md) | Roblox 转Issue相关规范与做法 | AshExplained |
@@ -188,14 +228,16 @@
 
 <a id="combat"></a>
 
-## ⚔️ 战斗（8）
+## ⚔️ 战斗（10）
 
 | Skill | 用途 | 来源 |
 |---|---|---|
 | [balance-check](external/categories/combat/balance-check/SKILL.md) | Check game balance — damage formulas, XP curves, d | CodePhobiia |
 | [combat-systems](external/categories/combat/combat-systems/SKILL.md) | Build server-authoritative combat for Roblox - mel | PROROBLOX43 |
+| [ridhotamma-roblox-combat](external/categories/combat/ridhotamma-roblox-combat/SKILL.md) | Make Roblox combat feel great and play fair - hit feedback (hitstop, hit flash,  | ridhotamma |
 | [roblox-combat-systems](external/categories/combat/roblox-combat-systems/SKILL.md) | Roblox 战斗、系统相关规范与做法 | AshExplained |
 | [roblox-combat-tools](external/categories/combat/roblox-combat-tools/SKILL.md) | Roblox 战斗、工具相关规范与做法 | JoCoding-Inc |
+| [roblox-combat](external/categories/combat/roblox-combat/SKILL.md) | Design and implement fictional Roblox combat, abilities, melee and ranged hit ru | hh7267695-hash |
 | [rodesignerai-roblox-blender-export](external/categories/combat/rodesignerai-roblox-blender-export/SKILL.md) | Use when making Roblox meshes in Blender (weapons, | RoDesignerAI |
 | [rodesignerai-roblox-combat-tools](external/categories/combat/rodesignerai-roblox-combat-tools/SKILL.md) | Use when planning, writing or reviewing combat in  | RoDesignerAI |
 | [team-combat](external/categories/combat/team-combat/SKILL.md) | Multi-agent orchestration for combat features. Coo | CodePhobiia |
@@ -203,11 +245,13 @@
 
 <a id="npc-ai"></a>
 
-## 🤖 NPC-AI（7）
+## 🤖 NPC-AI（9）
 
 | Skill | 用途 | 来源 |
 |---|---|---|
 | [animation-engineer](external/categories/npc-ai/animation-engineer/SKILL.md) | Create and wire Roblox animations - character and  | PROROBLOX43 |
+| [hh7267695-hash-roblox-npc-ai](external/categories/npc-ai/hh7267695-hash-roblox-npc-ai/SKILL.md) | Build believable Roblox NPC decisions, perception, navigation, target selection, | hh7267695-hash |
+| [jashanmaan28-roblox-npc-ai](external/categories/npc-ai/jashanmaan28-roblox-npc-ai/SKILL.md) | Roblox NPC and enemy AI: PathfindingService, state machines, perception (FOV, li | JashanMaan28 |
 | [nonlooped-roblox-npcs](external/categories/npc-ai/nonlooped-roblox-npcs/SKILL.md) | Build or debug Roblox NPC navigation, PathfindingService, modifiers, l | nonlooped |
 | [roblox-bots-npcs](external/categories/npc-ai/roblox-bots-npcs/SKILL.md) | Roblox NPC、机器人NPC相关规范与做法 | JoCoding-Inc |
 | [roblox-npc-ai](external/categories/npc-ai/roblox-npc-ai/SKILL.md) | Roblox NPC、AI相关规范与做法 | EL4CTEO |
@@ -217,7 +261,7 @@
 
 <a id="character"></a>
 
-## 🧍 角色（10）
+## 🧍 角色（13）
 
 | Skill | 用途 | 来源 |
 |---|---|---|
@@ -225,16 +269,19 @@
 | [blender-assets](external/categories/character/blender-assets/SKILL.md) | Model original 3D assets for Roblox in Blender thr | PROROBLOX43 |
 | [blender-creature](external/categories/character/blender-creature/SKILL.md) | Turn reference images of a character, creature, pe | VynoxGames |
 | [gamedev-roblox-characters](external/categories/character/gamedev-roblox-characters/SKILL.md) | Roblox player characters: CharacterAdded lifecycle, Humanoid and Human | gamedev-skills |
+| [hh7267695-hash-roblox-characters-animation](external/categories/character/hh7267695-hash-roblox-characters-animation/SKILL.md) | Implement Roblox character lifecycle, movement states, rig animation, tools, pos | hh7267695-hash |
 | [roblox-character-design](external/categories/character/roblox-character-design/SKILL.md) | Roblox 角色、设计相关规范与做法 | JoCoding-Inc |
 | [roblox-character-motion](external/categories/character/roblox-character-motion/SKILL.md) | Roblox 角色、动作相关规范与做法 | JoCoding-Inc |
 | [roblox-characters-animation](external/categories/character/roblox-characters-animation/SKILL.md) | Roblox 动画、角色、角色系统相关规范与做法 | EL4CTEO |
+| [roblox-characters](external/categories/character/roblox-characters/SKILL.md) | Roblox characters: respawn-safe CharacterAdded code, Humanoid, rigs, movement, d | JashanMaan28 |
+| [roblox-creature-design](external/categories/character/roblox-creature-design/SKILL.md) | Design original Roblox creatures and monsters through silhouette, anatomy, locom | hh7267695-hash |
 | [roblox-input](external/categories/character/roblox-input/SKILL.md) | Roblox 输入相关规范与做法 | EL4CTEO |
 | [rodesignerai-roblox-character-motion](external/categories/character/rodesignerai-roblox-character-motion/SKILL.md) | Use when a Roblox character must perform a custom  | RoDesignerAI |
 | [tabooharmony-roblox-input](external/categories/character/tabooharmony-roblox-input/SKILL.md) | Use when building, fixing or reviewing Roblox inpu | TabooHarmony |
 
 <a id="world"></a>
 
-## 🗺️ 世界关卡（7）
+## 🗺️ 世界关卡（9）
 
 | Skill | 用途 | 来源 |
 |---|---|---|
@@ -242,28 +289,38 @@
 | [level-design](external/categories/world/level-design/SKILL.md) | Engine-agnostic level-design practice, adapted for | rodrigo-guerraa |
 | [map-builder](external/categories/world/map-builder/SKILL.md) | Build Roblox maps and environments - layout and fl | PROROBLOX43 |
 | [map-systems](external/categories/world/map-systems/SKILL.md) | Enumerate and categorize all game systems. Create  | CodePhobiia |
+| [roblox-level-design](external/categories/world/roblox-level-design/SKILL.md) | Design spatial layouts, traversable greyboxes, puzzle routes, landmarks, and map | hh7267695-hash |
 | [roblox-physics](external/categories/world/roblox-physics/SKILL.md) | Roblox 物理相关规范与做法 | EL4CTEO |
+| [roblox-scene-analysis](external/categories/world/roblox-scene-analysis/SKILL.md) | Analyze Roblox places with SceneAnalysisService for instance composition, triang | emiliancristea |
 | [roblox-world-level-design](external/categories/world/roblox-world-level-design/SKILL.md) | Roblox 世界构建、设计相关规范与做法 | AshExplained |
 | [tabooharmony-roblox-physics](external/categories/world/tabooharmony-roblox-physics/SKILL.md) | Use when fixing or reviewing Roblox physics: ragdo | TabooHarmony |
 
 <a id="ui"></a>
 
-## 🖥️ UI-界面（29）
+## 🖥️ UI-界面（40）
 
 | Skill | 用途 | 来源 |
 |---|---|---|
+| [build-game](external/categories/ui/build-game/SKILL.md) | Build a complete Roblox game from a one-line pitch or an existing design/ spec:  | JashanMaan28 |
 | [game-ui-design](external/categories/ui/game-ui-design/SKILL.md) | Designing Roblox game UI for the players who use it - what a HUD, menu | Crusherfire-Media |
 | [game-ui-ux](external/categories/ui/game-ui-ux/SKILL.md) | Engine-agnostic game UI/UX design guidance, adapte | rodrigo-guerraa |
 | [gamedev-game-ui-ux](external/categories/ui/gamedev-game-ui-ux/SKILL.md) | Engine-neutral design rules for game HUDs and menus: anchors and conta | gamedev-skills |
 | [gamedev-roblox-ui](external/categories/ui/gamedev-roblox-ui/SKILL.md) | Roblox UI with ScreenGui and PlayerGui: ResetOnSpawn, UDim2 scale and  | gamedev-skills |
 | [gh774_roblox-ui](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-ui) | Roblox 界面构建相关规范与做法 | github774 |
 | [goldenyan0-roblox-ui-builder](external/categories/ui/goldenyan0-roblox-ui-builder/SKILL.md) | Build or review Roblox UI that fits every screen: responsive layout, s | Goldenyan0 |
-| [isaiahagi-roblox-ui](external/categories/ui/isaiahagi-roblox-ui/SKILL.md) | Design, build, fix and polish Roblox game UI that does not look AI-gen | isaiahagi |
+| [hh7267695-hash-roblox-building](external/categories/ui/hh7267695-hash-roblox-building/SKILL.md) | Build props, furniture, doors, stairs, rooms and board-game sets in Roblox Studi | hh7267695-hash |
+| [hh7267695-hash-roblox-ui](external/categories/ui/hh7267695-hash-roblox-ui/SKILL.md) | Design and implement original, responsive Roblox HUDs, menus, inventory, setting | hh7267695-hash |
 | [isaiahagi-roblox-ui-review](external/categories/ui/isaiahagi-roblox-ui-review/SKILL.md) | Adversarial review of Roblox UI that already exists or was just built. | isaiahagi |
+| [isaiahagi-roblox-ui](external/categories/ui/isaiahagi-roblox-ui/SKILL.md) | Design, build, fix and polish Roblox game UI that does not look AI-gen | isaiahagi |
+| [jashanmaan28-roblox-building](external/categories/ui/jashanmaan28-roblox-building/SKILL.md) | Roblox world building: parts, CSG, props and maps at player scale, meshes, terra | JashanMaan28 |
+| [jashanmaan28-roblox-gui](external/categories/ui/jashanmaan28-roblox-gui/SKILL.md) | Roblox UI: ScreenGui/SurfaceGui/BillboardGui, layouts and constraints, safe inse | JashanMaan28 |
 | [nonlooped-roblox-user-interfaces](external/categories/ui/nonlooped-roblox-user-interfaces/SKILL.md) | Build or debug Roblox HUDs, menus, UI StyleSheets/StyleQueries, and wo | nonlooped |
+| [ridhotamma-roblox-ui](external/categories/ui/ridhotamma-roblox-ui/SKILL.md) | Build Roblox game UI with React (react-lua - jsdotlua/react + react-roblox) in L | ridhotamma |
+| [roblox-advanced-ui](external/categories/ui/roblox-advanced-ui/SKILL.md) | Produce game-specific, image-driven Roblox interfaces such as inventories, shops | hh7267695-hash |
 | [roblox-gui](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-gui) | Roblox 界面构建、图形界面相关规范与做法 | sentinelcore |
 | [roblox-mobile-playtest](external/categories/ui/roblox-mobile-playtest/SKILL.md) | Roblox 移动端、试玩测试相关规范与做法 | AshExplained |
-| [roblox-ui](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-ui) | Roblox 界面构建相关规范与做法 | EL4CTEO |
+| [roblox-mobile-portrait-ui](external/categories/ui/roblox-mobile-portrait-ui/SKILL.md) | 移动端竖屏适配：单窗/安全区/键盘 | 自制 |
+| [roblox-multi-agent-build](external/categories/ui/roblox-multi-agent-build/SKILL.md) | Coordinate planner and builder sessions with owned contracts, path reservations, | reliasdomi |
 | [roblox-ui-genre-scifi](external/categories/ui/roblox-ui-genre-scifi/SKILL.md) | Roblox 界面构建、品类模式相关规范与做法 | JoCoding-Inc |
 | [roblox-ui-genre-studs](external/categories/ui/roblox-ui-genre-studs/SKILL.md) | Roblox 界面构建、品类模式相关规范与做法 | JoCoding-Inc |
 | [roblox-ui-implementation](external/categories/ui/roblox-ui-implementation/SKILL.md) | Roblox 界面构建相关规范与做法 | AshExplained |
@@ -271,24 +328,28 @@
 | [roblox-ui-mastery](external/categories/ui/roblox-ui-mastery/SKILL.md) | Advanced Roblox UI engineering with React-Lua. Use | ohzw |
 | [roblox-ui-mobile](external/categories/ui/roblox-ui-mobile/SKILL.md) | Roblox 界面构建、移动端相关规范与做法 | JoCoding-Inc |
 | [roblox-ui-typography](external/categories/ui/roblox-ui-typography/SKILL.md) | Roblox 界面构建、字体排版相关规范与做法 | JoCoding-Inc |
+| [roblox-ui](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-ui) | Roblox 界面构建相关规范与做法 | EL4CTEO |
 | [roblox_panel_interaction_audit](external/categories/ui/roblox_panel_interaction_audit/SKILL.md) | 面板交互审计 | 自制 |
 | [rodesignerai-roblox-engine-2026](external/categories/ui/rodesignerai-roblox-engine-2026/SKILL.md) | Use when writing or reviewing Roblox game code and | RoDesignerAI |
 | [rodesignerai-roblox-ui-genre-scifi](external/categories/ui/rodesignerai-roblox-ui-genre-scifi/SKILL.md) | Use for sci-fi, military, mech, space, tower defen | RoDesignerAI |
 | [rodesignerai-roblox-ui-genre-studs](external/categories/ui/rodesignerai-roblox-ui-genre-studs/SKILL.md) | Use only for simulator/tycoon-style games (Steal a | RoDesignerAI |
 | [rodesignerai-roblox-ui-layout](external/categories/ui/rodesignerai-roblox-ui-layout/SKILL.md) | Use when placing or sizing any HUD, button, panel  | RoDesignerAI |
 | [rodesignerai-roblox-ui-typography](external/categories/ui/rodesignerai-roblox-ui-typography/SKILL.md) | Use when choosing or fixing fonts and text style i | RoDesignerAI |
+| [shop-ui-from-pack](external/categories/ui/shop-ui-from-pack/SKILL.md) | Build a mobile-friendly shop ScreenGui in Roblox Studio using the images from th | diaboyy |
+| [TemporaryLooker22__Stud-UI-Clean-Roblox](external/categories/ui/TemporaryLooker22__Stud-UI-Clean-Roblox/SKILL.md) | Build Roblox game UI in the "Stud UI" simulator style - chunky 3D stud buttons w | TemporaryLooker22 |
 | [ui-designer](external/categories/ui/ui-designer/SKILL.md) | Design and build Roblox UI/UX - menus, HUDs, inven | PROROBLOX43 |
-| [vide](external/categories/ui/vide/SKILL.md) | Vide (centau/vide), the reactive Luau UI library for Roblox - componen | Crusherfire-Media |
 | [vide-charm](external/categories/ui/vide-charm/SKILL.md) | Charm (littensy/charm) reactive state used with Vide UI - Charm signal | Crusherfire-Media |
 | [vide-ui-labs](external/categories/ui/vide-ui-labs/SKILL.md) | UI Labs, the Roblox Studio storybook plugin, used with Vide - .story a | Crusherfire-Media |
+| [vide](external/categories/ui/vide/SKILL.md) | Vide (centau/vide), the reactive Luau UI library for Roblox - componen | Crusherfire-Media |
 
 <a id="art"></a>
 
-## 🧊 美术建模（19）
+## 🧊 美术建模（31）
 
 | Skill | 用途 | 来源 |
 |---|---|---|
 | [afrxo-roblox-ui](external/categories/art/afrxo-roblox-ui/SKILL.md) | Building Roblox UI — engine primitives (GuiObjects | afrxo |
+| [art-direction](external/categories/art/art-direction/SKILL.md) | Use when a GDD has been approved and the game needs its art bible and asset list | moiseseng |
 | [asset-audit](external/categories/art/asset-audit/SKILL.md) | Review assets — naming conventions, file sizes, un | CodePhobiia |
 | [asset-from-image](external/categories/art/asset-from-image/SKILL.md) | Generate a 3D asset from a reference image using B | CodePhobiia |
 | [asset-pipeline](external/categories/art/asset-pipeline/SKILL.md) | Move a Blender asset into Roblox Studio correctly  | PROROBLOX43 |
@@ -297,33 +358,49 @@
 | [flowrpotdevs-model](external/categories/art/flowrpotdevs-model/SKILL.md) | Make Roblox "stud models" in the flowrpotdevs look - part-based creatu | Flowerpotqq |
 | [generate-asset](external/categories/art/generate-asset/SKILL.md) | Generate a 3D asset for Roblox using Blender MCP.  | CodePhobiia |
 | [goldenyan0-roblox-asset-import](external/categories/art/goldenyan0-roblox-asset-import/SKILL.md) | Import 3D models, rigs, kits and PBR textures into Roblox Studio at th | Goldenyan0 |
+| [hh7267695-hash-roblox-asset-pipeline](external/categories/art/hh7267695-hash-roblox-asset-pipeline/SKILL.md) | Organize and verify Roblox asset sourcing, rights, provenance, import, reimport, | hh7267695-hash |
+| [insert-3d-model](external/categories/art/insert-3d-model/SKILL.md) | Bring one of the user's Kitpop 3D models into their Roblox place, then set it on | diaboyy |
+| [jashanmaan28-roblox-get-started](external/categories/art/jashanmaan28-roblox-get-started/SKILL.md) | Connect Roblox Studio to Claude Code: install Studio if needed, enable Studio as | JashanMaan28 |
 | [project-stage-detect](external/categories/art/project-stage-detect/SKILL.md) | Analyze project state — code volume, doc coverage, | CodePhobiia |
+| [ridhotamma-roblox-modeling](external/categories/art/ridhotamma-roblox-modeling/SKILL.md) | Build low-poly 3D models with animations from real reference images, then test t | ridhotamma |
+| [roblox-2d-art](external/categories/art/roblox-2d-art/SKILL.md) | Make 2D images for Roblox games - item and inventory icons, shop and reward icon | ridhotamma |
+| [roblox-art-direction](external/categories/art/roblox-art-direction/SKILL.md) | Define and review a Roblox experience's visual identity before building assets o | hh7267695-hash |
+| [roblox-asset-library](external/categories/art/roblox-asset-library/SKILL.md) | Source, generate, compare, validate, import, inspect, catalog, organize, replace | emiliancristea |
 | [roblox-asset-pipeline](external/categories/art/roblox-asset-pipeline/SKILL.md) | Roblox 资产管线、开发流水线相关规范与做法 | AshExplained |
 | [roblox-blender-export](external/categories/art/roblox-blender-export/SKILL.md) | Roblox Blender管线相关规范与做法 | JoCoding-Inc |
+| [roblox-blender-mcp](external/categories/art/roblox-blender-mcp/SKILL.md) | Produce Roblox-ready assets in Blender, through a connected Blender MCP server w | hh7267695-hash |
 | [roblox-blender-pipeline](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-blender-pipeline) | Roblox Blender管线、开发流水线相关规范与做法 | github774 |
 | [roblox-build-retrospective](external/categories/art/roblox-build-retrospective/SKILL.md) | Retrospective analysis skill for Roblox 3D object  | ohzw |
 | [roblox-building](external/categories/art/roblox-building/SKILL.md) | Use when building, fixing or reviewing Roblox worl | TabooHarmony |
 | [roblox-cloud](external/categories/art/roblox-cloud/SKILL.md) | Use when building, fixing or auditing Roblox Open  | TabooHarmony |
+| [roblox-materials](external/categories/art/roblox-materials/SKILL.md) | Author and troubleshoot Roblox PBR materials, SurfaceAppearance maps, MaterialVa | hh7267695-hash |
+| [roblox-modeling](external/categories/art/roblox-modeling/SKILL.md) | Plan and produce Roblox-ready 3D meshes. Use for props, architecture, modular ki | hh7267695-hash |
+| [roblox-reference-art](external/categories/art/roblox-reference-art/SKILL.md) | Generate reference images via Codex CLI or image APIs: concept art, UI mockups,  | JashanMaan28 |
 | [roblox-world-building](external/categories/art/roblox-world-building/SKILL.md) | Roblox 界面构建、世界构建相关规范与做法 | EL4CTEO |
 | [rodesignerai-roblox-ui-mobile](external/categories/art/rodesignerai-roblox-ui-mobile/SKILL.md) | Use when designing, building or reviewing Roblox U | RoDesignerAI |
 | [tabooharmony-roblox-ui](external/categories/art/tabooharmony-roblox-ui/SKILL.md) | Use when building, fixing or reviewing Roblox UI:  | TabooHarmony |
 
 <a id="audio-animation"></a>
 
-## 🎵 音频动画（14）
+## 🎵 音频动画（19）
 
 | Skill | 用途 | 来源 |
 |---|---|---|
 | [audio-design](external/categories/audio-anim/audio-design/SKILL.md) | Engine-agnostic game-audio practice, adapted for R | rodrigo-guerraa |
 | [gamedev-audio-design](external/categories/audio-anim/gamedev-audio-design/SKILL.md) | Engine-neutral game audio technique: bus layout, volume sliders in dec | gamedev-skills |
+| [hh7267695-hash-roblox-audio](external/categories/audio-anim/hh7267695-hash-roblox-audio/SKILL.md) | Design and implement Roblox game audio. Use for modular AudioPlayer and Wire gra | hh7267695-hash |
 | [ivar-anon-roblox-ui](external/categories/audio-anim/ivar-anon-roblox-ui/SKILL.md) | Roblox UI and visual effects patterns — responsive | ivar-anon |
+| [jashanmaan28-roblox-audio](external/categories/audio-anim/jashanmaan28-roblox-audio/SKILL.md) | Roblox audio: Sound/SoundGroup and the modular audio API (AudioPlayer, emitters, | JashanMaan28 |
 | [jocoding_roblox-audio](external/categories/audio-anim/jocoding_roblox-audio/SKILL.md) | Roblox 音频相关规范与做法 | JoCoding-Inc |
 | [nonlooped-roblox-animation](external/categories/audio-anim/nonlooped-roblox-animation/SKILL.md) | Animate Roblox rigs, configure IKControl, tween UI/3D properties, and  | nonlooped |
 | [nonlooped-roblox-audio](external/categories/audio-anim/nonlooped-roblox-audio/SKILL.md) | Build or debug Roblox audio graphs, 3D spatial audio, effects, TTS/STT | nonlooped |
+| [roblox-advanced-animation](external/categories/audio-anim/roblox-advanced-animation/SKILL.md) | Plan, author and integrate advanced Roblox animation for characters, creatures,  | hh7267695-hash |
 | [roblox-animation-audio-feedback](external/categories/audio-anim/roblox-animation-audio-feedback/SKILL.md) | Roblox 音频、动画相关规范与做法 | AshExplained |
+| [roblox-animation](external/categories/audio-anim/roblox-animation/SKILL.md) | Design, preview and export Roblox character animations for R6 and R15 avatars. T | ridhotamma |
 | [roblox-animations](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-animations) | Roblox 动画相关规范与做法 | sentinelcore |
 | [roblox-audio](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-audio) | Roblox 音频相关规范与做法 | EL4CTEO |
 | [roblox-cinematics](external/categories/audio-anim/roblox-cinematics/SKILL.md) | Roblox 过场动画相关规范与做法 | JoCoding-Inc |
+| [roblox-music](external/categories/audio-anim/roblox-music/SKILL.md) | Compose and implement dynamic, adaptive game music for Roblox the way GTA, Red D | ridhotamma |
 | [rodesignerai-roblox-audio](external/categories/audio-anim/rodesignerai-roblox-audio/SKILL.md) | Use when adding sound effects, music or ambience t | RoDesignerAI |
 | [rodesignerai-roblox-cinematics](external/categories/audio-anim/rodesignerai-roblox-cinematics/SKILL.md) | Use when deciding whether and how a Roblox game ge | RoDesignerAI |
 | [rodesignerai-roblox-fun-effects](external/categories/audio-anim/rodesignerai-roblox-fun-effects/SKILL.md) | Use when adding or reviewing any animation, partic | RoDesignerAI |
@@ -331,80 +408,153 @@
 
 <a id="vfx"></a>
 
-## ✨ 特效（10）
+## ✨ 特效（22）
 
 | Skill | 用途 | 来源 |
 |---|---|---|
 | [gamedev-camera-systems](external/categories/vfx/gamedev-camera-systems/SKILL.md) | Builds and tunes game cameras, engine-neutral with Godot and Cinemachi | gamedev-skills |
 | [gamedev-game-feel](external/categories/vfx/gamedev-game-feel/SKILL.md) | Adds engine-neutral juice to a working mechanic: trauma-based screen s | gamedev-skills |
 | [gamedev-shader-programming](external/categories/vfx/gamedev-shader-programming/SKILL.md) | Engine-neutral shader technique in GLSL with HLSL equivalents: how dis | gamedev-skills |
+| [hh7267695-hash-roblox-cinematics](external/categories/vfx/hh7267695-hash-roblox-cinematics/SKILL.md) | Design cinematic presentation for Roblox intros, menus, loading, transitions, ch | hh7267695-hash |
+| [jashanmaan28-roblox-animation-vfx](external/categories/vfx/jashanmaan28-roblox-animation-vfx/SKILL.md) | Roblox animation and VFX: Animator tracks, priorities, markers, particles, beams | JashanMaan28 |
 | [nonlooped-roblox-vfx](external/categories/vfx/nonlooped-roblox-vfx/SKILL.md) | Build and optimize Roblox 3D visual effects. Use for ParticleEmitter,  | nonlooped |
 | [pulse 特效序列运行时](https://github.com/emdomanus/pulse) | VFX/技能时间轴/过场序列播放运行时（MIT，非 SKILL 格式） | emdomanus |
+| [roblox-advanced-vfx](external/categories/vfx/roblox-advanced-vfx/SKILL.md) | Design and build timed, performance-budgeted Roblox visual effects such as abili | hh7267695-hash |
 | [roblox-animation-vfx](external/categories/vfx/roblox-animation-vfx/SKILL.md) | Use when building, fixing or reviewing Roblox anim | TabooHarmony |
+| [roblox-atmosphere](external/categories/vfx/roblox-atmosphere/SKILL.md) | Design the atmosphere and mood of a Roblox game for any genre - horror (night wo | ridhotamma |
+| [roblox-cutscene](external/categories/vfx/roblox-cutscene/SKILL.md) | Cinematic cutscenes, finishers and quick-time events for Roblox built on real fi | ridhotamma |
 | [roblox-feel-audio-vfx](external/categories/vfx/roblox-feel-audio-vfx/SKILL.md) | Roblox 音频、打击感、视觉特效相关规范与做法 | JoCoding-Inc |
 | [roblox-fun-effects](external/categories/vfx/roblox-fun-effects/SKILL.md) | Roblox 特效、趣味效果相关规范与做法 | JoCoding-Inc |
+| [roblox-hit-feedback-vfx](external/categories/vfx/roblox-hit-feedback-vfx/SKILL.md) | 命中特效与打击反馈：顿帧/震屏/闪光/节流 | 自制 |
+| [roblox-lighting-vfx](external/categories/vfx/roblox-lighting-vfx/SKILL.md) | Build and diagnose Roblox lighting, atmospheric effects, shadows, post-processin | hh7267695-hash |
+| [roblox-lighting](external/categories/vfx/roblox-lighting/SKILL.md) | Roblox lighting: Lighting properties, Technology, Atmosphere, Sky, Clouds, post- | JashanMaan28 |
+| [roblox-particle-budget](external/categories/vfx/roblox-particle-budget/SKILL.md) | 粒子预算与移动端优化 | 自制 |
+| [roblox-screen-effects](external/categories/vfx/roblox-screen-effects/SKILL.md) | 屏幕特效与后处理 | 自制 |
+| [roblox-skill-showcase-vfx](external/categories/vfx/roblox-skill-showcase-vfx/SKILL.md) | 技能演出编排：四段演出时间轴 | 自制 |
+| [roblox-vfx](external/categories/vfx/roblox-vfx/SKILL.md) | Design, preview and export Roblox visual effects built from ParticleEmitters, Be | ridhotamma |
 | [rodesignerai-roblox-feel-audio-vfx](external/categories/vfx/rodesignerai-roblox-feel-audio-vfx/SKILL.md) | Use when adding or tuning game feel in Roblox: par | RoDesignerAI |
 | [Sncwwy 战斗特效源码](https://github.com/Sncwwy/Roblox-AI-Development-Skills) | 火焰斩/火球/龙卷风等 Luau 特效源码（MIT，非 SKILL 格式） | Sncwwy |
 
+<a id="input-camera"></a>
+
+## 🕹️ 输入与相机（3）
+
+| Skill | 用途 | 来源 |
+|---|---|---|
+| [jashanmaan28-roblox-camera](external/categories/input-camera/jashanmaan28-roblox-camera/SKILL.md) | Roblox camera: default camera settings, Scriptable cameras, CFrame math, screen  | JashanMaan28 |
+| [jashanmaan28-roblox-input](external/categories/input-camera/jashanmaan28-roblox-input/SKILL.md) | Roblox input: Input Action System, ContextActionService, UserInputService, touch | JashanMaan28 |
+| [roblox-first-person](external/categories/input-camera/roblox-first-person/SKILL.md) | Implement or review a Roblox first-person camera, bodycam look, viewmodels, hand | hh7267695-hash |
+
+<a id="physics-vehicles"></a>
+
+## 🚗 物理与载具（5）
+
+| Skill | 用途 | 来源 |
+|---|---|---|
+| [hh7267695-hash-roblox-physics](external/categories/physics-vehicles/hh7267695-hash-roblox-physics/SKILL.md) | Design Roblox assemblies, mechanisms, vehicles, spatial queries, collision filte | hh7267695-hash |
+| [jashanmaan28-roblox-physics](external/categories/physics-vehicles/jashanmaan28-roblox-physics/SKILL.md) | Roblox physics: constraints and attachments, vehicles, ragdolls, moving platform | JashanMaan28 |
+| [roblox-racing](external/categories/physics-vehicles/roblox-racing/SKILL.md) | Design Roblox racing rules, track flow, checkpoint validation, vehicle classes,  | hh7267695-hash |
+| [roblox-ragdoll](external/categories/physics-vehicles/roblox-ragdoll/SKILL.md) | Ragdoll physics and procedural hit reactions for Roblox characters (R15, R6 and  | ridhotamma |
+| [roblox-vehicles](external/categories/physics-vehicles/roblox-vehicles/SKILL.md) | Build Roblox vehicles that handle like real ones and play like GTA - cars, karts | ridhotamma |
+
+<a id="genre"></a>
+
+## 🎲 类型专项（5）
+
+| Skill | 用途 | 来源 |
+|---|---|---|
+| [roblox-horror-atmosphere](external/categories/genre/roblox-horror-atmosphere/SKILL.md) | 恐怖游戏氛围：光影雾/跳吓预算/做旧 | 自制 |
+| [roblox-horror-design](external/categories/genre/roblox-horror-design/SKILL.md) | Design original Roblox horror, including jumpscare-heavy pacing, suspense, vulne | hh7267695-hash |
+| [roblox-horror-director](external/categories/genre/roblox-horror-director/SKILL.md) | Define the server-side pacing and client presentation contract for dynamic Roblo | hh7267695-hash |
+| [roblox-simulator-economy](external/categories/genre/roblox-simulator-economy/SKILL.md) | Use when designing, balancing or implementing the economy of a Roblox simulator, | 2328312928-commits |
+| [roblox-tycoon](external/categories/genre/roblox-tycoon/SKILL.md) | Build, review, reskin or tune Roblox tycoon games that are fun, bring players ba | jj-171717 |
+
+<a id="economy"></a>
+
+## 📈 经济与数值（4）
+
+| Skill | 用途 | 来源 |
+|---|---|---|
+| [roblox-economy-sim](external/categories/economy/roblox-economy-sim/SKILL.md) | Model and gate incremental-game pacing with pure economy functions and virtual p | reliasdomi |
+| [roblox-economy](external/categories/economy/roblox-economy/SKILL.md) | Design and build a Roblox game's economy from the developer's own vision — curre | mvvthw |
+| [roblox-game-balance](external/categories/economy/roblox-game-balance/SKILL.md) | Design, model, simulate, audit, and tune Roblox combat balance, progression curv | emiliancristea |
+| [roblox-tycoon-economy](external/categories/economy/roblox-tycoon-economy/SKILL.md) | 大亨放置经济：离线收益/成本曲线/防刷 | 自制 |
+
 <a id="data"></a>
 
-## 💾 数据存档（13）
+## 💾 数据存档（18）
 
 | Skill | 用途 | 来源 |
 |---|---|---|
 | [data-persistence](external/categories/data/data-persistence/SKILL.md) | Save and load Roblox player data safely - DataStor | PROROBLOX43 |
 | [gamedev-roblox-datastores](external/categories/data/gamedev-roblox-datastores/SKILL.md) | Roblox DataStoreService persistence: load on join, save on leave and B | gamedev-skills |
 | [goldenyan0-roblox-datastore-safety](external/categories/data/goldenyan0-roblox-datastore-safety/SKILL.md) | Write or review Roblox player-data code so progress is never lost or d | Goldenyan0 |
+| [hh7267695-hash-roblox-data-stores](external/categories/data/hh7267695-hash-roblox-data-stores/SKILL.md) | Design and repair Roblox persistence, player profiles, save migrations, receipts | hh7267695-hash |
 | [ivar-anon-roblox-datastores](external/categories/data/ivar-anon-roblox-datastores/SKILL.md) | Safe player data persistence in Roblox — DataStore | ivar-anon |
+| [jashanmaan28-roblox-data](external/categories/data/jashanmaan28-roblox-data/SKILL.md) | Roblox player saves: DataStoreService and ProfileStore, session locks, schemas a | JashanMaan28 |
 | [nonlooped-roblox-datastores](external/categories/data/nonlooped-roblox-datastores/SKILL.md) | Implement or debug Roblox persistence and cross-server ephemeral state | nonlooped |
-| [roblox-data](external/categories/data/roblox-data/SKILL.md) | Use when writing, fixing or reviewing Roblox persi | TabooHarmony |
 | [roblox-data-saves](external/categories/data/roblox-data-saves/SKILL.md) | Roblox 数据、存档相关规范与做法 | JoCoding-Inc |
 | [roblox-data-stores](external/categories/data/roblox-data-stores/SKILL.md) | Roblox 数据、商店相关规范与做法 | EL4CTEO |
+| [roblox-data](external/categories/data/roblox-data/SKILL.md) | Use when writing, fixing or reviewing Roblox persi | TabooHarmony |
 | [roblox-datastore-persistence](external/categories/data/roblox-datastore-persistence/SKILL.md) | Roblox 数据存储、数据、商店、持久化相关规范与做法 | AshExplained |
+| [roblox-datastore-sessions](external/categories/data/roblox-datastore-sessions/SKILL.md) | Implement session-locked profiles, idempotent writes, heartbeat renewal and fina | reliasdomi |
+| [roblox-datastore](external/categories/data/roblox-datastore/SKILL.md) | Set up or review safe player data persistence for a Roblox game so players never | mvvthw |
 | [roblox-datastores](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-datastores) | Roblox 数据存储、数据、商店相关规范与做法 | sentinelcore |
+| [roblox-server-data](external/categories/data/roblox-server-data/SKILL.md) | Roblox cross-server data: OrderedDataStore leaderboards, MessagingService, Memor | JashanMaan28 |
 | [rodesignerai-roblox-data-saves](external/categories/data/rodesignerai-roblox-data-saves/SKILL.md) | Use when planning, writing or reviewing Roblox pla | RoDesignerAI |
 | [rodrigo-guerraa-roblox-data](external/categories/data/rodrigo-guerraa-roblox-data/SKILL.md) | Roblox player-save persistence: DataStore, Profile | rodrigo-guerraa |
 | [save-systems](external/categories/data/save-systems/SKILL.md) | Engine-agnostic save-system design (what to persis | rodrigo-guerraa |
 
 <a id="networking"></a>
 
-## 🌐 网络多人（9）
+## 🌐 网络多人（15）
 
 | Skill | 用途 | 来源 |
 |---|---|---|
 | [gamedev-roblox-networking](external/categories/networking/gamedev-roblox-networking/SKILL.md) | Roblox client-server networking and anti-exploit: RemoteEvent and Remo | gamedev-skills |
+| [hh7267695-hash-roblox-networking](external/categories/networking/hh7267695-hash-roblox-networking/SKILL.md) | Design Roblox multiplayer replication, remote contracts, snapshots, round and lo | hh7267695-hash |
+| [jamorant404-roblox-remote-security](external/categories/networking/jamorant404-roblox-remote-security/SKILL.md) | >- | jamorant404 |
+| [jashanmaan28-roblox-networking](external/categories/networking/jashanmaan28-roblox-networking/SKILL.md) | Roblox client-server networking: RemoteEvent/RemoteFunction contracts, server va | JashanMaan28 |
 | [luumenlabs-roblox-networking](external/categories/networking/luumenlabs-roblox-networking/SKILL.md) | Use for Roblox multiplayer communication across th | luumenlabs |
 | [nonlooped-roblox-networking](external/categories/networking/nonlooped-roblox-networking/SKILL.md) | Design or audit Roblox client-server remotes, replication, network own | nonlooped |
 | [nonlooped-roblox-teleport](external/categories/networking/nonlooped-roblox-teleport/SKILL.md) | Move Roblox players between places, public servers, or reserved server | nonlooped |
+| [roblox-cross-server-party](external/categories/networking/roblox-cross-server-party/SKILL.md) | 跨服传送与组队 | 自制 |
 | [roblox-networking](external/categories/networking/roblox-networking/SKILL.md) | Roblox 网络同步相关规范与做法 | EL4CTEO |
 | [roblox-remote-events](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-remote-events) | Roblox 远程事件、事件相关规范与做法 | sentinelcore |
+| [roblox-remote-security](external/categories/networking/roblox-remote-security/SKILL.md) | >- | jamorant404 |
+| [roblox-remotes-security](external/categories/networking/roblox-remotes-security/SKILL.md) | Define server-authoritative remote contracts, validate requests cheaply and rate | reliasdomi |
 | [roblox-teleport-matchmaking](external/categories/networking/roblox-teleport-matchmaking/SKILL.md) | Roblox 传送匹配、匹配、对局流程相关规范与做法 | EL4CTEO |
 | [rodrigo-guerraa-roblox-networking](external/categories/networking/rodrigo-guerraa-roblox-networking/SKILL.md) | Roblox client-server networking: RemoteEvents, Rem | rodrigo-guerraa |
 | [tabooharmony-roblox-networking](external/categories/networking/tabooharmony-roblox-networking/SKILL.md) | Use when building, fixing or reviewing client-serv | TabooHarmony |
 
 <a id="performance"></a>
 
-## ⚡ 性能优化（13）
+## ⚡ 性能优化（18）
 
 | Skill | 用途 | 来源 |
 |---|---|---|
 | [crusherfire_roblox-performance](external/categories/performance/crusherfire_roblox-performance/SKILL.md) | Roblox 性能相关规范与做法 | Crusherfire-Media |
 | [goldenyan0-roblox-performance-audit](external/categories/performance/goldenyan0-roblox-performance-audit/SKILL.md) | Find and fix performance problems in a Roblox game with measurements i | Goldenyan0 |
+| [hh7267695-hash-roblox-performance](external/categories/performance/hh7267695-hash-roblox-performance/SKILL.md) | Diagnose and improve Roblox frame time, memory, loading, replication, rendering, | hh7267695-hash |
 | [ivar-anon-roblox-performance](external/categories/performance/ivar-anon-roblox-performance/SKILL.md) | Roblox performance and memory patterns — connectio | ivar-anon |
+| [jashanmaan28-roblox-performance](external/categories/performance/jashanmaan28-roblox-performance/SKILL.md) | Roblox performance: MicroProfiler, Developer Console, frame budgets, --!native,  | JashanMaan28 |
 | [luau-performance](external/categories/performance/luau-performance/SKILL.md) | Use for Luau performance work focused on profiling | luumenlabs |
 | [perf-profile](external/categories/performance/perf-profile/SKILL.md) | Performance profiling guide — what to measure, how | CodePhobiia |
 | [performance-audit](external/categories/performance/performance-audit/SKILL.md) | Find and fix Roblox performance problems with meas | PROROBLOX43 |
 | [rbx-perf-profiling](external/categories/performance/rbx-perf-profiling/SKILL.md) | Analyze fine-grained performance data provided by the MicroProfiler th | Crusherfire-Media |
+| [ridhotamma-roblox-performance](external/categories/performance/ridhotamma-roblox-performance/SKILL.md) | Make Roblox games run smoothly on every device - fix low FPS, stutter, server la | ridhotamma |
 | [roblox-monetization-optimization](external/categories/performance/roblox-monetization-optimization/SKILL.md) | Roblox 变现相关规范与做法 | AshExplained |
-| [roblox-performance](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-performance) | Roblox 性能相关规范与做法 | Crusherfire-Media |
+| [roblox-optimization](external/categories/performance/roblox-optimization/SKILL.md) | Prevents Roblox memory leaks and conserves network bandwidth, frame CPU budget,  | evertyege |
 | [roblox-performance-optimization](external/categories/performance/roblox-performance-optimization/SKILL.md) | Roblox 性能相关规范与做法 | AshExplained |
+| [roblox-performance-profiling](external/categories/performance/roblox-performance-profiling/SKILL.md) | Capture and analyze Roblox MicroProfiler data with LibMP to diagnose CPU, GPU, f | emiliancristea |
+| [roblox-performance](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-performance) | Roblox 性能相关规范与做法 | Crusherfire-Media |
 | [sentinel_roblox-performance](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-performance) | Roblox 性能相关规范与做法 | sentinelcore |
 | [tabooharmony-roblox-performance](external/categories/performance/tabooharmony-roblox-performance/SKILL.md) | Use when profiling, fixing or reviewing Roblox per | TabooHarmony |
 | [vide-performance](external/categories/performance/vide-performance/SKILL.md) | Keeping Vide UI fast in Roblox, and its sounds cached so they play on  | Crusherfire-Media |
 
 <a id="security"></a>
 
-## 🛡️ 安全反作弊（17）
+## 🛡️ 安全反作弊（21）
 
 | Skill | 用途 | 来源 |
 |---|---|---|
@@ -412,23 +562,27 @@
 | [exploit-check](external/categories/security/exploit-check/SKILL.md) | Run a comprehensive security audit checking for co | CodePhobiia |
 | [goldenyan0-roblox-anti-exploit-review](external/categories/security/goldenyan0-roblox-anti-exploit-review/SKILL.md) | Audit a Roblox game for exploit risks and propose defensive fixes, usi | Goldenyan0 |
 | [goldenyan0-roblox-secure-remotes](external/categories/security/goldenyan0-roblox-secure-remotes/SKILL.md) | Design, write or review RemoteEvents, UnreliableRemoteEvents and Remot | Goldenyan0 |
+| [hh7267695-hash-roblox-security](external/categories/security/hh7267695-hash-roblox-security/SKILL.md) | Defensively review and harden owned Roblox experiences at client, asset, HTTP, s | hh7267695-hash |
 | [ivar-anon-roblox-security](external/categories/security/ivar-anon-roblox-security/SKILL.md) | Server-authoritative security patterns for Roblox  | ivar-anon |
+| [jashanmaan28-roblox-security](external/categories/security/jashanmaan28-roblox-security/SKILL.md) | Roblox exploit hardening: authority models, remote abuse, economy and DataStore  | JashanMaan28 |
 | [network-security](external/categories/security/network-security/SKILL.md) | Security audit and hardening for Roblox games - Re | PROROBLOX43 |
 | [nonlooped-roblox-audit](external/categories/security/nonlooped-roblox-audit/SKILL.md) | Audit vanilla Roblox projects (Rojo repos or live Studio places over M | nonlooped |
 | [review](external/categories/security/review/SKILL.md) | Run a structured security, data-safety, performanc | ivar-anon |
+| [ridhotamma-roblox-security](external/categories/security/ridhotamma-roblox-security/SKILL.md) | Protect Roblox games from exploiters and cheaters - threat-model features agains | ridhotamma |
 | [roblox-creator-store-security-audit](external/categories/security/roblox-creator-store-security-audit/SKILL.md) | Roblox 安全、商店相关规范与做法 | AshExplained |
 | [roblox-policy-compliance](external/categories/security/roblox-policy-compliance/SKILL.md) | Roblox 合规、政策相关规范与做法 | AshExplained |
-| [roblox-security](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-security) | Roblox 安全相关规范与做法 | EL4CTEO |
 | [roblox-security-economy](external/categories/security/roblox-security-economy/SKILL.md) | Roblox 安全、经济平衡相关规范与做法 | AshExplained |
+| [roblox-security-qa](external/categories/security/roblox-security-qa/SKILL.md) | Enforces Roblox server-authoritative anti-exploit validation and runs the local  | evertyege |
+| [roblox-security](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-security) | Roblox 安全相关规范与做法 | EL4CTEO |
 | [rodrigo-guerraa-roblox-creator-store-security-audit](external/categories/security/rodrigo-guerraa-roblox-creator-store-security-audit/SKILL.md) | Screen third-party Roblox assets (Creator Store, T | rodrigo-guerraa |
-| [rodrigo-guerraa-roblox-security](external/categories/security/rodrigo-guerraa-roblox-security/SKILL.md) | Hardening Roblox games against exploits: authority | rodrigo-guerraa |
 | [rodrigo-guerraa-roblox-security-economy](external/categories/security/rodrigo-guerraa-roblox-security-economy/SKILL.md) | Build and review security-sensitive Roblox economy | rodrigo-guerraa |
+| [rodrigo-guerraa-roblox-security](external/categories/security/rodrigo-guerraa-roblox-security/SKILL.md) | Hardening Roblox games against exploits: authority | rodrigo-guerraa |
 | [sentinel_roblox-security](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-security) | Roblox 安全相关规范与做法 | sentinelcore |
 | [tabooharmony-roblox-security](external/categories/security/tabooharmony-roblox-security/SKILL.md) | Use when auditing or hardening a Roblox game again | TabooHarmony |
 
 <a id="monetization"></a>
 
-## 💰 变现运营（21）
+## 💰 变现运营（24）
 
 | Skill | 用途 | 来源 |
 |---|---|---|
@@ -436,12 +590,15 @@
 | [economy-designer](external/categories/monetization/economy-designer/SKILL.md) | Design Roblox game economies and monetization - cu | PROROBLOX43 |
 | [gamedev-roblox-simulator-economy](external/categories/monetization/gamedev-roblox-simulator-economy/SKILL.md) | Roblox simulator, tycoon and idle-game economies in Luau: upgrade cost | gamedev-skills |
 | [goldenyan0-roblox-monetization-compliance](external/categories/monetization/goldenyan0-roblox-monetization-compliance/SKILL.md) | Build or audit game passes, developer products, ProcessReceipt, shop p | Goldenyan0 |
+| [jashanmaan28-roblox-monetization](external/categories/monetization/jashanmaan28-roblox-monetization/SKILL.md) | Roblox purchases: game passes, developer products, ProcessReceipt, subscriptions | JashanMaan28 |
 | [monetization-model](external/categories/monetization/monetization-model/SKILL.md) | Guides through designing or auditing the monetizat | CodePhobiia |
 | [nonlooped-roblox-gamepasses](external/categories/monetization/nonlooped-roblox-gamepasses/SKILL.md) | Implement Roblox game passes, developer products, subscriptions, Robux | nonlooped |
+| [reliasdomi-roblox-monetization](external/categories/monetization/reliasdomi-roblox-monetization/SKILL.md) | Implement durable idempotent product receipts, server-side pass ownership and a  | reliasdomi |
 | [retention-analysis](external/categories/monetization/retention-analysis/SKILL.md) | Template-driven analysis of retention metrics. Gui | CodePhobiia |
-| [roblox-analytics](external/categories/monetization/roblox-analytics/SKILL.md) | Use when adding, fixing or auditing Roblox Analyti | TabooHarmony |
 | [roblox-analytics-instrumentation](external/categories/monetization/roblox-analytics-instrumentation/SKILL.md) | Roblox 数据分析、埋点相关规范与做法 | AshExplained |
 | [roblox-analytics-liveops](external/categories/monetization/roblox-analytics-liveops/SKILL.md) | Roblox 数据分析、运营活动相关规范与做法 | EL4CTEO |
+| [roblox-analytics](external/categories/monetization/roblox-analytics/SKILL.md) | Use when adding, fixing or auditing Roblox Analyti | TabooHarmony |
+| [roblox-developer-product-monetization](external/categories/monetization/roblox-developer-product-monetization/SKILL.md) | Developer Product 定价与收据处理 | 自制 |
 | [roblox-economy-balancing](external/categories/monetization/roblox-economy-balancing/SKILL.md) | Roblox 经济平衡、数值平衡相关规范与做法 | AshExplained |
 | [roblox-liveops-roadmap](external/categories/monetization/roblox-liveops-roadmap/SKILL.md) | Roblox 运营活动相关规范与做法 | AshExplained |
 | [roblox-monetization](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-monetization) | Roblox 变现相关规范与做法 | EL4CTEO |
@@ -454,28 +611,52 @@
 | [tabooharmony-roblox-monetization](external/categories/monetization/tabooharmony-roblox-monetization/SKILL.md) | Use when adding, fixing or auditing Roblox purchas | TabooHarmony |
 | [team-economy](external/categories/monetization/team-economy/SKILL.md) | Multi-agent orchestration for economy features. Co | CodePhobiia |
 
+<a id="store-art"></a>
+
+## 🖼️ 商店图与图标（5）
+
+| Skill | 用途 | 来源 |
+|---|---|---|
+| [game-icon-and-thumbnails](external/categories/store-art/game-icon-and-thumbnails/SKILL.md) | Get the game icon and game page thumbnails from the user's Kitpop pack and set t | diaboyy |
+| [gamepass-icons](external/categories/store-art/gamepass-icons/SKILL.md) | Prepare game pass and developer product icons from the user's Kitpop pack, uploa | diaboyy |
+| [logo-sign](external/categories/store-art/logo-sign/SKILL.md) | Put the game logo from the user's Kitpop pack on a sign in their Roblox place (a | diaboyy |
+| [roblox-icon-design](external/categories/store-art/roblox-icon-design/SKILL.md) | Design and produce consistent Roblox game icon families, including abilities, cu | hh7267695-hash |
+| [roblox-image-generation](external/categories/store-art/roblox-image-generation/SKILL.md) | Plan, prompt, generate or edit 2D images for Roblox games, such as concept art,  | hh7267695-hash |
+
 <a id="publishing"></a>
 
-## 🚀 发布增长（22）
+## 🚀 发布增长（34）
 
 | Skill | 用途 | 来源 |
 |---|---|---|
 | [backlink-discovery](external/categories/publishing/backlink-discovery/SKILL.md) | backlink-discovery | kennyzir |
+| [discovery](external/categories/publishing/discovery/SKILL.md) | Use when a user brings a game idea, a reference ("quiero algo como Pet Simulator | moiseseng |
+| [jashanmaan28-roblox-analytics](external/categories/publishing/jashanmaan28-roblox-analytics/SKILL.md) | Roblox AnalyticsService instrumentation: custom, economy, funnel, onboarding and | JashanMaan28 |
+| [jashanmaan28-roblox-publish-checklist](external/categories/publishing/jashanmaan28-roblox-publish-checklist/SKILL.md) | Release gates for publishing or updating a Roblox game: blockers, runtime and pe | JashanMaan28 |
 | [launch-checklist](external/categories/publishing/launch-checklist/SKILL.md) | First launch specific checklist. Soft launch plan, | CodePhobiia |
 | [nonlooped-roblox-open-cloud](external/categories/publishing/nonlooped-roblox-open-cloud/SKILL.md) | Use Roblox Open Cloud REST APIs externally or via in-experience HttpSe | nonlooped |
 | [publish-review](external/categories/publishing/publish-review/SKILL.md) | Pre-publish review checklist for a Roblox experien | CodePhobiia |
 | [release-check](external/categories/publishing/release-check/SKILL.md) | Pre-release validation for a Roblox game or update | PROROBLOX43 |
 | [release-checklist](external/categories/publishing/release-checklist/SKILL.md) | Full release checklist (more comprehensive than pu | CodePhobiia |
+| [release-liveops](external/categories/publishing/release-liveops/SKILL.md) | Use when a Roblox game is ready to publish or soft-launch, when the user asks ab | moiseseng |
+| [reliasdomi-roblox-market-research](external/categories/publishing/reliasdomi-roblox-market-research/SKILL.md) | Research Roblox niches from public charts, game details, votes, passes and produ | reliasdomi |
 | [roblox-community-ops](external/categories/publishing/roblox-community-ops/SKILL.md) | Roblox 社区运营相关规范与做法 | AshExplained |
+| [roblox-creator-hub-launch](external/categories/publishing/roblox-creator-hub-launch/SKILL.md) | Creator Hub 上架清单 | 自制 |
 | [roblox-design-and-launch](external/categories/publishing/roblox-design-and-launch/SKILL.md) | Roblox 设计相关规范与做法 | JoCoding-Inc |
-| [roblox-growth](external/categories/publishing/roblox-growth/SKILL.md) | Use when diagnosing or fixing Roblox growth: Home  | TabooHarmony |
+| [roblox-discovery-first-session](external/categories/publishing/roblox-discovery-first-session/SKILL.md) | Design a measurable first 60/180 seconds and onboarding funnel using dated Roblo | reliasdomi |
+| [roblox-growth-design](external/categories/publishing/roblox-growth-design/SKILL.md) | Roblox growth: Creator Dashboard stats, Home recommendations, retention fixes, e | JashanMaan28 |
 | [roblox-growth-marketing](external/categories/publishing/roblox-growth-marketing/SKILL.md) | Roblox 增长营销、市场调研、增长相关规范与做法 | AshExplained |
+| [roblox-growth](external/categories/publishing/roblox-growth/SKILL.md) | Use when diagnosing or fixing Roblox growth: Home  | TabooHarmony |
 | [roblox-launch-benchmarks](external/categories/publishing/roblox-launch-benchmarks/SKILL.md) | Roblox 基准测试相关规范与做法 | JoCoding-Inc |
 | [roblox-localization-accessibility](external/categories/publishing/roblox-localization-accessibility/SKILL.md) | Roblox 本地化、无障碍相关规范与做法 | AshExplained |
+| [roblox-localization](external/categories/publishing/roblox-localization/SKILL.md) | Roblox localization and player text: translation, LocalizationTables, TextChatSe | JashanMaan28 |
+| [roblox-open-cloud-publish](external/categories/publishing/roblox-open-cloud-publish/SKILL.md) | Prepare and perform guarded Roblox Open Cloud place uploads with a local gate, p | reliasdomi |
+| [roblox-player-psychology](external/categories/publishing/roblox-player-psychology/SKILL.md) | Player-behavior design for Roblox: the first 60 seconds, reward schedules, strea | JashanMaan28 |
 | [roblox-publish-checklist](external/categories/publishing/roblox-publish-checklist/SKILL.md) | Use before publishing, updating or restarting a li | TabooHarmony |
 | [roblox-publishing-discovery](external/categories/publishing/roblox-publishing-discovery/SKILL.md) | Roblox 发布、曝光发现相关规范与做法 | AshExplained |
 | [roblox-release-automation](external/categories/publishing/roblox-release-automation/SKILL.md) | Roblox 发版、自动化相关规范与做法 | JoCoding-Inc |
 | [roblox-release-operations](external/categories/publishing/roblox-release-operations/SKILL.md) | Roblox 发版、运营相关规范与做法 | AshExplained |
+| [roblox-release-readiness](external/categories/publishing/roblox-release-readiness/SKILL.md) | Audit and report Roblox experience release, launch, publish, update, milestone,  | emiliancristea |
 | [rodesignerai-roblox-design-and-launch](external/categories/publishing/rodesignerai-roblox-design-and-launch/SKILL.md) | Use for Roblox game design and release decisions:  | RoDesignerAI |
 | [rodesignerai-roblox-pitfalls](external/categories/publishing/rodesignerai-roblox-pitfalls/SKILL.md) | Use when publishing a place through Open Cloud, lo | RoDesignerAI |
 | [rodesignerai-roblox-release-automation](external/categories/publishing/rodesignerai-roblox-release-automation/SKILL.md) | Use when shipping a Roblox game or update: splits  | RoDesignerAI |
@@ -485,7 +666,7 @@
 
 <a id="workflow"></a>
 
-## 🔁 流程验证（17）
+## 🔁 流程验证（36）
 
 | Skill | 用途 | 来源 |
 |---|---|---|
@@ -493,14 +674,33 @@
 | [ash_handoff](external/categories/workflow/ash_handoff/SKILL.md) | Compact the current conversation into a durable handoff document for a | AshExplained |
 | [code_router](external/categories/workflow/code_router/SKILL.md) | 代码skill路由 | 自制 |
 | [derive_expected_from_live_source](external/categories/workflow/derive_expected_from_live_source/SKILL.md) | 按活源推导 | 自制 |
+| [emiliancristea-roblox-game-design](external/categories/workflow/emiliancristea-roblox-game-design/SKILL.md) | Design, decompose, document, reverse-document, and review Roblox game concepts a | emiliancristea |
+| [extending-gamedev-team](external/categories/workflow/extending-gamedev-team/SKILL.md) | Use when someone wants to add, change or improve a gamedev-team skill, add a new | moiseseng |
 | [external_ai_production_flow](external/categories/workflow/external_ai_production_flow/SKILL.md) | 外部AI强化流程 | 自制 |
 | [functional_gap_list_discipline](external/categories/workflow/functional_gap_list_discipline/SKILL.md) | 功能缺口清单 | 自制 |
+| [game-design-document](external/categories/workflow/game-design-document/SKILL.md) | Use when a discovery brief exists and the game needs its Game Design Document (G | moiseseng |
 | [gh_batch_router](external/categories/workflow/gh_batch_router/SKILL.md) | GH批次skill索引 | 自制 |
 | [goldenyan0-roblox-vault-research](external/categories/workflow/goldenyan0-roblox-vault-research/SKILL.md) | Consult the Roblox Game Development Vault automatically, without being | Goldenyan0 |
+| [hh7267695-hash-roblox-game-design](external/categories/workflow/hh7267695-hash-roblox-game-design/SKILL.md) | Design or tune Roblox core loops, progression, quests, economy, onboarding, diff | hh7267695-hash |
+| [hh7267695-hash-roblox-orchestrator](external/categories/workflow/hh7267695-hash-roblox-orchestrator/SKILL.md) | Coordinate cross-discipline Roblox projects and reviews using the shared Roblox  | hh7267695-hash |
+| [implementing](external/categories/workflow/implementing/SKILL.md) | Use when executing tasks from a milestone plan, writing or changing Luau/Rojo co | moiseseng |
+| [lean-workflow](external/categories/workflow/lean-workflow/SKILL.md) | Minimizes token, context, and time overhead using a compact project map, targete | evertyege |
 | [list_existence_audit](external/categories/workflow/list_existence_audit/SKILL.md) | 清单存在性审计 | 自制 |
 | [mod_visual_verification](external/categories/workflow/mod_visual_verification/SKILL.md) | mod视觉验证 | 自制 |
 | [probe_true_user_path](external/categories/workflow/probe_true_user_path/SKILL.md) | 真用户路径探针 | 自制 |
+| [production-planning](external/categories/workflow/production-planning/SKILL.md) | Use when the GDD, tech design and art bible exist and the next milestone (M0 pro | moiseseng |
+| [ridhotamma-roblox-game-design](external/categories/workflow/ridhotamma-roblox-game-design/SKILL.md) | Design Roblox games that players understand in seconds and come back to - the ho | ridhotamma |
+| [roblox-creative-direction](external/categories/workflow/roblox-creative-direction/SKILL.md) | Turn vague Roblox game briefs into an original player fantasy, creative pillars, | hh7267695-hash |
+| [roblox-game-design](external/categories/workflow/roblox-game-design/SKILL.md) | Roblox game design: core loop, FTUE, level design, economy sources and sinks, re | JashanMaan28 |
+| [roblox-game-plan](external/categories/workflow/roblox-game-plan/SKILL.md) | Plans Roblox game architecture, core gameplay loop, MVP vertical slice, client/s | evertyege |
+| [roblox-orchestrator](external/categories/workflow/roblox-orchestrator/SKILL.md) | Plan and coordinate Roblox features, vertical slices, full games, or production  | hh7267695-hash |
+| [roblox-production-review](external/categories/workflow/roblox-production-review/SKILL.md) | Review Roblox features, screenshots, capture, gameplay or release evidence again | hh7267695-hash |
+| [roblox-prototyping](external/categories/workflow/roblox-prototyping/SKILL.md) | Plan, build, run, and evaluate isolated Roblox prototypes, spikes, proofs of con | emiliancristea |
+| [roblox-review](external/categories/workflow/roblox-review/SKILL.md) | Five-lens audit of Roblox/Luau code (security, data safety, performance, typing, | JashanMaan28 |
+| [roblox-skill-authoring](external/categories/workflow/roblox-skill-authoring/SKILL.md) | Create, adapt, audit, or update project-scoped Codex skills for Roblox workflows | emiliancristea |
 | [sync_duplicated_classification_lists](external/categories/workflow/sync_duplicated_classification_lists/SKILL.md) | 同步分类清单 | 自制 |
+| [technical-design](external/categories/workflow/technical-design/SKILL.md) | Use when a GDD has been approved and the project needs its technical design (arc | moiseseng |
+| [using-gamedev-team](external/categories/workflow/using-gamedev-team/SKILL.md) | Use when starting any conversation about making, designing, planning, building,  | moiseseng |
 | [verify_against_live_truth](external/categories/workflow/verify_against_live_truth/SKILL.md) | 对活真相验证 | 自制 |
 | [verify_mechanism_before_asserting](external/categories/workflow/verify_mechanism_before_asserting/SKILL.md) | 先验机制 | 自制 |
 | [verify_real_effect](external/categories/workflow/verify_real_effect/SKILL.md) | 验真实效果 | 自制 |

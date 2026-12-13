@@ -1,0 +1,20 @@
+# Agents for the roblox-tycoon team, from github.com/msitarzewski/agency-agents (MIT).
+# Install:  ./scripts/install.sh --tool claude-code --agents-file /path/to/roblox-tycoon/team.txt
+Studio Producer
+Game Designer
+Economy Designer
+Level Designer
+Narrative Designer
+Roblox Systems Scripter
+Roblox Experience Designer
+Roblox Avatar Creator
+UI Designer
+Technical Artist
+Game Audio Engineer
+Analytics Reporter
+Application Security Engineer
+Performance Benchmarker
+Evidence Collector
+Reality Checker
+Code Reviewer
+Accessibility Auditor
