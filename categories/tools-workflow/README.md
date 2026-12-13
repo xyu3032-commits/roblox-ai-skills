@@ -1,0 +1,7 @@
+# 工具流程
+
+- **[roblox-pitfalls](roblox-pitfalls/SKILL.md)** — Roblox 避坑相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-pitfalls)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-pitfalls）
+- **[roblox-playtest-qa](roblox-playtest-qa/SKILL.md)** — Roblox 试玩测试、质量保证相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-playtest-qa)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-playtest-qa）
+- **[roblox-social-systems](roblox-social-systems/SKILL.md)** — Roblox 系统相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-social-systems)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-social-systems）
+- **[roblox-text-chat](roblox-text-chat/SKILL.md)** — Roblox Roblox开发相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-text-chat)（MIT，全文在本仓 vendor/EL4CTEO/，原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-text-chat）
+- **[roblox-triage](roblox-triage/SKILL.md)** — Roblox Roblox开发相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-triage)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-triage）
