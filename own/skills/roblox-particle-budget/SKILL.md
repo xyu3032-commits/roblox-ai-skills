@@ -1,149 +1,149 @@
 ---
 name: roblox-particle-budget
-description: 当需要在 Roblox 项目中控制同屏粒子与特效成本、保障移动端帧率时使用，用于设计与实现粒子预算及分级优化策略
+description: Used when needing to control on-screen particle and VFX costs and ensure mobile frame rates in Roblox projects, designed for creating and implementing particle budgets and tiered optimization strategies
 ---
 
-# 粒子预算与移动端优化 SKILL
+# Particle Budget and Mobile Optimization SKILL
 
-## 触发条件
+## Trigger Conditions
 
-1. 项目出现以下任一现象时：
-   - 移动端真机（手机/平板）上帧率明显低于桌面设备。
-   - 战斗、技能或爆炸等场景出现时画面明显卡顿或掉帧。
-   - 玩家同屏人数一多（如 8 人以上）就出现粒子“雪花屏”、画面拖影。
-   - GPU/CPU Profiler 中渲染耗时随特效数量快速上升。
+1. When any of the following symptoms appear in the project:
+   - Frame rate on real mobile devices (phones/tablets) is noticeably lower than on desktop devices.
+   - Severe stuttering or frame drops occur during combat, skill casts, or explosion scenes.
+   - When many players are on screen (e.g., 8+ players), particle visual noise ("snowfall screen") and screen ghosting appear.
+   - Rendering time in GPU/CPU Profiler rises rapidly with the number of visual effects.
 
-2. 需要在以下阶段制定或调整特效策略时：
-   - 新项目开案，要定义统一的“粒子预算表”和“设备分级方案”。
-   - 新增高复杂度特效（大范围爆炸、范围 AOE、持续天气特效等）。
-   - 准备上架移动端（iOS/Android），需针对真机做帧率优化。
+2. When visual effect strategies need to be established or adjusted during the following stages:
+   - Project kickoff, requiring a unified "Particle Budget Sheet" and "Device Tiering Plan".
+   - Adding high-complexity effects (large-area explosions, AOE effects, persistent weather effects, etc.).
+   - Preparing to launch on mobile (iOS/Android), requiring frame rate optimization for real devices.
 
-3. 已经发现如下问题时：
-   - 特效脚本频繁创建/销毁 `ParticleEmitter` / `Beam` / `Trail`。
-   - 有大量透明叠加（烟雾、光柱、能量圈等）覆盖整个屏幕。
-   - 不同机型玩家反馈“有的人不卡、有的人卡到不可玩”。
-
----
-
-## 操作步骤
-
-### 1. 建立粒子与特效预算表
-
-1.1 收集当前特效数据  
-- 输入：现有的所有粒子类资源（`ParticleEmitter` / `Beam` / `Trail` / 其他视觉特效）。  
-- 动作：  
-  1. 按功能分类（例如：技能、受击、环境、UI 特效）。  
-  2. 对每一类列出其使用的对象类型：是否包含 `ParticleEmitter`、`Beam`、`Trail` 等。  
-  3. 手动记录关键参数：  
-     - 对于 `ParticleEmitter`：`Rate`、`Lifetime`、`Speed`、`Rotation`、`Transparency`、`Texture` 尺寸。  
-     - 对于 `Beam`：`Segments`、`Width0/Width1`、材质是否透明。  
-     - 对于 `Trail`：`Lifetime`、`MinLength`、`MaxLength`、材质是否透明。  
-- 输出检查点：  
-  - 至少整理出一个表格（可用表格工具/文档），每行是一个特效原型，每列包含关键参数与使用场景。
-
-1.2 粒子预算基线（逻辑原则，不写死数值）  
-- 输入：目标平台与目标帧率（例如：移动端 30 FPS / 60 FPS）。  
-- 动作：  
-  1. 以“同屏最大粒子数”和“单位时间发射数”作为核心指标。  
-  2. 根据实际项目复杂度拟定一个“基线假设”，例如：  
-     - 每个玩家技能平均同时激活 2 个 `ParticleEmitter`。  
-     - 每个技能的 `Rate` 与 `Lifetime` 相乘，得到大致同时存在粒子数量估算：  
-       - 粒子估算量 ≈ `Rate` × 平均 `Lifetime`。  
-     - 同屏玩家数 × 单人粒子估算量 = 大致同屏总粒子数估算。  
-  3. 阈值如何取值需查官方文档以及结合真机 Profiling：  
-     - 需查官方文档：Roblox 粒子系统性能建议与上限  
-- 输出检查点：  
-  - 有一张“估算表”：每个主要玩法场景（大厅、战斗、Boss 战）都有一个“理论同屏粒子数”估算值。
-
-1.3 同屏特效上限与节流规则  
-- 输入：1.2 步骤的估算表。  
-- 动作：  
-  1. 为每个关键场景定义“同屏粒子预算上限”，包括：  
-     - 单个玩家最大激活技能特效数。  
-     - 每种技能特效同屏最大存在实例数（如：火球最多 10 个）。  
-  2. 制定节流策略：  
-     - 当达到上限时：  
-       - 新特效降级（用简化版、低粒子数版本）。  
-       - 或直接抑制新特效（不再创建新的粒子实例）。  
-     - 优先保留：离玩家最近、对玩法信息最关键的特效。  
-  3. 在服务器或客户端管理器中增加“计数器”：  
-     - 每创建一个特效实例时自增计数，销毁时自减。  
-- 输出检查点：  
-  - 设计文档中有明确文字说明：  
-    - “每名玩家同屏最多 N 个技能粒子实例”。  
-    - “全场景某类技能特效同时最多 M 个”。  
-  - 技术实现计划中有“特效计数与节流模块”。
+3. When the following issues have already been identified:
+   - Effect scripts frequently create/destroy `ParticleEmitter` / `Beam` / `Trail`.
+   - Massive transparent overlap (smoke, light beams, energy rings, etc.) covering the entire screen.
+   - Player feedback across different devices shows "some experience no lag, while for others it is unplayable due to lag."
 
 ---
 
-### 2. 设备分级与特效降级策略
+## Action Steps
 
-2.1 定义设备等级  
-- 输入：产品的主要目标设备（iOS/Android 型号 + PC）。  
-- 动作：  
-  1. 设计统一等级：例如 `Low` / `Medium` / `High`（名称可自定）。  
-  2. 分级依据包括：  
-     - 设备运行内存  
-     - GPU/CPU 性能  
-     - 屏幕分辨率  
-     - 历史运行中检测到的平均帧率（在游戏中可统计）  
-  3. 需查官方文档：Roblox 获取设备性能信息的推荐做法  
-- 输出检查点：  
-  - 文档中写明“设备分级规则”，至少包含：条件 → 等级 的清晰映射。
+### 1. Establish a Particle and VFX Budget Sheet
 
-2.2 粒子参数按等级分配  
-- 输入：设备等级定义 + 1.3 的粒子预算规则。  
-- 动作：  
-  1. 为每一级定义不同的粒子参数与上限策略：  
-     - `Low`：  
-       - 降低 `Rate`。  
-       - 缩短 `Lifetime`。  
-       - 优先关闭远处或弱重要性的特效。  
-     - `Medium`：  
-       - 中等 `Rate` 和 `Lifetime`。  
-       - 适度限制“持续型环境特效”（如雨雪）。  
-     - `High`：  
-       - 使用完整特效方案，但仍保留上限与节流。  
-  2. 对 `Beam` / `Trail` 的分级策略：  
-     - 低档设备尽量减少多段 `Beam`，必要时用简单粒子或贴图替代。  
-     - `Trail` 的 `Lifetime` 与 `MaxLength` 在低档机缩短，以减少尾迹在屏幕上的覆盖长度。  
-  3. 把分级逻辑放入统一“特效管理模块”，避免散落在单个技能脚本。  
-- 输出检查点：  
-  - 有一个分级表：“等级 → 粒子 Rate/Lifetime 缩放比例 → Beam/Trail 简化规则”。  
-  - 代码设计能在运行时根据设备等级动态调整参数。
+1.1 Collect Current VFX Data  
+- Input: All existing particle-based assets (`ParticleEmitter` / `Beam` / `Trail` / other visual effects).  
+- Action:  
+  1. Categorize by function (e.g., skills, hit effects, environment, UI effects).  
+  2. List the object types used for each category: whether they contain `ParticleEmitter`, `Beam`, `Trail`, etc.  
+  3. Manually record key parameters:  
+     - For `ParticleEmitter`: `Rate`, `Lifetime`, `Speed`, `Rotation`, `Transparency`, `Texture` size.  
+     - For `Beam`: `Segments`, `Width0/Width1`, whether the material is transparent.  
+     - For `Trail`: `Lifetime`, `MinLength`, `MaxLength`, whether the material is transparent.  
+- Output Checkpoint:  
+  - At least one table (using table tools/documents) organized, where each row is an effect prototype and each column contains key parameters and usage scenarios.
+
+1.2 Particle Budget Baseline (Logical Principles, No Hardcoded Values)  
+- Input: Target platforms and target frame rates (e.g., Mobile 30 FPS / 60 FPS).  
+- Action:  
+  1. Use "maximum on-screen particle count" and "emission rate per unit time" as core metrics.  
+  2. Draft a "baseline assumption" based on actual project complexity, for example:  
+     - Each player skill activates an average of 2 `ParticleEmitter` instances simultaneously.  
+     - Multiplying `Rate` and `Lifetime` for each skill yields an estimate of roughly co-existing particles:  
+       - Estimated particle count ≈ `Rate` × average `Lifetime`.  
+     - On-screen player count × per-player estimated particle count = rough estimate of total on-screen particles.  
+  3. How to determine threshold values requires checking official documentation and combining real-device Profiling:  
+     - Check official documentation: Roblox Particle System Performance Recommendations and Limits  
+- Output Checkpoint:  
+  - An "Estimation Table": Every main gameplay scene (lobby, combat, Boss fight) has a "theoretical on-screen particle count" estimated value.
+
+1.3 On-Screen VFX Cap and Throttling Rules  
+- Input: The estimation table from Step 1.2.  
+- Action:  
+  1. Define an "on-screen particle budget cap" for each key scene, including:  
+     - Maximum active skill effect instances per player.  
+     - Maximum co-existing instances per skill effect type on screen (e.g., maximum 10 fireballs).  
+  2. Formulate throttling strategies:  
+     - When reaching the cap:  
+       - Downgrade new effects (use simplified, low-particle count versions).  
+       - Or directly suppress new effects (stop creating new particle instances).  
+     - Prioritize keeping: Effects closest to the player and most critical to gameplay information.  
+  3. Add a "counter" in the server or client manager:  
+     - Increment count upon creating an effect instance, decrement upon destruction.  
+- Output Checkpoint:  
+  - Design document clearly states in text:  
+    - "Maximum N skill particle instances per player on screen."  
+    - "Maximum M simultaneous instances of a certain skill effect type across the entire scene."  
+  - Technical implementation plan includes a "VFX Counting and Throttling Module."
 
 ---
 
-### 3. 粒子参数优化：Rate / Lifetime / Texture
+### 2. Device Tiering and VFX Downgrade Strategies
 
-3.1 控制 `Rate` 与 `Lifetime` 的乘积  
-- 输入：1.1 收集的粒子配置。  
-- 动作：  
-  1. 对每个 `ParticleEmitter`，计算：  
-     - 同时存在粒子数上限 ≈ `Rate` × 平均 `Lifetime`。  
-  2. 对于“持续型特效”（如环境火焰、角色脚底尘土）：  
-     - 使用较低 `Rate`，并适当提高单个粒子的可见度（颜色对比、尺寸）。  
-  3. 对于“爆发型特效”（如爆炸）：  
-     - `Lifetime` 适当拉长形成拖尾效果，但配合较低 `Rate` 和有限持续时间；  
-     - 在脚本中设置特效的整体存活时间，结束后禁用或销毁。  
-- 输出检查点：  
-  - 大部分 `ParticleEmitter` 的“估算同时存在粒子数”在可控范围内（基于预算表）。  
-  - 对同一场景的多个粒子发射器，不再随意叠加高 `Rate` 与长 `Lifetime`。
+2.1 Define Device Tiers  
+- Input: Main target devices for the product (iOS/Android models + PC).  
+- Action:  
+  1. Design unified tiers: for example `Low` / `Medium` / `High` (names can be customized).  
+  2. Basis for tiering includes:  
+     - Device RAM  
+     - GPU/CPU performance  
+     - Screen resolution  
+     - Average frame rate detected during historical runs (can be gathered in-game)  
+  3. Check official documentation: Roblox Recommended Practices for Fetching Device Performance Information  
+- Output Checkpoint:  
+  - Document explicitly states "Device Tiering Rules", containing at least: a clear mapping from Conditions → Tier.
 
-3.2 减少纹理尺寸与数量  
-- 输入：特效使用的纹理资源。
+2.2 Allocate Particle Parameters by Tier  
+- Input: Device tier definitions + particle budget rules from 1.3.  
+- Action:  
+  1. Define different particle parameters and cap strategies for each tier:  
+     - `Low`:  
+       - Lower `Rate`.  
+       - Shorten `Lifetime`.  
+       - Prioritize disabling distant or low-importance effects.  
+     - `Medium`:  
+       - Moderate `Rate` and `Lifetime`.  
+       - Moderately limit "persistent environmental effects" (such as rain/snow).  
+     - `High`:  
+       - Use complete VFX schemes, while still maintaining caps and throttling.  
+  2. Tiering strategy for `Beam` / `Trail`:  
+     - For low-end devices, minimize multi-segment `Beam` objects, substituting with simple particles or textures when necessary.  
+     - Shorten `Lifetime` and `MaxLength` of `Trail` objects on low-end devices to reduce tail coverage length on screen.  
+  3. Put tiering logic into a unified "VFX Management Module" to avoid scattering across individual skill scripts.  
+- Output Checkpoint:  
+  - A tiering table exists: "Tier → Particle Rate/Lifetime Scale Ratio → Beam/Trail Simplification Rules".  
+  - Code design allows dynamically adjusting parameters at runtime based on device tier.
 
-## Roblox 平台坑
+---
 
-- 透明叠加是移动端填充率杀手：大面积半透明粒子层叠时帧率先崩，粒子数不多也会卡；先缩粒子尺寸与透明层数，再砍数量。
-- Rate × Lifetime 才是同屏存活粒子数，只看 Rate 会低估预算；Beam/Trail 的段数与纹理同样吃填充率。
-- 特效池复用要重置全部属性（颜色/大小/透明度序列），残留属性会串到下一次播放。
-- 客户端表现与服务端判定分离：粒子只做表现，命中与伤害以服务端为准，低端机降级特效不能影响玩法判定。
-- 离线渲染帧率不算数，移动端真机同屏多玩家放技能时才是预算上限场景。
+### 3. Particle Parameter Optimization: Rate / Lifetime / Texture
 
-## 验证方法
+3.1 Control the Product of Rate and Lifetime  
+- Input: Particle configurations collected in 1.1.  
+- Action:  
+  1. For each `ParticleEmitter`, calculate:  
+     - Co-existing particle upper limit ≈ `Rate` × average `Lifetime`.  
+  2. For "persistent effects" (such as ambient fire, dust under character feet):  
+     - Use lower `Rate`, and appropriately increase single particle visibility (color contrast, size).  
+  3. For "burst effects" (such as explosions):  
+     - Extend `Lifetime` appropriately to create a trail effect, but pair with lower `Rate` and limited duration;  
+     - Set the overall lifespan of the effect in script, disabling or destroying it once completed.  
+- Output Checkpoint:  
+  - The "estimated co-existing particle count" for most `ParticleEmitter` objects remains within controllable range (based on budget table).  
+  - High `Rate` and long `Lifetime` are no longer stacked carelessly across multiple particle emitters in the same scene.
 
-1. 低端安卓真机进满员服，组织同屏集中释放技能，记录帧率与发热。
-2. 逐档切换设备分级（高/中/低），确认降级只减表现不减判定与可读性。
-3. 对照预算表核同屏存活粒子峰值，超预算的特效回炉缩尺寸/降 Rate。
-4. 通过标准：低档真机集中释放时帧率不崩、关键命中反馈仍可读；不达标先砍透明层与粒子尺寸再复测。
+3.2 Reduce Texture Size and Count  
+- Input: Texture assets used by visual effects.
+
+## Roblox Platform Pitfalls
+
+- Transparent blending (overdraw) is a fill rate killer on mobile: when large areas of semi-transparent particles overlap, frame rates collapse first, even with low particle counts; shrink particle size and transparent layers before cutting numbers.
+- Rate × Lifetime is the true count of co-existing on-screen particles; looking only at Rate underestimates the budget; segment count and textures of Beam/Trail also consume fill rate.
+- Effect pool reuse must reset all properties (color/size/transparency sequences); leftover properties will bleed into the next playback.
+- Separate client-side representation from server-side logic: particles are purely visual; hits and damage rely on the server; downgrading effects on low-end devices must not impact gameplay logic.
+- Offline rendering frame rates do not count; multiple players casting skills on screen simultaneously on real mobile devices represents the true budget cap scenario.
+
+## Verification Methods
+
+1. Enter a full server on low-end Android real devices, organize concentrated skill casts on screen, and record frame rates and device heating.
+2. Switch device tiers step-by-step (High/Medium/Low) to confirm that downgrades only reduce visuals without compromising gameplay logic or readability.
+3. Compare against the budget table to audit the peak of co-existing on-screen particles; return over-budget effects to shrink size/reduce Rate.
+4. Pass criteria: Frame rate does not collapse during concentrated casts on low-end real devices, and key hit feedback remains readable; if not met, cut transparent layers and particle sizes first before re-testing.

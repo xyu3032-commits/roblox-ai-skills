@@ -1,78 +1,78 @@
 ---
 name: roblox-developer-product-monetization
-description: 当开发游戏产品并需要设置开发者商品时使用，用于实现有效的收益管理。
+description: Used when developing a game and needing to set up Developer Products to achieve effective monetization management.
 ---
 
-# Developer Product 定价与收据处理
+# Developer Product Pricing and Receipt Handling
 
-## 触发条件
-在 Roblox 上发布游戏，并希望通过开发者商品 (Developer Product) 实现虚拟物品的销售及收益管理。
+## Trigger Conditions
+Publishing a game on Roblox and wanting to implement virtual item sales and monetization management through Developer Products.
 
-## 操作步骤
-1. **选择产品类型**
-   - 输入：决定使用 Developer Product 还是 GamePass。
-   - 输出：确认选择，记录决策理由（如只使用 Developer Product 是可选的口径示例）。
+## Action Steps
+1. **Select Product Type**
+   - Input: Decide whether to use Developer Products or GamePasses.
+   - Output: Confirm the choice and document the rationale (e.g., using only Developer Products as an optional sample standard).
 
-2. **设置开发者商品定价**
-   - 输入：在 Roblox Studio 中，打开「Game Settings」，找到「Monetization」选项。
-   - 输出：合理制定至少两个价格梯度（例：20、50、100 Roblox 代币）。
+2. **Set Developer Product Pricing**
+   - Input: In Roblox Studio, open "Game Settings" and navigate to the "Monetization" section.
+   - Output: Reasonably establish at least two price tiers (e.g., 20, 50, 100 Robux).
 
-3. **创建 Developer Product**
-   - 输入：访问 Roblox 的「Create」栏目，选择「Developer Products」并创建新的产品，输入产品名称和价格。
-   - 输出：成功创建项目并记录产品 ID。
+3. **Create Developer Product**
+   - Input: Go to the "Create" section on Roblox, select "Developer Products", create a new product, and enter the product name and price.
+   - Output: Successfully create the item and record the Product ID.
 
-4. **添加购买逻辑**
-   - 输入：在游戏中嵌入以下脚本逻辑：
+4. **Add Purchase Logic**
+   - Input: Embed the following script logic in the game:
      ```lua
      local productId = <YOUR_PRODUCT_ID>
      local MarketplaceService = game:GetService("MarketplaceService")
 
      MarketplaceService:PromptProductPurchase(player, productId)
      ```
-   - 输出：确保操作成功，并在控制台查看无错误提示。
+   - Output: Ensure the operation succeeds and verify in the console that there are no error messages.
 
-5. **实现 ProcessReceipt 函数**
-   - 输入：在服务器脚本中添加以下函数处理收据：
+5. **Implement the ProcessReceipt Function**
+   - Input: Add the following function in a server script to process receipts:
      ```lua
      local function processReceipt(receiptInfo)
-         -- 处理逻辑，需保证幂等性与防重复
+         -- Processing logic, must ensure idempotency and prevent duplicates
          return Enum.ProductPurchaseDecision.PurchaseGranted
      end
 
      MarketplaceService.ProcessReceipt = processReceipt
      ```
-   - 输出：确保脚本编译通过，无错误。
+   - Output: Ensure the script compiles successfully with no errors.
 
-6. **测试购买功能**
-   - 输入：上传游戏至 Roblox 测试版，真机购买 Developer Product。
-   - 输出：验证真机购买后，ROBLOX 代币正确减少，并响应 ProcessReceipt。
+6. **Test Purchase Functionality**
+   - Input: Upload the game to a Roblox test place and purchase the Developer Product on a real device.
+   - Output: Verify that after real-device purchase, Robux is correctly deducted and `ProcessReceipt` responds.
 
-7. **验证收据**
-   - 输入：在开发者控制台中查看收据日志。
-   - 输出：检查是否有新的购买记录，且数据准确。
+7. **Verify Receipts**
+   - Input: View receipt logs in the Developer Console.
+   - Output: Check whether there are new purchase records and that the data is accurate.
 
-8. **价格显示与真实化**
-   - 输入：确认游戏内显示的价格与开发者商品实际价格一致，是否有误导性信息。
-   - 输出：修正任何价格信息，使之真实化。
+8. **Price Display and Accuracy Verification**
+   - Input: Confirm whether the in-game displayed price matches the actual price of the Developer Product and check for misleading information.
+   - Output: Correct any price information to ensure it is accurate.
 
-9. **处理退款与补发**
-   - 输入：使用 Roblox 开发者控制台查询玩家的购买记录，并应对退款请求。
-   - 输出：根据需要补发物品，并记录处理流程。
+9. **Handle Refunds and Item Re-issuance**
+   - Input: Use the Roblox Developer Console to query players' purchase records and address refund requests.
+   - Output: Re-issue items as needed and document the processing workflow.
 
-## Roblox 平台坑
-- 参数设置：确保产品 ID 正确无误，若输入错误会导致购买失败。
-- 收据一致性：ProcessReceipt 处理函数需唯一归一个服务处理，确保收据不重复处理。
-- 测试环境：真机购买测试需在 Roblox 测试版进行，穿过防火墙的真实设备测试。
+## Roblox Platform Pitfalls
+- Parameter Configuration: Ensure the Product ID is correct; an incorrect ID will cause purchase failures.
+- Receipt Consistency: The `ProcessReceipt` handler function must be assigned to a single service to ensure receipts are not processed redundantly.
+- Test Environment: Real-device purchase testing must be conducted in a Roblox test place using actual devices passing through firewalls.
 
-## 验证方法
-1. **测试购买**
-   - 设备场景步骤：在多个设备（如手机与电脑）上进行购买测试。
-   - 标准检查：确保每次购买后，代币余额均正常减少，并且记录均无误。
+## Verification Methods
+1. **Purchase Testing**
+   - Device Scenario Steps: Perform purchase tests across multiple devices (e.g., mobile phones and PCs).
+   - Standard Checks: Ensure that after each purchase, the Robux balance is correctly deducted and all records are accurate.
 
 2. **Refund Check**
-   - 设备场景步骤：模拟用户申请退款，并测试补发流程。
-   - 标准检查：确保退款处理及时且补发物品能正常到账。
+   - Device Scenario Steps: Simulate a user requesting a refund and test the item re-issuance workflow.
+   - Standard Checks: Ensure that refund handling is prompt and re-issued items arrive properly.
 
-3. **价格真实化验证**
-   - 设备场景步骤：通过玩家反馈与控制台日志查看价格是否一致。
-   - 标准检查：如发现差异，立即修复相关脚本信息。
+3. **Price Accuracy Verification**
+   - Device Scenario Steps: Check whether prices are consistent through player feedback and console logs.
+   - Standard Checks: If discrepancies are found, fix the relevant script information immediately.

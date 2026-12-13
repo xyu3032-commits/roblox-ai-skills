@@ -1,25 +1,25 @@
-# 🧰 Studio工具（26）
+# 🧰 Studio Tools (26)
 
 - [afrxo-roblox-toolchain](afrxo-roblox-toolchain/SKILL.md) — Filesystem-based Roblox development with Rojo + Wally + Luau · afrxo
 - [game-feel](game-feel/SKILL.md) — Engine-agnostic game-feel ( · rodrigo-guerraa
 - [luau-engineer](luau-engineer/SKILL.md) — Write or modify Luau for Roblox the way an experienced Roblo · PROROBLOX43
 - [luumenlabs-roblox-cloud](luumenlabs-roblox-cloud/SKILL.md) — Use for Roblox Open Cloud and external integration work: cho · luumenlabs
 - [ohzw-roblox-open-cloud](ohzw-roblox-open-cloud/SKILL.md) — Resolve and call Roblox Open Cloud REST APIs with API-key au · ohzw
-- [plugin-architect](plugin-architect/SKILL.md) — 构建 AI Skills/Plugins 的标准方法论 (Based on Anthropic Standard) · kennyzir
+- [plugin-architect](plugin-architect/SKILL.md) — Standard methodology for building AI Skills/Plugins (based on Anthropic standards) · kennyzir
 - [roblox-api](roblox-api/SKILL.md) — Use for Roblox Engine API lookup during implementation: find · luumenlabs
 - [roblox-engine](roblox-engine/SKILL.md) — The NoCodeHack Roblox Engine (the · nocodehack
-- [roblox-engine-2026](roblox-engine-2026/SKILL.md) — Roblox 引擎相关规范与做法 · JoCoding-Inc
-- [roblox-open-cloud](roblox-open-cloud/SKILL.md) — Roblox Open Cloud相关规范与做法 · EL4CTEO
-- [roblox-studio-ai-tools](roblox-studio-ai-tools/SKILL.md) — Roblox Studio工作流、工具、AI相关规范与做法 · JoCoding-Inc
-- [roblox-studio-mcp](roblox-studio-mcp/SKILL.md) — Roblox Studio工作流、MCP工具相关规范与做法 · EL4CTEO
-- [roblox-studio-workflow](roblox-studio-workflow/SKILL.md) — Roblox Studio工作流、工作流相关规范与做法 · AshExplained
-- [roblox-toolchain](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-toolchain) — Roblox 工具链、AI相关规范与做法 · github774（外链）
-- [roblox-tooling](roblox-tooling/SKILL.md) — Roblox 工具相关规范与做法 · EL4CTEO
+- [roblox-engine-2026](roblox-engine-2026/SKILL.md) — Roblox engine — conventions & practices · JoCoding-Inc
+- [roblox-open-cloud](roblox-open-cloud/SKILL.md) — Roblox Open Cloud — conventions & practices · EL4CTEO
+- [roblox-studio-ai-tools](roblox-studio-ai-tools/SKILL.md) — Roblox Studio workflow, tools, AI — conventions & practices · JoCoding-Inc
+- [roblox-studio-mcp](roblox-studio-mcp/SKILL.md) — Roblox Studio workflow, MCP tools — conventions & practices · EL4CTEO
+- [roblox-studio-workflow](roblox-studio-workflow/SKILL.md) — Roblox Studio workflow, workflow — conventions & practices · AshExplained
+- [roblox-toolchain](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-toolchain) — Roblox toolchain, AI — conventions & practices · github774 (external link)
+- [roblox-tooling](roblox-tooling/SKILL.md) — Roblox tools — conventions & practices · EL4CTEO
 - [rodesignerai-roblox-studio-ai-tools](rodesignerai-roblox-studio-ai-tools/SKILL.md) — Use when connecting Claude Code to Roblox Studio (official R · RoDesignerAI
 - [rodrigo-guerraa-roblox-dev](rodrigo-guerraa-roblox-dev/SKILL.md) — Roblox/Luau engineering reference (vendored from MSayib/robl · rodrigo-guerraa
 - [rodrigo-guerraa-roblox-studio-mcp](rodrigo-guerraa-roblox-studio-mcp/SKILL.md) — Driving Roblox Studio through its built-in MCP server: readi · rodrigo-guerraa
 - [rodrigo-guerraa-roblox-tooling](rodrigo-guerraa-roblox-tooling/SKILL.md) — Roblox project toolchain: Rojo (serve, build, syncback), Stu · rodrigo-guerraa
-- [rojo_meshid_preservation](rojo_meshid_preservation/SKILL.md) — Rojo保MeshId · 自制
+- [rojo_meshid_preservation](rojo_meshid_preservation/SKILL.md) — Preserving MeshId through Rojo builds · Original
 - [setup](setup/SKILL.md) — Scaffold a professional Roblox project with Rojo, Wally, Sel · ivar-anon
 - [studio-audit](studio-audit/SKILL.md) — Audit a Roblox game that lives in Studio rather than in Rojo · PROROBLOX43
 - [studio-inspect](studio-inspect/SKILL.md) — Inspect the current Roblox Studio state via MCP. Verifies in · CodePhobiia

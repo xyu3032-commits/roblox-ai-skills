@@ -1,47 +1,47 @@
-# 🎮 玩法系统（45）
+# 🎮 Gameplay Systems (45)
 
 - [backlink-intelligence](backlink-intelligence/SKILL.md) — backlink-intelligence · kennyzir
 - [brainstorm](brainstorm/SKILL.md) — Creative ideation — genre exploration, mechanic brainstormin · CodePhobiia
 - [changelog](changelog/SKILL.md) — Generate changelog from git history and design docs. Roblox  · CodePhobiia
-- [figma-to-roblox](figma-to-roblox/SKILL.md) — Roblox Figma转Roblox相关规范与做法 · Crusherfire-Media
+- [figma-to-roblox](figma-to-roblox/SKILL.md) — Roblox Figma to Roblox — conventions & practices · Crusherfire-Media
 - [game-polish](game-polish/SKILL.md) — Polish a Roblox game's feel and presentation - feedback on e · PROROBLOX43
 - [gdd](gdd/SKILL.md) — Create or update a Game Design Document. Use for master GDD  · CodePhobiia
 - [luumenlabs-roblox-data](luumenlabs-roblox-data/SKILL.md) — Use for Roblox persistent data and cross-server state design · luumenlabs
 - [onboard](onboard/SKILL.md) — Onboard a new contributor to the project. Overview of archit · CodePhobiia
 - [patch-notes](patch-notes/SKILL.md) — Generate player-facing patch notes from changelog. Friendly  · CodePhobiia
 - [prototype](prototype/SKILL.md) — Quick prototype workflow — minimal viable implementation, no · CodePhobiia
-- [roblox-admin-tools-observability](roblox-admin-tools-observability/SKILL.md) — Roblox 管理工具、可观测性、工具相关规范与做法 · AshExplained
+- [roblox-admin-tools-observability](roblox-admin-tools-observability/SKILL.md) — Roblox admin tools, observability, tools — conventions & practices · AshExplained
 - [roblox-core](roblox-core/SKILL.md) — Use for foundational Roblox experience development: deciding · luumenlabs
 - [roblox-design-consultant](roblox-design-consultant/SKILL.md) — Interactive design consultant for Roblox objects. Use when t · ohzw
-- [roblox-dev](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-dev) — Roblox 开发相关规范与做法 · github774（外链）
-- [roblox-dev-workflow](roblox-dev-workflow/SKILL.md) — Roblox 工作流、开发相关规范与做法 · JoCoding-Inc
-- [roblox-docs](https://github.com/zilibobi/roblox-skills/tree/main/skills/roblox-docs) — Roblox 文档查询相关规范与做法 · zilibobi（外链）
-- [roblox-game](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-game) — Roblox 游戏开发相关规范与做法 · github774（外链）
-- [roblox-game-data-scraper](roblox-game-data-scraper/SKILL.md) — 从 Roblox 游戏的公开 Trello 看板采集卡片，并提取物品与兑换码结构化数据。适用于无需登录的公开看板资料整理 · kennyzir
-- [roblox-game-development-lifecycle](roblox-game-development-lifecycle/SKILL.md) — Roblox 开发生命周期、游戏开发、开发相关规范与做法 · AshExplained
-- [roblox-game-ideas](roblox-game-ideas/SKILL.md) — Roblox 创意、游戏开发相关规范与做法 · AshExplained
-- [roblox-game-pipeline](roblox-game-pipeline/SKILL.md) — Roblox 开发流水线、游戏开发相关规范与做法 · JoCoding-Inc
-- [roblox-game-ux](roblox-game-ux/SKILL.md) — Roblox 游戏开发相关规范与做法 · AshExplained
+- [roblox-dev](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-dev) — Roblox development — conventions & practices · github774 (external link)
+- [roblox-dev-workflow](roblox-dev-workflow/SKILL.md) — Roblox workflow, development — conventions & practices · JoCoding-Inc
+- [roblox-docs](https://github.com/zilibobi/roblox-skills/tree/main/skills/roblox-docs) — Roblox docs lookup — conventions & practices · zilibobi (external link)
+- [roblox-game](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-game) — Roblox game development — conventions & practices · github774 (external link)
+- [roblox-game-data-scraper](roblox-game-data-scraper/SKILL.md) — Scrape cards from public Trello boards of Roblox games and extract structured item/code data · kennyzir
+- [roblox-game-development-lifecycle](roblox-game-development-lifecycle/SKILL.md) — Roblox development lifecycle, game development, development — conventions & practices · AshExplained
+- [roblox-game-ideas](roblox-game-ideas/SKILL.md) — Roblox game ideas, game development — conventions & practices · AshExplained
+- [roblox-game-pipeline](roblox-game-pipeline/SKILL.md) — Roblox dev pipeline, game development — conventions & practices · JoCoding-Inc
+- [roblox-game-ux](roblox-game-ux/SKILL.md) — Roblox game development — conventions & practices · AshExplained
 - [roblox-homepage-ranking-auditor](roblox-homepage-ranking-auditor/SKILL.md) — Audit a Roblox or game-site homepage against the RB Auto Gol · kennyzir
-- [roblox-market-research](roblox-market-research/SKILL.md) — Roblox 市场调研相关规范与做法 · JoCoding-Inc
-- [roblox-match-flow](roblox-match-flow/SKILL.md) — Roblox 对局流程相关规范与做法 · JoCoding-Inc
+- [roblox-market-research](roblox-market-research/SKILL.md) — Roblox market research — conventions & practices · JoCoding-Inc
+- [roblox-match-flow](roblox-match-flow/SKILL.md) — Roblox match flow — conventions & practices · JoCoding-Inc
 - [roblox-oauth](roblox-oauth/SKILL.md) — Use for Roblox OAuth 2.0 work: registering an OAuth app, cho · luumenlabs
-- [roblox-pitfalls](roblox-pitfalls/SKILL.md) — Roblox 避坑相关规范与做法 · JoCoding-Inc
-- [roblox-project-intake](roblox-project-intake/SKILL.md) — Roblox 项目接入相关规范与做法 · JoCoding-Inc
+- [roblox-pitfalls](roblox-pitfalls/SKILL.md) — Roblox pitfalls — conventions & practices · JoCoding-Inc
+- [roblox-project-intake](roblox-project-intake/SKILL.md) — Roblox project onboarding — conventions & practices · JoCoding-Inc
 - [roblox-site-architect](roblox-site-architect/SKILL.md) — Orchestrate an evidence-backed seven-stage Roblox site growt · kennyzir
-- [roblox-text-chat](roblox-text-chat/SKILL.md) — Roblox Roblox开发相关规范与做法 · EL4CTEO
-- [roblox-to-issues](roblox-to-issues/SKILL.md) — Roblox 转Issue相关规范与做法 · AshExplained
-- [roblox-to-prd](roblox-to-prd/SKILL.md) — Roblox 转PRD相关规范与做法 · AshExplained
+- [roblox-text-chat](roblox-text-chat/SKILL.md) — Roblox Roblox development — conventions & practices · EL4CTEO
+- [roblox-to-issues](roblox-to-issues/SKILL.md) — Roblox convert to issue — conventions & practices · AshExplained
+- [roblox-to-prd](roblox-to-prd/SKILL.md) — Roblox convert to PRD — conventions & practices · AshExplained
 - [rodesignerai-roblox-dev-workflow](rodesignerai-roblox-dev-workflow/SKILL.md) — Use to run a Roblox game from idea to live ops with an AI ag · RoDesignerAI
 - [rodesignerai-roblox-game-pipeline](rodesignerai-roblox-game-pipeline/SKILL.md) — Use FIRST for any new Roblox game, game idea or big feature  · RoDesignerAI
 - [rodesignerai-roblox-market-research](rodesignerai-roblox-market-research/SKILL.md) — Use when ideating or judging a Roblox game idea against the  · RoDesignerAI
 - [rodesignerai-roblox-match-flow](rodesignerai-roblox-match-flow/SKILL.md) — Use when planning or writing a Roblox game with rounds, matc · RoDesignerAI
 - [rodesignerai-roblox-project-intake](rodesignerai-roblox-project-intake/SKILL.md) — Use FIRST when a user starts a new Roblox game, prototype, o · RoDesignerAI
 - [rodrigo-guerraa-roblox-to-issues](rodrigo-guerraa-roblox-to-issues/SKILL.md) — Break a Roblox game plan, PRD or feature idea into small ver · rodrigo-guerraa
-- [setup-roblox-skills](setup-roblox-skills/SKILL.md) — Roblox 技能安装配置相关规范与做法 · AshExplained
+- [setup-roblox-skills](setup-roblox-skills/SKILL.md) — Roblox skill install & setup — conventions & practices · AshExplained
 - [start](start/SKILL.md) — Begin a new Roblox game project or onboard to an existing on · CodePhobiia
 - [team-polish](team-polish/SKILL.md) — Multi-agent orchestration for polish passes. Coordinates gam · CodePhobiia
 - [tech-debt](tech-debt/SKILL.md) — Identify and catalog technical debt with severity and estima · CodePhobiia
 - [wiki-ingest](wiki-ingest/SKILL.md) — Integrate a new source from wiki/raw/ into the curated wiki. · CodePhobiia
 - [youtube-game-keywords](youtube-game-keywords/SKILL.md) — youtube-game-keywords · kennyzir
-- [youtube-game-scout](youtube-game-scout/SKILL.md) — 从 YouTube 订阅内容中抓取并分析新游戏信号，生成带评分和平台分类的游戏发现报告。适用于通过 Chrome CDP · kennyzir
+- [youtube-game-scout](youtube-game-scout/SKILL.md) — Mine YouTube subscriptions for new-game signals and generate scored discovery reports via Chrome CDP · kennyzir

@@ -1,4 +1,4 @@
-## [github774/roblox-claude-skills](https://github.com/github774/roblox-claude-skills)（7）
+## [github774/roblox-claude-skills](https://github.com/github774/roblox-claude-skills)(7)
 
 - **[codex-imagegen](https://github.com/github774/roblox-claude-skills/tree/main/skills/codex-imagegen)**
 - **[gh774_roblox-ui](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-ui)**

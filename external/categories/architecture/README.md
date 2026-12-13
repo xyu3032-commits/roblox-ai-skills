@@ -1,4 +1,4 @@
-# 🏗️ 架构代码（19）
+# 🏗️ Architecture & Code (19)
 
 - [afrxo-roblox-dev](afrxo-roblox-dev/SKILL.md) — How Roblox behaves at runtime. Use whenever writing, reviewi · afrxo
 - [design-review](design-review/SKILL.md) — Comprehensive design document review against GDD standards.  · CodePhobiia
@@ -7,15 +7,15 @@
 - [multi-game-codes-hub](multi-game-codes-hub/SKILL.md) — Generate a Next.js Roblox codes page from validated JSON usi · kennyzir
 - [new-system](new-system/SKILL.md) — Generate a complete, secure client/server gameplay system fo · ivar-anon
 - [proroblox43-roblox-dev](proroblox43-roblox-dev/SKILL.md) — Start here for any Roblox development task (games, systems,  · PROROBLOX43
-- [roblox-architecture](roblox-architecture/SKILL.md) — Roblox 架构相关规范与做法 · EL4CTEO
+- [roblox-architecture](roblox-architecture/SKILL.md) — Roblox architecture — conventions & practices · EL4CTEO
 - [roblox-camera](roblox-camera/SKILL.md) — Use when scripting, fixing or reviewing Roblox cameras: occl · TabooHarmony
-- [roblox-code-maintenance-refactor](roblox-code-maintenance-refactor/SKILL.md) — Roblox 代码维护、重构、代码、AI相关规范与做法 · AshExplained
-- [roblox-code-review](roblox-code-review/SKILL.md) — Roblox 代码审查、代码相关规范与做法 · EL4CTEO
-- [roblox-game-systems](roblox-game-systems/SKILL.md) — Roblox 系统、游戏开发相关规范与做法 · EL4CTEO
-- [roblox-genre-patterns](roblox-genre-patterns/SKILL.md) — Roblox 品类模式相关规范与做法 · AshExplained
-- [roblox-quest-progression-systems](roblox-quest-progression-systems/SKILL.md) — Roblox 任务、成长进度、系统相关规范与做法 · AshExplained
-- [roblox-social-systems](roblox-social-systems/SKILL.md) — Roblox 系统相关规范与做法 · AshExplained
+- [roblox-code-maintenance-refactor](roblox-code-maintenance-refactor/SKILL.md) — Roblox code maintenance, refactoring, code, AI — conventions & practices · AshExplained
+- [roblox-code-review](roblox-code-review/SKILL.md) — Roblox code review, code — conventions & practices · EL4CTEO
+- [roblox-game-systems](roblox-game-systems/SKILL.md) — Roblox systems, game development — conventions & practices · EL4CTEO
+- [roblox-genre-patterns](roblox-genre-patterns/SKILL.md) — Roblox genre patterns — conventions & practices · AshExplained
+- [roblox-quest-progression-systems](roblox-quest-progression-systems/SKILL.md) — Roblox quests, progression, systems — conventions & practices · AshExplained
+- [roblox-social-systems](roblox-social-systems/SKILL.md) — Roblox systems — conventions & practices · AshExplained
 - [roblox-text](roblox-text/SKILL.md) — Use when adding, fixing or reviewing player-facing text: Tex · TabooHarmony
-- [roblox_startup_robustness](roblox_startup_robustness/SKILL.md) — 启动健壮性 · 自制
+- [roblox_startup_robustness](roblox_startup_robustness/SKILL.md) — Startup robustness · Original
 - [tabooharmony-roblox-architecture](tabooharmony-roblox-architecture/SKILL.md) — Use when fixing or reviewing where Roblox code runs and load · TabooHarmony
 - [vehicle-systems](vehicle-systems/SKILL.md) — Build Roblox vehicles - cars, karts, bikes, boats and planes · PROROBLOX43

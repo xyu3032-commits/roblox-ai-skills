@@ -1,189 +1,191 @@
 ---
 name: roblox-cross-server-party
-description: 当 Roblox 项目需要让组队玩家跨 Place 传送、进入同一服务器并处理存档与满员情况时使用，用于实现可恢复的跨服组队流程。
+description: Use when a Roblox project needs to teleport party members across Places, bring them into the same server, and handle saved data and full-server conditions. For implementing a recoverable cross-server party flow.
 ---
 
-# Roblox 跨服传送与组队
+# Roblox Cross-Server Teleportation and Parties
 
-## 触发条件
+## Trigger Conditions
 
-- 玩家组队后需要从一个 Place 前往另一个 Place。
-- 需要让一组玩家尽量进入同一个目标服务器。
-- 需要将队伍送入保留服务器（reserved server）。
-- 传送可能失败，需要回退或重试。
-- 需要跨服务器传递组队信息，并防止玩家存档被并发加载或复制。
-- 目标服务器可能满员，需要排队并在有空位时补位。
+- After forming a party, players need to travel from one Place to another.
+- A group of players should be placed in the same target server whenever possible.
+- The party needs to be sent to a reserved server.
+- Teleports may fail and need a fallback or retry.
+- Party information must be passed across servers, while preventing player data from being loaded concurrently or duplicated.
+- The target server may be full, requiring players to queue and fill vacancies when they become available.
 
-## 操作步骤
+## Procedure
 
-1. **确认 Place 与服务器类型**
-   - 输入：出发 Place、目标 Place、目标体验（Experience）以及队伍成员。
-   - 动作：确认目标 `placeId` 属于预期体验，并决定使用公开服务器还是保留服务器。
-   - 输出：目标 `placeId`、传送策略、需要传送的 `Player` 列表。
-   - 检查点：服务器端验证每位成员仍在当前服务器，队伍成员名单不含重复玩家。
-   - 如果目标 Place、体验边界或权限配置不明确，先查官方文档：TeleportService 跨体验传送与权限要求。
+1. **Confirm the Place and server type**
+   - Input: Source Place, target Place, target Experience, and party members.
+   - Action: Confirm that the target `placeId` belongs to the expected Experience, and decide whether to use a public or reserved server.
+   - Output: Target `placeId`, teleport strategy, and the `Player` list to teleport.
+   - Checkpoint: Validate on the server that each member is still in the current server, and that the party member list contains no duplicate players.
+   - If the target Place, Experience boundary, or permission configuration is unclear, consult the official documentation: TeleportService cross-Experience teleportation and permission requirements.
 
-2. **由服务器确定队伍名单**
-   - 输入：玩家发起的组队传送请求。
-   - 动作：在服务器端读取已确认的队伍状态；不要接受客户端直接提交的任意成员名单作为权威名单。
-   - 输出：服务器确认的队伍成员列表。
-   - 检查点：请求者有权发起传送；成员仍在线；队伍状态在传送准备期间不会被另一项操作改写。
-   - 若队伍状态由多个服务器共同维护，查官方文档：MemoryStoreService 队列与跨服务器协调。
+2. **Determine the party roster on the server**
+   - Input: A player-initiated party teleport request.
+   - Action: Read the confirmed party state on the server; do not accept an arbitrary member list submitted directly by the client as authoritative.
+   - Output: The party member list confirmed by the server.
+   - Checkpoint: The requester is authorized to initiate the teleport; members are still online; and the party state cannot be changed by another operation during teleport preparation.
+   - If party state is maintained by multiple servers, consult the official documentation: MemoryStoreService queues and cross-server coordination.
 
-3. **创建跨服传送凭据**
-   - 输入：服务器确认的队伍、目标 Place。
-   - 动作：用 `HttpService:GenerateGUID(false)` 为本次传送生成唯一 `TransferToken`。
-   - 输出：`TransferToken` 及与之关联的服务器端传送记录。
-   - 检查点：一个传送批次只创建一个 token；token 不能由客户端指定或修改。
-   - 将 token 与队伍标识、目标 Place、创建时间和流程状态保存在服务器端可读取的位置。
-   - 需要跨服务器共享该记录时，选择 `DataStoreService` 或 `MemoryStoreService`，并查官方文档：数据存储服务的数据生命周期与适用场景。
-   - 不要把 token 当作玩家身份验证凭据；接收服务器必须验证其状态和关联信息。
+3. **Create cross-server teleport credentials**
+   - Input: The party confirmed by the server and the target Place.
+   - Action: Use `HttpService:GenerateGUID(false)` to generate a unique `TransferToken` for this teleport.
+   - Output: The `TransferToken` and the associated server-side teleport record.
+   - Checkpoint: Create only one token per teleport batch; the client cannot specify or modify the token.
+   - Store the token with the party identifier, target Place, creation time, and flow status in a location readable by the server.
+   - If this record must be shared across servers, choose `DataStoreService` or `MemoryStoreService`, and consult the official documentation: Data store data lifecycles and use cases.
+   - Do not treat the token as a player authentication credential; the receiving server must validate its status and associated information.
 
-4. **预留目标服务器（需要私有实例时）**
-   - 输入：目标 `placeId`。
-   - 动作：服务器调用 `TeleportService:ReserveServerAsync(placeId)` 获取保留服务器访问码。
-   - 输出：`ReservedServerAccessCode`，以及服务返回的服务器标识信息（如有使用）。
-   - 检查点：调用在服务器端执行；失败时进入传送失败处理，不把访问码发给不可信客户端。
-   - 传送时将访问码设入 `TeleportOptions.ReservedServerAccessCode`。
-   - 需要确认保留服务器访问码的复用、有效性和服务器生命周期时，查官方文档：TeleportService 保留服务器。
+4. **Reserve the target server (for private instances)**
+   - Input: Target `placeId`.
+   - Action: The server calls `TeleportService:ReserveServerAsync(placeId)` to obtain a reserved server access code.
+   - Output: `ReservedServerAccessCode` and any server identifier information returned by the service, if used.
+   - Checkpoint: Make the call on the server; on failure, enter teleport failure handling and do not send the access code to an untrusted client.
+   - Set the access code in `TeleportOptions.ReservedServerAccessCode` when teleporting.
+   - To confirm access code reuse, validity, and server lifecycle, consult the official documentation: TeleportService reserved servers.
 
-5. **准备传送选项**
-   - 输入：目标 Place、`TransferToken`、可选的保留服务器访问码。
-   - 动作：创建 `TeleportOptions`，通过 `SetTeleportData()` 放入最小化的传送上下文，例如 token 和流程版本。
-   - 输出：传送选项对象。
-   - 检查点：不在 `TeleportData` 中放密码、认证密钥或权威存档数据；客户端可读取传送数据，接收端仍需从服务器数据源验证。
-   - 仅在需要保留服务器时设置 `ReservedServerAccessCode`。
-   - 不要自行设置未经验证的 `TeleportOptions` 属性；不确定时查官方文档：TeleportOptions 属性与传送数据。
+5. **Prepare teleport options**
+   - Input: Target Place, `TransferToken`, and an optional reserved server access code.
+   - Action: Create `TeleportOptions` and use `SetTeleportData()` to pass minimal teleport context, such as the token and flow version.
+   - Output: The teleport options object.
+   - Checkpoint: Do not put passwords, authentication keys, or authoritative saved data in `TeleportData`; clients can read teleport data, so the receiving server must still validate it using a server-side data source.
+   - Set `ReservedServerAccessCode` only when a reserved server is needed.
+   - Do not set unverified `TeleportOptions` properties yourself; when in doubt, consult the official documentation: TeleportOptions properties and teleport data.
 
-6. **将全队作为一个传送批次传送**
-   - 输入：目标 `placeId`、服务器确认的玩家列表、`TeleportOptions`。
-   - 动作：服务器调用 `TeleportService:TeleportAsync(placeId, players, teleportOptions)`。
-   - 输出：全队传送请求的执行结果。
-   - 检查点：将同一队伍放在同一次 `TeleportAsync` 调用中，以请求进入同一目标服务器。
-   - 这表示同一批次传送请求，不承诺一定进入同一服务器；须按平台行为和目标服务器容量处理失败。
-   - 不要对队伍成员逐个调用传送并假设他们会被分配到同一服务器。
+6. **Teleport the entire party as one batch**
+   - Input: Target `placeId`, the player list confirmed by the server, and `TeleportOptions`.
+   - Action: The server calls `TeleportService:TeleportAsync(placeId, players, teleportOptions)`.
+   - Output: The result of the party teleport request.
+   - Checkpoint: Include the same party in a single `TeleportAsync` call to request that they enter the same target server.
+   - This submits a teleport request as one batch; it does not guarantee that everyone will enter the same server. Handle failures according to platform behavior and target server capacity.
+   - Do not call teleport separately for each party member and assume they will be assigned to the same server.
 
-7. **处理同步传送错误**
-   - 输入：`TeleportAsync` 调用。
-   - 动作：用 `pcall` 捕获调用期间抛出的错误；记录目标 Place、队伍批次、错误信息和 token 的非敏感标识。
-   - 输出：成功发起的请求，或可供回退流程处理的错误。
-   - 检查点：失败时更新传送记录状态，释放尚未使用的组队占用，并向玩家显示可重试的状态。
-   - 不要仅凭调用未抛错就认定玩家已经进入目标服务器。
+7. **Handle synchronous teleport errors**
+   - Input: A `TeleportAsync` call.
+   - Action: Use `pcall` to catch errors thrown during the call; record the target Place, party batch, error information, and a non-sensitive identifier for the token.
+   - Output: A successfully initiated request or an error that the fallback flow can handle.
+   - Checkpoint: On failure, update the teleport record status, release any unused party reservations, and show players a status they can retry.
+   - Do not assume that players have entered the target server just because the call did not throw an error.
 
-8. **处理传送初始化失败事件**
-   - 输入：玩家传送初始化失败。
-   - 动作：服务器监听 `TeleportService.TeleportInitFailed`，按事件提供的玩家、结果、错误信息、目标 Place 和传送选项记录失败。
-   - 输出：玩家级别的失败记录与回退决策。
-   - 检查点：玩家仍在当前服务器时，保持其可继续游戏或重新排队；避免对同一失败事件立即无限重试。
-   - 事件参数和可用的 `TeleportResult` 值如有变动，查官方文档：TeleportInitFailed 与 TeleportResult。
-   - 将需要重试的玩家按队伍策略处理；不要悄悄把失败玩家从队伍中移除。
+8. **Handle teleport initialization failure events**
+   - Input: A player teleport initialization failure.
+   - Action: The server listens to `TeleportService.TeleportInitFailed` and records the failure using the player, result, error information, target Place, and teleport options provided by the event.
+   - Output: A player-level failure record and fallback decision.
+   - Checkpoint: If the player is still in the current server, keep them able to continue playing or requeue; avoid immediately retrying the same failed event indefinitely.
+   - If event parameters or available `TeleportResult` values change, consult the official documentation: TeleportInitFailed and TeleportResult.
+   - Handle players who need to retry according to the party strategy; do not silently remove failed players from the party.
 
-9. **在目标服务器接收传送上下文**
-   - 输入：玩家加入目标服务器。
-   - 动作：服务器读取 `Player:GetJoinData()` 中的 `TeleportData`，取出 `TransferToken`。
-   - 输出：待验证的传送上下文。
-   - 检查点：拒绝缺失、格式错误、过期或与服务器端传送记录不匹配的 token。
-   - 通过 `GetJoinData()` 可取得的字段、来源 Place 信息及其信任边界，查官方文档：Player:GetJoinData。
-   - 不把客户端界面传回的数据当作服务器验证结果。
+9. **Receive teleport context on the target server**
+   - Input: A player joining the target server.
+   - Action: The server reads `TeleportData` from `Player:GetJoinData()` and extracts the `TransferToken`.
+   - Output: Teleport context pending validation.
+   - Checkpoint: Reject missing, malformed, expired, or server-side-record-mismatched tokens.
+   - For fields available through `GetJoinData()`, source Place information, and trust boundaries, consult the official documentation: Player:GetJoinData.
+   - Do not treat data returned through the client interface as server validation results.
 
-10. **用 token 与会话锁领取存档**
-    - 输入：已验证的 `TransferToken`、玩家身份标识、目标服务器会话标识。
-    - 动作：在共享数据存储中原子检查并更新玩家的会话锁；只有满足传送记录和锁状态条件的目标会话才可以领取存档。
-    - 输出：该玩家的存档领取结果与会话锁状态。
-    - 检查点：跨服交接使用 `TransferToken` 与会话锁防止复制；同一份存档不能由源服务器和目标服务器同时写入。
-    - 用 `DataStoreService` 的 `UpdateAsync` 实现依赖旧值的原子更新；不要用分开的读取和写入模拟原子锁。
-    - 锁记录应包含能区分会话的信息和可判定失效的时间信息；释放锁时再次核对持有者，避免误删新会话的锁。
-    - 锁的并发语义、重试行为、键名与数据大小限制，查官方文档：DataStoreService UpdateAsync 与数据存储限制。
-    - 设计锁超时和服务器异常退出后的恢复规则；不要仅依靠 `PlayerRemoving` 释放锁。
+10. **Claim saved data using the token and session lock**
+    - Input: A validated `TransferToken`, player identifier, and target server session identifier.
+    - Action: Atomically check and update the player's session lock in shared data storage; only a target session that meets the teleport record and lock state requirements may claim the saved data.
+    - Output: The player's saved data claim result and session lock state.
+    - Checkpoint: Use `TransferToken` and a session lock for cross-server handoff to prevent duplication; the source and target servers must not write to the same saved data at the same time.
+    - Use `DataStoreService` `UpdateAsync` for atomic updates that depend on the old value; do not simulate an atomic lock with separate reads and writes.
+    - The lock record should include information that distinguishes sessions and time information that can determine expiration; when releasing a lock, verify the holder again to avoid deleting a lock owned by a new session.
+    - For lock concurrency semantics, retry behavior, key names, and data size limits, consult the official documentation: DataStoreService UpdateAsync and data store limits.
+    - Design recovery rules for lock timeouts and unexpected server shutdowns; do not rely only on `PlayerRemoving` to release locks.
 
-11. **按顺序初始化目标玩家**
-    - 输入：已进入目标服务器且传送上下文通过验证的玩家。
-    - 动作：先为玩家分配地皮，再创建角色，最后加载并应用存档。
-    - 输出：玩家完成出生并进入可玩状态。
-    - 检查点：流程严格遵循“分地皮 → 生角色 → 加载存档”；在存档尚未成功领取和应用前，不允许玩家操作会覆盖存档的游戏功能。
-    - 各游戏的地皮系统与角色创建实现不同，按项目现有服务器端接口接入；不要假定 Roblox 提供通用地皮服务。
-    - 任一步失败时暂停玩家交互，按项目规则重试或安全退出，并保留可恢复的会话状态。
+11. **Initialize target players in order**
+    - Input: A player who has entered the target server and whose teleport context has passed validation.
+    - Action: Assign a plot to the player first, create their character next, and then load and apply their saved data.
+    - Output: The player has spawned and is ready to play.
+    - Checkpoint: Follow the strict order “assign plot → create character → load saved data”; do not let the player use game features that could overwrite saved data until the data has been successfully claimed and applied.
+    - Plot systems and character creation differ between games; integrate with the project's existing server-side interfaces. Do not assume Roblox provides a generic plot service.
+    - If any step fails, pause player interaction, retry or exit safely according to project rules, and preserve recoverable session state.
 
-12. **处理目标服务器满员**
-    - 输入：队伍传送请求或目标服务器拒绝接收的结果。
-    - 动作：将无法进入的队伍或成员写入服务器端等待队列，并保留其队伍关系与 `TransferToken` 关联。
-    - 输出：明确的排队状态和可检查的队列记录。
-    - 检查点：满员时采用“排队补位”：有空位后从队列取出下一组符合条件的玩家，再发起传送。
-    - 补位前重新验证玩家在线状态、队伍成员、目标 Place、token 状态与存档锁状态。
-    - 若队列跨服务器共享，选择 `MemoryStoreService` 或经设计的持久化方案；队列读写方法、可见性超时和容量限制，查官方文档：MemoryStoreQueue。
-    - 不假定一次传送失败就代表服务器一定满员；依据失败结果分类，无法判断时记录为未知失败并进入可恢复队列。
-    - 队列清理应处理玩家离线、队伍解散、token 失效和重复入队，避免同一队伍被重复补位。
+12. **Handle a full target server**
+    - Input: A party teleport request or a result indicating that the target server rejected the party.
+    - Action: Add the party or members who could not enter to a server-side waiting queue, preserving their party relationship and association with the `TransferToken`.
+    - Output: A clear queued status and an inspectable queue record.
+    - Checkpoint: When the server is full, use “queue and fill vacancies”: once a space is available, take the next eligible group from the queue and initiate a teleport.
+    - Before filling a vacancy, revalidate player online status, party members, target Place, token status, and saved data lock status.
+    - If the queue is shared across servers, choose `MemoryStoreService` or a designed persistence solution; consult the official documentation for queue read and write methods, visibility timeouts, and capacity limits: MemoryStoreQueue.
+    - Do not assume one failed teleport means the server is definitely full; classify failures based on the result, and record unclassifiable failures as unknown before placing them in a recoverable queue.
+    - Queue cleanup should handle offline players, disbanded parties, invalid tokens, and duplicate entries to prevent the same party from being sent to fill a vacancy more than once.
 
-13. **定义传送失败回退**
-    - 输入：同步错误、`TeleportInitFailed`、目标服务器验证失败或入服初始化失败。
-    - 动作：按错误阶段决定保留队伍、回到可继续游戏状态、重试排队或终止本次传送。
-    - 输出：玩家可理解的状态；服务器端流程状态与存档锁状态一致。
-    - 检查点：只有确认玩家仍在源服务器且目标端未领取存档时，才允许源端恢复存档写入权。
-    - 若目标端已领取存档，必须先完成交接或按锁规则恢复，不能让源端同时继续写。
-    - 对每次重试使用明确的状态迁移和次数策略；不确定平台错误是否可重试时，查官方文档：TeleportService 错误处理与传送结果。
+13. **Define teleport failure fallback**
+    - Input: A synchronous error, `TeleportInitFailed`, target server validation failure, or join initialization failure.
+    - Action: Decide whether to keep the party, return to a playable state, retry via the queue, or terminate the teleport based on the failure stage.
+    - Output: A status players can understand, with server-side flow status consistent with saved data lock status.
+    - Checkpoint: Allow the source server to regain saved data write access only after confirming that the player is still on the source server and the target has not claimed the saved data.
+    - If the target has claimed the saved data, complete the handoff or recover according to the lock rules first; the source must not continue writing at the same time.
+    - Use explicit state transitions and retry limits for each attempt; if it is unclear whether a platform error is retryable, consult the official documentation: TeleportService error handling and teleport results.
 
-14. **记录并检查端到端状态**
-    - 输入：传送批次、队伍成员、目标 Place 和会话锁变更。
-    - 动作：记录阶段时间、服务器端关联 ID、失败类别和状态迁移；日志不记录访问码或敏感存档内容。
-    - 输出：可追踪的传送批次记录。
-    - 检查点：能从源端确认请求、目标端确认 token、存档锁领取和入服初始化完成。
-    - 清理完成或失效的队列记录和传送记录；清理前确认不会影响尚未完成的重试。
+14. **Record and inspect end-to-end status**
+    - Input: Teleport batch, party members, target Place, and session lock changes.
+    - Action: Record stage timestamps, server-side correlation IDs, failure categories, and state transitions; do not log access codes or sensitive saved data.
+    - Output: A traceable teleport batch record.
+    - Checkpoint: Confirm the request at the source, token at the target, saved data lock claim, and completion of join initialization.
+    - Clean up completed or invalid queue and teleport records; before cleanup, confirm they will not affect an unfinished retry.
 
-## Roblox 平台坑
+## Roblox Platform Pitfalls
 
-- 跨 Place 传送必须由服务器发起；客户端不能代替服务器决定目标 Place、队友名单或保留服务器访问码。
-- `TeleportAsync` 传送一组玩家，是请求将队伍作为一个批次传送；目标容量、玩家状态和平台失败仍可能导致部分或全部玩家无法完成传送。
-- `TeleportData` 用于传递有限的上下文，不应当作安全的存档通道或授权凭据。目标服务器必须通过服务器端数据源验证 token。
-- 传送不能保证只依赖一次 API 调用就完成。同步错误和 `TeleportInitFailed` 都要纳入状态管理。
-- 保留服务器访问码是需要保护的服务器端信息。传送目标、访问码如何复用，以及空置服务器生命周期，需查官方文档：TeleportService 保留服务器生命周期。
-- `DataStoreService` 适合持久化跨会话数据；跨服短期协调是否适合使用 `MemoryStoreService`，需按数据用途和生命周期查官方文档：MemoryStoreService 与 DataStoreService。
-- `UpdateAsync` 的回调可能在冲突时再次执行。回调应避免不可重复的外部副作用；具体回调约束查官方文档：GlobalDataStore UpdateAsync。
-- 会话锁必须包含可校验的持有者信息。只设置一个布尔值无法判断锁属于哪个服务器，也无法安全处理过期或重入。
-- 存档锁超时太短可能让仍在运行的服务器失去所有权；超时太长则可能延迟故障恢复。按保存频率、服务器关闭流程和恢复策略设计，并用故障场景验证。
-- 满员排队补位需要明确记录队伍和玩家状态。只在客户端显示“等待中”无法保证队伍不会重复入队或被多个服务器同时取出。
-- 队列顺序、队列保留时间、存储限额、传送人数上限及错误码细节会受平台规则影响；不确定时查官方文档：TeleportService 限制、MemoryStoreQueue 限制、DataStore 限制。
-- Studio、测试环境和已发布体验在传送能力与配置上可能不同。需要发布环境验证时，查官方文档：TeleportService 测试与发布要求。
+- Cross-Place teleports must be initiated by the server; the client cannot decide the target Place, teammate list, or reserved server access code on behalf of the server.
+- Teleporting a group of players with `TeleportAsync` requests that the party be sent as one batch; target capacity, player state, and platform failures can still prevent some or all players from completing the teleport.
+- `TeleportData` is for passing limited context and should not be treated as a secure saved data channel or authorization credential. The target server must validate the token through a server-side data source.
+- A teleport is not guaranteed to complete with a single API call. Both synchronous errors and `TeleportInitFailed` must be included in state management.
+- Reserved server access codes are server-side information that must be protected. Consult the official documentation for teleport targets, access code reuse, and idle server lifecycle: TeleportService reserved server lifecycle.
+- `DataStoreService` is suitable for persistent cross-session data; to determine whether `MemoryStoreService` is appropriate for short-term cross-server coordination, consult the official documentation based on the data's purpose and lifecycle: MemoryStoreService and DataStoreService.
+- The `UpdateAsync` callback may run again in the event of a conflict. Avoid non-repeatable external side effects in the callback; consult the official documentation for callback constraints: GlobalDataStore UpdateAsync.
+- A session lock must include verifiable holder information. A single Boolean value cannot identify which server owns the lock or safely handle expiration or re-entry.
+- If a saved data lock timeout is too short, a server that is still running may lose ownership; if it is too long, fault recovery may be delayed. Design based on save frequency, server shutdown procedures, and recovery strategy, and validate with failure scenarios.
+- Filling vacancies from a full-server queue requires explicit records of party and player status. Showing “Waiting” only on the client cannot ensure that the party is not enqueued repeatedly or taken by multiple servers at once.
+- Queue order, queue retention time, storage limits, teleport player limits, and error code details depend on platform rules; when in doubt, consult the official documentation: TeleportService limits, MemoryStoreQueue limits, DataStore limits.
+- Teleport capabilities and configuration may differ between Studio, test environments, and published Experiences. To validate in a published environment, consult the official documentation: TeleportService testing and publishing requirements.
 
-## 验证方法
+## Verification Methods
 
-1. **单队伍进入同一目标 Place**
-   - 设备场景：至少两名测试玩家组成队伍；使用已发布且配置完成的体验。
-   - 步骤：从源 Place 发起一次队伍传送；在目标服务器查看各玩家的 `TransferToken` 验证结果和服务器实例标识。
-   - 通过标准：所有成功传送的队员使用同一批次上下文；服务器记录能关联到同一传送批次；没有客户端决定的目标或队员名单。
-   - 失败排查：检查目标 `placeId`、体验权限、`TeleportAsync` 错误和 `TeleportInitFailed` 记录；确认是否因容量或玩家状态导致部分失败。
+1. **Send one party to the same target Place**
+   - Device scenario: At least two test players form a party; use a published and fully configured Experience.
+   - Steps: Initiate one party teleport from the source Place; check each player's `TransferToken` validation result and server instance identifier on the target server.
+   - Pass criteria: All successfully teleported party members use the same batch context; server records can be associated with the same teleport batch; the client did not decide the target or member list.
+   - Troubleshooting: Check the target `placeId`, Experience permissions, `TeleportAsync` errors, and `TeleportInitFailed` records; confirm whether capacity or player state caused partial failures.
 
-2. **保留服务器组队传送**
-   - 设备场景：两名以上测试玩家，需要进入专用实例。
-   - 步骤：服务器为目标 Place 获取保留服务器访问码；将访问码设置到传送选项；一次传送整个队伍。
-   - 通过标准：队员进入预期的保留服务器；访问码没有通过客户端可读界面或日志泄漏。
-   - 失败排查：检查 `ReserveServerAsync` 结果、目标 Place 配置、传送选项和官方文档中的访问码生命周期规则。
+2. **Teleport a party to a reserved server**
+   - Device scenario: Two or more test players need to enter a dedicated instance.
+   - Steps: The server obtains a reserved server access code for the target Place; sets the access code in the teleport options; and teleports the entire party in one call.
+   - Pass criteria: Party members enter the expected reserved server; the access code is not leaked through client-readable interfaces or logs.
+   - Troubleshooting: Check the `ReserveServerAsync` result, target Place configuration, teleport options, and the access code lifecycle rules in the official documentation.
 
-3. **传送失败回退**
-   - 设备场景：使用可控的无效目标配置或制造目标不可用条件；不得用真实玩家存档做破坏性测试。
-   - 步骤：发起传送，观察同步错误与 `TeleportInitFailed`；检查源端队伍状态、提示和存档锁。
-   - 通过标准：玩家仍留在源服务器时可以按设计继续游戏或重试；源端不会在目标端已经领取存档时恢复写权限。
-   - 失败排查：按错误阶段查看日志；确认失败事件绑定在服务器端、重试有状态保护、锁释放核对了持有者。
+3. **Teleport failure fallback**
+   - Device scenario: Use a controlled invalid target configuration or create a target unavailable condition; do not use real player saved data for destructive testing.
+   - Steps: Initiate a teleport, observe synchronous errors and `TeleportInitFailed`, and check the source party state, user notifications, and saved data lock.
+   - Pass criteria: If players remain on the source server, they can continue playing or retry as designed; the source does not restore write access if the target has already claimed the saved data.
+   - Troubleshooting: Check logs by failure stage; confirm the failure event is connected on the server, retries are protected by state, and lock release verifies the holder.
 
-4. **跨服数据与会话锁防复制**
-   - 设备场景：两个服务器会话同时尝试领取同一玩家存档。
-   - 步骤：使用同一玩家标识并发执行锁领取；再用另一个有效或无效 `TransferToken` 重试。
-   - 通过标准：只有满足 token 与锁规则的一个会话获得存档写权限；另一个会话无法覆盖存档；过期锁按既定恢复规则处理。
-   - 失败排查：检查锁更新是否使用原子 `UpdateAsync`、回调是否可重复执行、token 是否与服务器端传送记录关联。
+4. **Prevent duplication with cross-server data and session locks**
+   - Device scenario: Two server sessions simultaneously attempt to claim the same player's saved data.
+   - Steps: Attempt to claim the lock concurrently using the same player identifier; then retry with another valid or invalid `TransferToken`.
+   - Pass criteria: Only one session that meets the token and lock rules receives saved data write access; the other session cannot overwrite the saved data; expired locks are handled according to the established recovery rules.
+   - Troubleshooting: Check that lock updates use atomic `UpdateAsync`, that callbacks can be executed repeatedly, and that the token is associated with a server-side teleport record.
 
-5. **入服初始化顺序**
-   - 设备场景：使用可识别的测试地皮与测试存档。
-   - 步骤：传送玩家进入目标服务器；记录分地皮、角色创建、存档领取和应用的先后时间。
-   - 通过标准：执行顺序为“分地皮 → 生角色 → 加载存档”；存档未应用成功前玩家不能触发会写入数据的交互。
-   - 失败排查：检查初始化状态机是否允许并行步骤、失败时是否暂停交互、存档锁是否仍由正确会话持有。
+5. **Join initialization order**
+   - Device scenario: Use a recognizable test plot and test saved data.
+   - Steps: Teleport a player to the target server; record the order and timestamps of plot assignment, character creation, saved data claim, and saved data application.
+   - Pass criteria: The order is “assign plot → create character → load saved data”; the player cannot trigger interactions that write data until the saved data has been applied successfully.
+   - Troubleshooting: Check whether the initialization state machine allows parallel steps, whether interaction is paused on failure, and whether the saved data lock is still held by the correct session.
 
-6. **满员排队补位**
-   - 设备场景：用多名测试玩家或受控服务器容量条件让目标无法立即接收完整队伍。
-   - 步骤：发起传送；确认未进入的队伍进入服务器端等待队列；制造或等待空位后运行补位流程。
-   - 通过标准：队伍保留在队列中；有空位后重新验证成员和 token，再传送下一组；同一队伍没有重复补位。
-   - 失败排查：检查队列取出与标记状态是否原子协调、玩家离线清理、重复入队去重和目标端容量判断。
+6. **Fill vacancies from a full-server queue**
+   - Device scenario: Use multiple test players or controlled server capacity conditions to prevent the target from immediately accepting the entire party.
+   - Steps: Initiate a teleport; confirm that the party members who could not enter are added to a server-side waiting queue; create or wait for a vacancy, then run the fill process.
+   - Pass criteria: The party remains in the queue; when a vacancy becomes available, members and token are revalidated before the next group is teleported; the same party is not sent to fill a vacancy more than once.
+   - Troubleshooting: Check whether queue removal and status marking are coordinated atomically, and verify offline player cleanup, duplicate entry deduplication, and target capacity checks.
 
-7. **多人重复请求与离线成员**
-   - 设备场景：队长连续发起请求，传送准备期间有一名队员离线。
-   - 步骤：重复点击传送并让队员离线；检查服务器端队伍状态、排队记录和 token。
-   - 通过标准：不会为同一队伍创建并执行互相冲突的传送批次；离线成员不会被当作已成功传送；流程能按项目策略重组或取消队伍传送。
-   - 失败排查：检查队伍状态锁、重复请求去重、玩家在线校验以及传送状态是否在创建 token 前完成协调。
+7. **Repeated requests and offline members**
+   - Device scenario: The party leader repeatedly initiates requests, and one party member goes offline during teleport preparation.
+   - Steps: Click teleport repeatedly and take a member offline; check server-side party state, queue records, and token.
+   - Pass criteria: Conflicting teleport batches are not created and executed for the same party; offline members are not treated as successfully teleported; the flow can regroup or cancel the party teleport according to project policy.
+   - Troubleshooting: Check the party state lock, duplicate request deduplication, player online validation, and whether teleport state is coordinated before creating the token.
+
+---

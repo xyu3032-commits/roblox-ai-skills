@@ -1,258 +1,258 @@
 ---
 name: roblox-device-screenshot-verification
-description: 当 Roblox 项目需要通过真机截图验收场景、界面或视觉返修结果时使用，用于建立可信截图证据、逐项判图、排查同类缺陷并分离代码验证与真机结论。
+description: Use when a Roblox project needs to accept scenes, interfaces, or visual rework results through real-device screenshots, to establish reliable screenshot evidence, review images item by item, investigate related defects, and separate code verification from real-device conclusions.
 ---
 
-# Roblox 真机截图判图流程
+# Roblox Real-Device Screenshot Review Workflow
 
-## 触发条件
+## Trigger Conditions
 
-- 新增或修改场景、建筑、室内布局、界面、文本、本地化、相机体验后，需要确认玩家实际看到的效果。
-- 用户报告黑面板、内容截断、语言反转、遮挡、墙体消失或新用户没有房子。
-- 自动化测试已通过，但修复尚无对应版本的真机截图证明。
-- 离线渲染、Studio 预览、设备模拟与真机结果不一致。
-- 多个界面或建筑共用组件，需要防止只修截图中的一个实例。
-- 发布前需要覆盖目标设备、横竖屏、语言和新老用户路径。
-- 本流程已有验证事实：离线渲染曾把墙画没，不能用离线图替代真机事实。
-- 本流程已有验证事实：截图暴露过黑面板、截断、语言反转和新用户没房子。
-- 本流程已有验证事实：测试全过不等于修好，视觉问题必须重新真机判图。
-- 上述事实是既有案例，不代表当前构建必然存在相同问题或相同根因。
+- After adding or modifying scenes, buildings, interior layouts, interfaces, text, localization, or camera experiences, the actual effect seen by players needs to be confirmed.
+- A user reports a black panel, truncated content, reversed language direction, occlusion, disappearing walls, or a new user not having a house.
+- Automated tests have passed, but the fix does not yet have real-device screenshot evidence from the corresponding version.
+- Offline rendering, Studio preview, device emulation, and real-device results are inconsistent.
+- Multiple interfaces or buildings share components, creating a need to prevent only one instance shown in a screenshot from being fixed.
+- Before release, the target devices, orientations, languages, and new and existing user paths need to be covered.
+- An established fact from this workflow: offline rendering once made walls disappear, so offline images cannot replace real-device evidence.
+- An established fact from this workflow: screenshots have exposed black panels, truncation, reversed language direction, and new users without houses.
+- An established fact from this workflow: passing all tests does not mean the issue is fixed; visual issues must be reviewed again on a real device.
+- The facts above are from existing cases and do not mean that the current build necessarily has the same issue or root cause.
 
-## 操作步骤
+## Procedure
 
-1. **确认执行条件与权限**
-   - 输入：项目位置、目标体验、待验版本、设备资源、测试账号与修改授权。
-   - 动作：确认能否运行客户端、取得原始截图、查看代码和日志、提交修复。
-   - 动作：区分本助手可直接操作的环节与需要设备操作者执行的环节。
-   - 动作：没有真机访问能力时，只准备测试包与采集指令，不模拟真机完成状态。
-   - 输出：`execution_scope`，记录可执行项、阻塞项、负责人。
-   - 检查点：不得伪称已经启动客户端、截图、读日志或完成设备验收。
+1. **Confirm execution conditions and permissions**
+   - Input: project location, target experience, version to verify, device resources, test accounts, and authorization to make changes.
+   - Action: Confirm whether the client can be run, original screenshots can be obtained, code and logs can be inspected, and fixes can be submitted.
+   - Action: Distinguish the steps this assistant can perform directly from those that require a device operator.
+   - Action: Without real-device access, prepare only the test package and capture instructions; do not simulate completion of real-device verification.
+   - Output: `execution_scope`, recording executable items, blocked items, and owners.
+   - Checkpoint: Do not falsely claim to have launched the client, captured screenshots, read logs, or completed device acceptance.
 
-2. **固定验收对象**
-   - 输入：缺陷描述、设计稿、文本表、场景清单和项目已有验收标准。
-   - 动作：把“看起来不对”改写为可观察问题，例如按钮文字被裁切、应有房屋缺失。
-   - 动作：为每项分配 `issue_id`，记录预期画面、出现条件和影响对象。
-   - 动作：确认验收标准来自需求或负责人，不把个人偏好写成产品要求。
-   - 输出：`acceptance_matrix`，每项包含 `expected`、`scenario_id`、`evidence_required`。
-   - 检查点：没有设计基准的美术判断标记为待确认，不直接宣布通过。
+2. **Define the acceptance targets**
+   - Input: defect descriptions, design files, text tables, scene lists, and the project's existing acceptance criteria.
+   - Action: Rewrite “looks wrong” as an observable issue, such as button text being clipped or an expected house being missing.
+   - Action: Assign an `issue_id` to each item and record the expected image, occurrence conditions, and affected objects.
+   - Action: Confirm that acceptance criteria come from the requirements or owner; do not turn personal preferences into product requirements.
+   - Output: `acceptance_matrix`, with each item containing `expected`, `scenario_id`, and `evidence_required`.
+   - Checkpoint: Mark visual judgments without a design baseline as pending confirmation; do not directly declare them passed.
 
-3. **建立证据目录与命名**
-   - 输入：本轮 `run_id` 与目标构建标识。
-   - 动作：建立 `artifacts/device-verification/<run_id>/`。
-   - 动作：建立 `original/`、`annotated/`、`metrics/`、`logs/`、`reports/` 子目录。
-   - 动作：文件名使用 `<scenario_id>__<device_id>__<capture_id>.png`。
-   - 动作：保留原始文件；画框、放大、脱敏和拼图另存，不覆盖原图。
-   - 输出：`manifest.json` 与可追溯的截图文件集合。
-   - 检查点：每张图都能对应设备、场景、版本、账号状态和采集时间。
+3. **Establish the evidence directory and naming convention**
+   - Input: The current `run_id` and target build identifier.
+   - Action: Create `artifacts/device-verification/<run_id>/`.
+   - Action: Create the `original/`, `annotated/`, `metrics/`, `logs/`, and `reports/` subdirectories.
+   - Action: Use `<scenario_id>__<device_id>__<capture_id>.png` for filenames.
+   - Action: Preserve original files; save boxes, enlargements, redacted versions, and collages separately without overwriting the originals.
+   - Output: `manifest.json` and a traceable collection of screenshot files.
+   - Checkpoint: Every image must correspond to a device, scene, version, account state, and capture time.
 
-4. **设计设备与用户状态矩阵**
-   - 输入：项目实际支持的设备、屏幕方向、输入方式、语言和账号路径。
-   - 动作：至少覆盖可用的手机与桌面真机；平板、主机等按产品支持范围加入。
-   - 动作：选择不同实际视口形状，而不是只更换设备名称。
-   - 动作：覆盖首次进入的新用户、已有存档用户及发生过问题的状态。
-   - 动作：缺少目标设备时记录 `blocked`，模拟器结果只作补充。
-   - 输出：`scenario_matrix`，每行明确设备、方向、语言、状态、路径与预期。
-   - 检查点：不能用一个设备的成功替代整个矩阵的成功。
+4. **Design the device and user-state matrix**
+   - Input: The devices, screen orientations, input methods, languages, and account paths actually supported by the project.
+   - Action: Cover at least the available mobile and desktop real devices; add tablets, consoles, and other devices within the product's support scope.
+   - Action: Select different actual viewport shapes rather than only changing device names.
+   - Action: Cover first-time new users, users with existing saves, and states in which issues have occurred.
+   - Action: When a target device is unavailable, record `blocked`; use emulator results only as supplementary evidence.
+   - Output: `scenario_matrix`, with each row specifying the device, orientation, language, state, path, and expectation.
+   - Checkpoint: Success on one device cannot replace success across the entire matrix.
 
-5. **确认客户端实际运行版本**
-   - 输入：目标构建标识、部署记录和可用的版本展示机制。
-   - 动作：通过项目已有版本信息核对客户端；没有机制时增加经授权的调试标识。
-   - 动作：确认进入的是目标体验与目标 Place，记录重新进入或连接目标测试环境的过程。
-   - 动作：代码仓库提交、发布结果、当前运行客户端分别记录，不默认三者一致。
-   - 输出：`build_identity`、`place_context`、`version_confirmation_method`。
-   - 检查点：无法确认运行版本时，截图仅作线索，不能用于关闭对应修复。
+5. **Confirm the actual client version in use**
+   - Input: Target build identifier, deployment records, and available version display mechanisms.
+   - Action: Verify the client through the project's existing version information; when no mechanism exists, add an authorized debug identifier.
+   - Action: Confirm that the target experience and target Place were entered, and record the process of re-entering or connecting to the target test environment.
+   - Action: Record the code repository commit, release result, and currently running client separately; do not assume that all three are identical.
+   - Output: `build_identity`, `place_context`, and `version_confirmation_method`.
+   - Checkpoint: When the running version cannot be confirmed, screenshots are only clues and cannot be used to close the corresponding fix.
 
-6. **制定可信截图规格**
-   - 输入：场景类型、默认游玩方式、项目相机基准与设备信息。
-   - 动作：使用真实客户端截图，保留完整画面，不用离线重绘图或设计合成图替代。
-   - 动作：空间验收采用站立玩家的眼高机位，不用俯视自由相机掩盖问题。
-   - 动作：第一人称以正常站立视角为准；第三人称补充默认游玩视角，并标注眼高辅助视角。
-   - 动作：使用正常缩放，即项目默认或已确认的玩家基准，不为拍全而临时拉远。
-   - 动作：记录视角模式、站位、朝向和可复现的场景标记；不擅自设定通用眼高数值。
-   - 动作：界面按实际游玩显示比例采集，不缩小界面、不隐藏异常控件。
-   - 输出：`capture_spec`，包含眼高机位、正常缩放与真实视口约定。
-   - 检查点：特殊镜头只能作为辅助证据，不能替代正常游玩图。
+6. **Define a trustworthy screenshot specification**
+   - Input: Scene type, default play style, project camera baseline, and device information.
+   - Action: Use screenshots from the real client, preserving the complete image; do not substitute offline redraws or design composites.
+   - Action: For spatial acceptance, use an eye-height camera position from a standing player; do not use a free overhead camera to conceal issues.
+   - Action: Use a normal standing view for first-person scenes; supplement third-person scenes with the default play view and label any eye-height auxiliary view.
+   - Action: Use normal zoom, based on the project's default or confirmed player baseline; do not temporarily zoom out to fit everything into the image.
+   - Action: Record the view mode, position, facing direction, and reproducible scene markers; do not arbitrarily set a universal eye-height value.
+   - Action: Capture interfaces at the display scale used during actual play; do not shrink the interface or hide abnormal controls.
+   - Output: `capture_spec`, including the eye-height camera position, normal zoom, and real viewport conventions.
+   - Checkpoint: Special camera views may serve as supplementary evidence only and cannot replace normal play images.
 
-7. **记录真实视口与截图坐标**
-   - 输入：设备原始截图、窗口状态和客户端可提供的视口信息。
-   - 动作：记录 `image_width_px`、`image_height_px`、方向及桌面窗口或全屏状态。
-   - 动作：截图含窗口边框或系统区域时，记录客户端内容矩形 `viewport_rect_px`。
-   - 动作：分别记录截图像素尺寸与引擎视口尺寸，不假定二者相同。
-   - 动作：若需在客户端读取相机视口，可使用 `Workspace.CurrentCamera.ViewportSize`，先检查当前相机存在。
-   - 动作：记录截图坐标到视口坐标的映射依据；无法证明映射时只做截图空间量测。
-   - 输出：`viewport_metadata`，注明图像原点为左上角，`x` 向右、`y` 向下。
-   - 检查点：不得把经过聊天软件缩放的预览尺寸当成真实设备视口。
+7. **Record the real viewport and screenshot coordinates**
+   - Input: Original device screenshots, window state, and viewport information provided by the client.
+   - Action: Record `image_width_px`, `image_height_px`, orientation, and whether the desktop client is windowed or fullscreen.
+   - Action: When a screenshot includes a window border or system area, record the client content rectangle as `viewport_rect_px`.
+   - Action: Record screenshot pixel dimensions and engine viewport dimensions separately; do not assume they are identical.
+   - Action: If the camera viewport must be read in the client, use `Workspace.CurrentCamera.ViewportSize`, after first checking that the current camera exists.
+   - Action: Record the basis for mapping screenshot coordinates to viewport coordinates; when the mapping cannot be proven, measure only in screenshot space.
+   - Output: `viewport_metadata`, specifying that the image origin is at the top left, with `x` increasing to the right and `y` increasing downward.
+   - Checkpoint: Do not treat a preview size scaled by chat software as the actual device viewport.
 
-8. **按路径采集，而不是只拍最终好看的画面**
-   - 输入：`scenario_matrix`、`capture_spec` 与测试账号。
-   - 动作：从进入体验开始执行步骤，覆盖加载、出生、房屋分配、打开界面和关键交互。
-   - 动作：对异步出现的对象记录进入、状态完成和异常停留三个阶段。
-   - 动作：等待条件来自项目业务状态；没有明确条件时记录实际等待过程，不无限等待到画面变好。
-   - 动作：每个关键场景采集正常视角全图，问题区域另补细节图。
-   - 动作：保留异常首次出现的截图；后续恢复不删除前面的失败证据。
-   - 输出：原始截图、`capture_sequence` 与对应客户端或服务端日志。
-   - 检查点：截图必须能证明用户实际经过的状态，而非手工摆出的最终状态。
+8. **Capture paths instead of only attractive final images**
+   - Input: `scenario_matrix`, `capture_spec`, and test accounts.
+   - Action: Execute the steps from entering the experience onward, covering loading, spawning, house assignment, interface opening, and key interactions.
+   - Action: For objects that appear asynchronously, record three stages: entry, completed state, and abnormal persistence.
+   - Action: Base waiting conditions on project business state; when no clear condition exists, record the actual waiting process instead of waiting indefinitely until the image looks correct.
+   - Action: Capture a full image from the normal view for every key scene, with additional detail images for problem areas.
+   - Action: Preserve the screenshot from the first appearance of an issue; do not delete earlier failure evidence after later recovery.
+   - Output: Original screenshots, `capture_sequence`, and corresponding client or server logs.
+   - Checkpoint: Screenshots must prove that the user actually passed through the state rather than showing a manually arranged final state.
 
-9. **先自挑毛病，再看实现解释**
-   - 输入：原始截图与验收预期，不先使用“代码已经修了”作为判断依据。
-   - 动作：先按正常观看比例检查可读性、空间完整性、视觉层级与核心对象存在性。
-   - 动作：再按原始像素查看黑面板、截断、重叠、异常留白和边缘瑕疵。
-   - 动作：核对语言选择、句意方向、按钮语义、文本排列与图标方向。
-   - 动作：确认新用户确实拥有或获得可使用的房屋，不只看到远处有一栋建筑。
-   - 动作：每张图记录发现的问题与已检查但未发现异常的项目。
-   - 输出：`self_review`，每条关联 `capture_id`、可见事实和待验证假设。
-   - 检查点：用“图中面板呈黑色”描述事实，不直接断言某个渲染属性是根因。
+9. **Find problems independently before considering implementation explanations**
+   - Input: Original screenshots and acceptance expectations; do not use “the code has already been fixed” as the basis for judgment.
+   - Action: First check readability, spatial completeness, visual hierarchy, and the presence of core objects at normal viewing scale.
+   - Action: Then inspect the original pixels for black panels, truncation, overlap, abnormal empty space, and edge defects.
+   - Action: Check language selection, semantic direction, button meaning, text arrangement, and icon direction.
+   - Action: Confirm that a new user actually owns or obtains a usable house rather than merely seeing a building in the distance.
+   - Action: Record the issues found in each image and the items checked without finding abnormalities.
+   - Output: `self_review`, with each entry linked to a `capture_id`, visible facts, and hypotheses requiring verification.
+   - Checkpoint: Describe the fact as “the panel appears black in the image”; do not directly claim that a particular rendering property is the root cause.
 
-10. **查同类全家**
-    - 输入：已发现问题、组件目录、场景实例及其生成路径。
-    - 动作：查找共享组件、模板、样式、本地化键和创建逻辑。
-    - 动作：枚举同一组件的所有变体、状态与承载页面，不只搜索可见名称。
-    - 动作：建筑问题同时检查同模板的不同朝向、楼层、房型与动态生成实例。
-    - 动作：文本问题同时检查同语言、其他长度文本和对应交互状态。
-    - 动作：建立 `family_inventory`，逐项标记受影响、未受影响、未验证。
-    - 输出：同类范围清单及新增的真机采集场景。
-    - 检查点：共享修复需要回归代表性实例；未覆盖的分支不得隐去。
+10. **Check the entire family of related instances**
+    - Input: Discovered issues, component directories, scene instances, and their creation paths.
+    - Action: Find shared components, templates, styles, localization keys, and creation logic.
+    - Action: Enumerate all variants, states, and host pages of the same component; do not search only for visible names.
+    - Action: For building issues, also check different orientations, floors, house types, and dynamically generated instances using the same template.
+    - Action: For text issues, also check the same language, other text lengths, and corresponding interaction states.
+    - Action: Create `family_inventory`, marking each item as affected, unaffected, or unverified.
+    - Output: A scope list for related instances and newly added real-device capture scenarios.
+    - Checkpoint: Shared fixes require regression coverage of representative instances; uncovered branches must remain visible.
 
-11. **进行像素级量测**
-    - 输入：原始截图、明确的目标区域、设计基准和允许偏差。
-    - 动作：在图像工具中读取坐标；需要自动处理时可使用已安装的 Pillow，并记录工具版本。
-    - 动作：矩形统一用 `[x0, y0, x1, y1)`；宽度为 `x1 - x0`，高度为 `y1 - y0`。
-    - 动作：记录文本边缘、容器边缘、可交互控件边缘及遮挡区域的位置。
-    - 动作：计算边距、交叠面积、可见宽高；跨设备比较时另记录相对视口比例。
-    - 动作：文字已经被截断时，不能仅从可见像素推导完整文字宽度，应补充布局信息或完整参考图。
-    - 动作：黑色区域可量测面积与位置，但不能只凭颜色认定缺陷。
-    - 输出：`metrics.csv`，字段为 `capture_id,region_id,metric,value,unit,reference,result`。
-    - 检查点：阈值必须来自项目验收标准；未定义阈值时报告量测值与待确认项。
+11. **Perform pixel-level measurements**
+    - Input: Original screenshots, clearly defined target regions, design baselines, and permitted tolerances.
+    - Action: Read coordinates in an image tool; when automated processing is needed, Pillow may be used if installed, and its version must be recorded.
+    - Action: Use `[x0, y0, x1, y1)` consistently for rectangles; width is `x1 - x0`, and height is `y1 - y0`.
+    - Action: Record the positions of text edges, container edges, interactive control edges, and occluded regions.
+    - Action: Calculate margins, overlap areas, and visible width and height; for cross-device comparisons, also record proportions relative to the viewport.
+    - Action: When text has already been truncated, do not infer the complete text width from visible pixels alone; supplement it with layout information or a complete reference image.
+    - Action: The area and position of a black region may be measured, but a defect cannot be identified from color alone.
+    - Output: `metrics.csv`, with fields `capture_id,region_id,metric,value,unit,reference,result`.
+    - Checkpoint: Thresholds must come from project acceptance criteria; when no threshold is defined, report the measured value and the item requiring confirmation.
 
-12. **对比修复前后，排除不可比证据**
-    - 输入：修复前后截图及其元数据。
-    - 动作：核对版本、设备、方向、站位、朝向、缩放、语言和业务状态。
-    - 动作：使用并排图与局部放大图；放大图标注倍率，不替代原图。
-    - 动作：静态区域可做像素差分，动态人物、动画、阴影和加载变化单独标记。
-    - 动作：不得通过拉伸截图或移动缺陷区域来制造对齐效果。
-    - 输出：`comparison_report`，包含可比项、不可比项和差异解释。
-    - 检查点：“差异减少”不自动等于正确，仍须逐项满足预期。
+12. **Compare before and after fixes while excluding incomparable evidence**
+    - Input: Before and after screenshots and their metadata.
+    - Action: Verify the version, device, orientation, position, facing direction, zoom, language, and business state.
+    - Action: Use side-by-side images and local enlargements; label the enlargement factor, and do not use enlarged images as a replacement for the originals.
+    - Action: Static regions may be pixel-differenced; dynamic characters, animations, shadows, and loading changes must be marked separately.
+    - Action: Do not create artificial alignment by stretching screenshots or moving the problem area.
+    - Output: `comparison_report`, containing comparable items, incomparable items, and explanations of differences.
+    - Checkpoint: “The difference has decreased” does not automatically mean the result is correct; each expectation must still be satisfied.
 
-13. **分离代码已证与待真机判**
-    - 输入：代码差异、自动化结果、截图、量测与日志。
-    - 动作：建立 `code_status` 与 `device_visual_status` 两个独立字段。
-    - 动作：代码状态使用 `passed`、`failed`、`not_run`；只描述实际执行过的检查。
-    - 动作：真机状态使用 `passed`、`failed`、`pending`、`blocked`，按场景分别记录。
-    - 动作：例如模板引用测试通过，但新用户房屋尚未真机出现，应记录 `passed / pending`。
-    - 动作：截图无法证明的交互、持久化和权限正确性，另列功能验证项。
-    - 输出：双轨验证表，每条结论附证据路径。
-    - 检查点：禁止把“测试全过”改写成“视觉已修复”。
+13. **Separate verified code from pending real-device review**
+    - Input: Code differences, automated results, screenshots, measurements, and logs.
+    - Action: Establish two independent fields: `code_status` and `device_visual_status`.
+    - Action: Use `passed`, `failed`, and `not_run` for code status; describe only checks that were actually run.
+    - Action: Use `passed`, `failed`, `pending`, and `blocked` for real-device status, recorded separately by scenario.
+    - Action: For example, if the template reference test passes but the new user's house has not yet appeared on a real device, record `passed / pending`.
+    - Action: List interaction, persistence, and permission correctness that screenshots cannot prove as separate functional verification items.
+    - Output: A two-track verification table, with an evidence path attached to every conclusion.
+    - Checkpoint: Do not rewrite “all tests passed” as “the visual issue has been fixed.”
 
-14. **提出并执行最小返修**
-    - 输入：已确认缺陷、同类范围、候选根因与修改权限。
-    - 动作：先用日志、实例状态和最小复现验证根因，再修改共享源或具体实例。
-    - 动作：避免仅对截图中的坐标打补丁；确需设备特例时记录依据和影响范围。
-    - 动作：每次修复保存代码差异、执行相应测试，并重新获取目标版本真机图。
-    - 输出：`repair_checklist`，每条只写一句可执行返修指令。
-    - 格式：`[issue_id] 在 <scope> 修正 <observable_problem>，覆盖 <family>，用 <scenario_id> 的 <evidence> 按 <criterion> 复验。`
-    - 检查点：返修指令必须包含对象、问题、同类范围和复验方式，不能只写“优化一下”。
+14. **Propose and execute the minimum rework**
+    - Input: Confirmed defects, related-instance scope, candidate root causes, and authorization to modify.
+    - Action: First verify the root cause using logs, instance state, and a minimal reproduction, then modify the shared source or specific instance.
+    - Action: Avoid patching only the coordinates shown in a screenshot; when a device-specific exception is necessary, record its basis and scope of impact.
+    - Action: For each fix, save the code difference, run the relevant tests, and obtain new real-device images from the target version.
+    - Output: `repair_checklist`, with each item containing one executable rework instruction.
+    - Format: `[issue_id] Fix <observable_problem> in <scope>, cover <family>, and reverify using <evidence> from <scenario_id> against <criterion>.`
+    - Checkpoint: A rework instruction must include the object, problem, related-instance scope, and verification method; “optimize it” alone is insufficient.
 
-15. **交付结论并决定是否关闭**
-    - 输入：所有场景记录、双轨验证表、未解决项和返修清单。
-    - 动作：汇总本轮通过、失败、待真机判和阻塞场景，说明缺失覆盖。
-    - 动作：只关闭证据完整且达到标准的缺陷；其他项保持明确状态。
-    - 动作：交付原图索引、标注图、量测表、日志索引、版本信息及一句话返修清单。
-    - 输出：`reports/final.md`，结论顺序为实际结果、证据、未验证范围、下一步。
-    - 检查点：最终结论不得比证据覆盖范围更宽。
+15. **Deliver the conclusion and decide whether to close**
+    - Input: All scenario records, the two-track verification table, unresolved items, and the rework checklist.
+    - Action: Summarize the scenarios that passed, failed, are pending real-device review, or are blocked this round, and state the missing coverage.
+    - Action: Close only defects with complete evidence that meet the standard; keep all other items in explicit states.
+    - Action: Deliver the original image index, annotated images, measurement table, log index, version information, and one-line rework checklist.
+    - Output: `reports/final.md`, with conclusions ordered as actual results, evidence, unverified scope, and next steps.
+    - Checkpoint: The final conclusion must not cover a wider scope than the evidence.
 
-## Roblox 平台坑
+## Roblox Platform Pitfalls
 
-- **离线渲染不是运行事实**：曾发生离线渲染把墙画没；先核对真机，不据此直接删除或重建墙体。
-- **Studio 与真机不同**：模拟器可辅助检查布局，但不能证明实际设备的呈现、触控或性能表现。
-- **发布与运行版本不同步**：发布成功不能单独证明当前客户端已运行目标版本。
-- **空间对象可能尚未就绪**：区分对象未创建、未复制到客户端、流式加载未完成及实际不可见。
-- 涉及流式加载行为或配置时，需查官方文档：Workspace 流式加载与实例可用性。
-- **黑面板不只有一种原因**：分别检查背景设计、资源加载、层级遮挡、可见性和渲染内容。
-- 涉及 `ViewportFrame` 时，需查官方文档：ViewportFrame 相机、光照及渲染支持范围。
-- **墙体不可见不能直接归因**：分别核对实例存在性、变换、透明表现、遮挡、网格朝向和客户端状态。
-- 涉及网格渲染细节时，需查官方文档：MeshPart 双面渲染与材质行为。
-- **截图不等于可点击**：按钮可见不能证明触控命中、焦点移动或输入事件正常。
-- **设备分辨率不等于界面可用区**：系统区域、窗口边框及界面内边距应分别记录。
-- 涉及屏幕安全区和 GUI 内边距时，需查官方文档：ScreenGui 安全区与屏幕内边距。
-- **布局会相互作用**：检查父子容器尺寸、布局对象、自动尺寸、裁剪和文本约束的组合。
-- 涉及具体布局属性时，需查官方文档：GuiObject 裁剪、AutomaticSize 与 UI 布局对象。
-- **语言反转需要语义证据**：合法的从右到左语言不能仅因排列不同被判错。
-- 涉及本地化和文本方向时，需查官方文档：Roblox 本地化与从右到左文本支持。
-- **新用户没有房子可能是链路问题**：检查初始化、分配、生成、加载与进入路径，不只检查建筑模板。
-- 新用户测试使用授权测试环境或专用账号，不清除真实玩家数据来制造测试条件。
-- 涉及存档隔离时，需查官方文档：DataStore 测试环境、访问配置与数据隔离。
-- **不存在通用验收数值**：眼高、边距、等待时间和像素容差由项目确定，不冒充平台限制。
-- 对无法确认的 API、属性、服务和限制值，统一写成「需查官方文档：<主题>」，确认前不加入执行代码。
+- **Offline rendering is not runtime evidence**: Offline rendering once made walls disappear; verify on a real device first and do not directly delete or rebuild walls based on it.
+- **Studio and real devices differ**: The emulator can assist with layout checks but cannot prove actual device presentation, touch input, or performance.
+- **Release and runtime versions can be out of sync**: A successful release alone cannot prove that the current client is running the target version.
+- **Spatial objects may not be ready yet**: Distinguish between an object not being created, not replicated to the client, streaming not being complete, and the object actually being invisible.
+- When streaming behavior or configuration is involved, consult the official documentation: Workspace streaming and instance availability.
+- **Black panels have multiple possible causes**: Check the background design, resource loading, layer occlusion, visibility, and rendered content separately.
+- When `ViewportFrame` is involved, consult the official documentation: ViewportFrame cameras, lighting, and rendering support.
+- **An invisible wall cannot be assigned a cause directly**: Check instance existence, transforms, transparency behavior, occlusion, mesh orientation, and client state separately.
+- When mesh rendering details are involved, consult the official documentation: MeshPart double-sided rendering and material behavior.
+- **A screenshot does not prove clickability**: A visible button does not prove touch hit detection, focus movement, or input events.
+- **Device resolution is not the same as usable interface area**: Record system areas, window borders, and interface padding separately.
+- When screen safe areas and GUI padding are involved, consult the official documentation: ScreenGui safe areas and screen insets.
+- **Layouts interact with one another**: Check the combination of parent and child container sizes, layout objects, automatic sizing, clipping, and text constraints.
+- When specific layout properties are involved, consult the official documentation: GuiObject clipping, AutomaticSize, and UI layout objects.
+- **Reversed language direction requires semantic evidence**: A valid right-to-left language must not be judged incorrect solely because its arrangement differs.
+- When localization and text direction are involved, consult the official documentation: Roblox localization and right-to-left text support.
+- **A new user without a house may indicate a chain issue**: Check initialization, assignment, generation, loading, and entry paths rather than checking only the building template.
+- New-user testing must use an authorized test environment or dedicated account; do not clear real player data to create test conditions.
+- When save isolation is involved, consult the official documentation: DataStore test environments, access configuration, and data isolation.
+- **There are no universal acceptance values**: Eye height, margins, waiting time, and pixel tolerance are determined by the project; do not present them as platform limits.
+- For APIs, properties, services, and limit values that cannot be confirmed, consistently write “Consult the official documentation: <topic>” and do not add them to executable code before confirmation.
 
-## 验证方法
+## Verification Methods
 
-### 通用记录与通过规则
+### General Records and Passing Rules
 
-- 每个测试用例填写 `scenario_id`、设备型号、系统、客户端版本、构建、方向、语言、账号状态。
-- 同时填写执行步骤、截图路径、实测值、预期值、结果和失败排查记录。
-- 视觉通过必须具备目标版本原图、可信截图规格、逐项自审和适用的量测结果。
-- 代码通过只能进入 `code_status`；真机证据不足时，`device_visual_status` 保持 `pending` 或 `blocked`。
-- 静态图不能证明连续过程；涉及闪现、恢复和时序时补充录像或带时间信息的连续截图。
+- Fill in `scenario_id`, device model, operating system, client version, build, orientation, language, and account state for every test case.
+- Also record execution steps, screenshot path, measured value, expected value, result, and failure investigation notes.
+- Visual acceptance requires an original image from the target version, a trustworthy screenshot specification, an item-by-item self-review, and applicable measurement results.
+- Code acceptance belongs only in `code_status`; when real-device evidence is insufficient, keep `device_visual_status` as `pending` or `blocked`.
+- A static image cannot prove a continuous process; for flashes, recovery, and timing, supplement it with a recording or a sequence of screenshots containing time information.
 
-### 场景 A：手机首次进入与房屋分配
+### Scenario A: First Entry and House Assignment on Mobile
 
-- 设备：目标手机真机，使用产品支持的方向和真实触控。
-- 场景：授权的新用户状态，完成首次进入与房屋获取路径。
-- 步骤：启动目标版本，记录加载和出生状态，执行引导，前往分配房屋并尝试正常使用。
-- 步骤：采集眼高入口图、正常游玩全图、房屋归属或可用状态证据。
-- 通过标准：房屋按业务预期出现且可使用，界面无阻断性遮挡，截图与账号状态一致。
-- 失败排查：核对新用户初始化、分配结果、生成日志、客户端对象状态和加载过程。
-- 失败排查：若仅等待后恢复，保留初始失败图，并判断等待体验是否符合项目要求。
+- Device: Target mobile real device, using a product-supported orientation and actual touch input.
+- Scenario: Authorized new-user state, completing the first-entry and house-acquisition path.
+- Steps: Launch the target version, record loading and spawn states, follow the onboarding, go to house assignment, and attempt normal use.
+- Steps: Capture an eye-height entrance image, a full normal-play image, and evidence of house ownership or usable status.
+- Passing standard: The house appears as expected by the business rules and is usable; the interface has no blocking occlusion; the screenshots match the account state.
+- Failure investigation: Check new-user initialization, assignment results, generation logs, client object state, and the loading process.
+- Failure investigation: If the issue recovers only after waiting, preserve the initial failure image and determine whether the waiting experience meets project requirements.
 
-### 场景 B：手机界面截断与安全区域
+### Scenario B: Mobile Interface Truncation and Safe Areas
 
-- 设备：矩阵中较窄视口手机；另选不同视口形状的真机复验。
-- 场景：打开内容最长、操作最多及历史上发生截断的界面。
-- 步骤：按正常显示比例打开面板，采集默认状态、展开状态和必要的滚动状态。
-- 步骤：量测文本、容器、关键按钮与可用区边缘，执行真实触控。
-- 通过标准：必要内容完整或有明确可用的滚动路径，操作不被遮挡，边距满足项目标准。
-- 失败排查：核对容器尺寸、裁剪、布局、文本变化、安全区域及同组件的其他页面。
+- Device: A phone with a relatively narrow viewport from the matrix; use another real device with a different viewport shape for revalidation.
+- Scenario: Open the interface with the longest content, the most operations, and any interface with historical truncation.
+- Steps: Open the panel at its normal display scale and capture the default state, expanded state, and necessary scrolling states.
+- Steps: Measure the edges of text, containers, key buttons, and usable areas, and perform actual touch input.
+- Passing standard: Necessary content is complete or has a clearly usable scrolling path; controls are not occluded; margins meet project standards.
+- Failure investigation: Check container size, clipping, layout, text changes, safe areas, and other pages using the same component.
 
-### 场景 C：桌面眼高场景与墙体完整性
+### Scenario C: Desktop Eye-Height Scene and Wall Integrity
 
-- 设备：桌面真机，使用已记录尺寸的窗口或全屏模式。
-- 场景：历史上墙体异常的房屋，以及同模板其他朝向和房型。
-- 步骤：从正常出生或入口走到指定站位，以眼高机位、正常缩放拍摄内外两侧。
-- 步骤：补充默认游玩视角，核对墙、门、窗与交互对象的相对关系。
-- 通过标准：预期墙体完整可见，正常路径没有异常穿透视觉，所有覆盖实例符合设计。
-- 失败排查：比较真机实例与离线图，核对生成、加载、变换和渲染状态，不把离线缺墙当作定论。
+- Device: Desktop real device, using a window or fullscreen mode with recorded dimensions.
+- Scenario: Houses with historical wall issues, along with other orientations and house types using the same template.
+- Steps: Walk from a normal spawn or entrance to the specified position, and capture both interior and exterior sides from an eye-height position at normal zoom.
+- Steps: Add the default play view and check the relative relationships among walls, doors, windows, and interactive objects.
+- Passing standard: Expected walls are fully visible, normal paths have no abnormal visual penetration, and all covered instances match the design.
+- Failure investigation: Compare real-device instances with offline images, check generation, loading, transforms, and rendering state, and do not treat an offline missing wall as conclusive.
 
-### 场景 D：黑面板与资源状态
+### Scenario D: Black Panels and Resource State
 
-- 设备：问题设备真机，并选择另一类支持设备作对照。
-- 场景：打开出现过黑面板的页面及其共享组件变体。
-- 步骤：从首次打开开始连续采集，执行关闭重开和正常页面切换。
-- 步骤：同时记录资源状态、相关日志和面板区域像素范围。
-- 通过标准：设计内容正确呈现；加载态符合要求；不存在无法解释的持续黑块或遮挡。
-- 失败排查：区分设计黑色背景、加载失败、层级覆盖与内部渲染异常，逐项验证而非猜测。
+- Device: The real device where the issue occurs, plus another supported device type for comparison.
+- Scenario: Open the page where the black panel appeared and its shared component variants.
+- Steps: Capture continuously from the first opening, and perform close and reopen actions and normal page transitions.
+- Steps: Record resource state, related logs, and the pixel range of the panel area at the same time.
+- Passing standard: Designed content renders correctly; the loading state meets requirements; there are no persistent unexplained black blocks or occlusions.
+- Failure investigation: Distinguish a designed black background, loading failure, layer coverage, and internal rendering abnormality, verifying each one instead of guessing.
 
-### 场景 E：语言、方向与语义
+### Scenario E: Language, Direction, and Semantics
 
-- 设备：目标手机与桌面真机，按项目支持的语言矩阵执行。
-- 场景：切换语言，覆盖长文本、方向敏感操作及历史上反转的内容。
-- 步骤：对照经确认的文本表检查按钮、标题、提示和箭头，再实际执行对应操作。
-- 步骤：截图记录切换后的完整界面；需要重新进入才生效时按产品设计执行并记录。
-- 通过标准：语言选择、文案语义、排版方向和实际操作一致，无异常截断或反转。
-- 失败排查：核对本地化键、回退文本、字符串拼接、镜像逻辑和语言切换后的状态更新。
+- Device: Target mobile and desktop real devices, following the project's supported language matrix.
+- Scenario: Switch languages, covering long text, direction-sensitive operations, and content with historical reversal issues.
+- Steps: Compare buttons, titles, prompts, and arrows against the confirmed text table, then perform the corresponding operations.
+- Steps: Capture the complete interface after switching; when re-entry is required for the change to take effect, follow the product design and record it.
+- Passing standard: Language selection, wording semantics, layout direction, and actual operations are consistent, with no abnormal truncation or reversal.
+- Failure investigation: Check localization keys, fallback text, string concatenation, mirroring logic, and state updates after switching languages.
 
-### 场景 F：同类回归与老用户保护
+### Scenario F: Related-Instance Regression and Existing-User Protection
 
-- 设备：复用问题设备，并覆盖矩阵中尚未验收的支持设备。
-- 场景：已有存档用户、其他房型、同组件其他页面和非问题语言。
-- 步骤：按 `family_inventory` 逐项执行，比较修复前后行为与正常视角截图。
-- 步骤：重新运行适用代码测试，分别更新代码状态和真机状态。
-- 通过标准：原缺陷消失，同类实例满足标准，老用户内容与流程未被破坏。
-- 失败排查：检查共享修改的影响范围、状态迁移、条件分支和遗漏的动态实例。
+- Device: Reuse the problem device and cover supported devices in the matrix that have not yet been accepted.
+- Scenario: Users with existing saves, other house types, other pages using the same component, and non-problem languages.
+- Steps: Execute each item in `family_inventory`, comparing before and after behavior and screenshots from normal views.
+- Steps: Rerun applicable code tests and update code status and real-device status separately.
+- Passing standard: The original defect is gone, related instances meet the standard, and existing-user content and flows have not been damaged.
+- Failure investigation: Check the scope of the shared modification, state migration, conditional branches, and omitted dynamic instances.
 
-### 最终交付检查
+### Final Delivery Checklist
 
-- 原始截图齐全，版本可追溯，眼高机位、正常缩放、真实视口均有记录。
-- 已先自挑毛病，再查同类全家；像素级量测没有伪造精度或阈值。
-- 已明确区分代码已证与待真机判，没有以测试通过代替视觉验收。
-- 每个未关闭问题都有一句话返修项、复验场景和证据要求。
-- 没有真机证据时，最终结论写明“待真机判”，不得写“已修好”。
+- Original screenshots are complete, the version is traceable, and the eye-height camera position, normal zoom, and real viewport are all recorded.
+- The process has first found issues independently and then checked the entire family of related instances; pixel-level measurements contain no fabricated precision or thresholds.
+- Verified code and pending real-device review have been clearly separated; test success has not been used as a substitute for visual acceptance.
+- Every unresolved issue has a one-line rework item, a revalidation scenario, and an evidence requirement.
+- Without real-device evidence, the final conclusion states “pending real-device review” and must not state “fixed.”

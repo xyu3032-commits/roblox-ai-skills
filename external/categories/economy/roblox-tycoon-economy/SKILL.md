@@ -1,88 +1,87 @@
 ---
 name: roblox-tycoon-economy
-description: 当开发者需要设计及优化大亨放置游戏经济系统时使用，用于提升玩家体验及经济平衡。
+description: Use when developers need to design and optimize the economy system of a tycoon/idle game to enhance player experience and economic balance.
 ---
-```
 
-# Roblox 大亨放置游戏经济系统指南
+# Roblox Tycoon Idle Game Economy System Guide
 
-## 触发条件
+## Trigger Conditions
 
-当你在 Roblox 中开发大亨放置类游戏，并希望构建一个平衡的经济系统时，可以参考本指南。
+Refer to this guide when you are developing a tycoon idle game on Roblox and want to build a balanced economy system.
 
-## 操作步骤
+## Procedure
 
-1. **设计放置收益曲线**
+1. **Design Idle Revenue Curve**
 
-    - **输入**：准备你的游戏中各个收益生成单位的基础收益值列表。
-    - **动作**：确定每个单位在不同等级下的收益递增关系（如线性、指数、对数）。
-    - **输出**：一系列收益值。需确保前期收益足以让玩家持续升级，但不至于在游戏后期失去挑战性。
-    - **检查点**：收益曲线应在游戏开始后斜率较低，然后稳步上升。
+    - **Input**: Prepare a list of base revenue values for each income-generating unit in your game.
+    - **Action**: Determine the revenue scaling relationship (e.g., linear, exponential, logarithmic) for each unit across different levels.
+    - **Output**: A series of revenue values. Ensure early-game revenue is sufficient for continuous player upgrades without trivializing late-game challenge.
+    - **Checkpoint**: The revenue curve should start with a lower slope at game commencement, then steadily rise.
 
-2. **设定离线收益上限**
+2. **Set Offline Earnings Cap**
 
-    - **输入**：决定玩家可以获取的离线收益最大时间长度及收益比例。
-    - **动作**：设置离线收益的累积上限时间为4小时，收益比例为在线情况下的50%。
-    - **输出**：实现离线收益最大化策略，同时避免收益过于泛滥。
-    - **检查点**：离线收益系统能够正确记录并发放离线期间的收益，且不超过4小时的上限。
+    - **Input**: Decide the maximum duration and earnings ratio for offline revenue available to players.
+    - **Action**: Set the offline earnings accumulation cap to 4 hours and the earnings ratio to 50% of the online rate.
+    - **Output**: Implement an offline earnings strategy that caps gains while preventing hyperinflation.
+    - **Checkpoint**: The offline earnings system correctly records and distributes revenue accumulated during offline periods, strictly adhering to the 4-hour cap.
 
-3. **确定满级时长锚点**
+3. **Establish Max Level Time Anchor**
 
-    - **输入**：定义从新手到顶级玩家的目标时长。
-    - **动作**：设定一个合理的时间范围，让大部分活跃玩家可以在几周时间内达到满级。
-    - **输出**：等级系统的时间尺度和经验积累规则。
-    - **检查点**：统计数据确保大多数活跃玩家可以在预期时间投入下达到满级。
+    - **Input**: Define the target duration from novice to top-tier player.
+    - **Action**: Set a reasonable timeframe allowing most active players to reach max level within a few weeks.
+    - **Output**: The timescale and experience progression rules for the level system.
+    - **Checkpoint**: Analytics ensure that most active players can reach max level given the expected time investment.
 
-4. **配置升级成本指数**
+4. **Configure Upgrade Cost Exponent**
 
-    - **输入**：定义单次升级所需的基础成本。
-    - **动作**：应用指数公式，使得升级成本随等级指数增加。
-    - **输出**：一递增的升级费用计划。
-    - **检查点**：检测是否存在突然的成本阶梯，避免造成玩家流失。
+    - **Input**: Define the base cost required for a single upgrade.
+    - **Action**: Apply an exponential formula so upgrade costs scale exponentially with level.
+    - **Output**: An escalating upgrade cost schedule.
+    - **Checkpoint**: Check for sudden cost cliffs to prevent player churn.
 
-5. **货币防刷与经济流水设计**
+5. **Anti-Exploit Currency & Economic Flow Design**
 
-    - **输入**：现有的货币交易与奖励系统设定。
-    - **动作**：实现后台监控和日志系统，用于检测不正常的交易行为。
-    - **输出**：具备最小化经济作弊行为风险的设计。
-    - **检查点**：使用脚本及日志验证货币流通是否正常。
+    - **Input**: Existing currency transaction and reward system configurations.
+    - **Action**: Implement backend monitoring and logging systems to detect abnormal transaction behaviors.
+    - **Output**: A design that minimizes the risk of economic cheating/exploiting.
+    - **Checkpoint**: Validate currency circulation using scripts and logs.
 
-6. **重生/转生倍率**
+6. **Rebirth/Prestige Multipliers**
 
-    - **输入**：玩家在重生或转生时应获得的奖励项及倍率信息。
-    - **动作**：设计转生后保留的升级项目及额外加成倍率，使得转生具有足够吸引力。
-    - **输出**：转生系统及奖励计划。
-    - **检查点**：玩家在转生后应感受到明显的发展优势。
+    - **Input**: Reward items and multiplier information that players should receive upon rebirth or prestige.
+    - **Action**: Design retained upgrade items and bonus multipliers post-prestige to make rebirth sufficiently compelling.
+    - **Output**: Prestige system and reward schedule.
+    - **Checkpoint**: Players should experience a clear progression advantage after rebirth.
 
-7. **首任务现金流顺序**
+7. **Initial Quest Cash Flow Sequence**
 
-    - **输入**：新手任务序列。
-    - **动作**：设定新手任务，使其在玩家进入游戏后约43秒内能够完成，提供首个奖励。
-    - **输出**：玩家快速上手的任务链条。
-    - **检查点**：在真实环境测试中，验证玩家能否在预计时间内完成。
+    - **Input**: Onboarding task sequence.
+    - **Action**: Configure onboarding quests so the first reward is granted within approximately 43 seconds of entering the game.
+    - **Output**: A quest chain for rapid player onboarding.
+    - **Checkpoint**: Verify in real-environment testing whether players can complete it within the estimated time.
 
-8. **保存与校验的存档双备份**
+8. **Dual-Backup Data Saving and Validation**
 
-    - **输入**：玩家的存档数据模型。
-    - **动作**：采用双备份策略存储玩家数据，设置乐观锁检查并定期校验完整性。
-    - **输出**：具备冗余备份及误操作保护的存档系统。
-    - **检查点**：进行全面的数据完整性和一致性测试。
+    - **Input**: Player save data model.
+    - **Action**: Adopt a dual-backup strategy for storing player data, setting optimistic locking checks and regularly validating integrity.
+    - **Output**: A save system featuring redundant backups and misoperation protection.
+    - **Checkpoint**: Conduct comprehensive data integrity and consistency tests.
 
-## Roblox 平台坑
+## Roblox Platform Pitfalls
 
-- 脚本性能问题可能导致收益计算不准确，需优化计算逻辑。
-- 网络延迟可能令在线收益表现异常，建议实现收益缓冲机制。
-- 整数溢出可影响货币系统，确保计算避免使用过大数值。
-- 需查官方文档：特定服务调整优先级时的系统反应。
+- Script performance issues may cause inaccurate revenue calculations; optimize calculation logic accordingly.
+- Network latency may cause online revenue anomalies; implementing a revenue buffering mechanism is recommended.
+- Integer overflow can impact the currency system; ensure calculations avoid excessively large numbers.
+- Consult official documentation regarding system behavior when adjusting priorities for specific services.
 
-## 验证方法
+## Verification Methods
 
-- **设备**：PC和移动端都应进行测试。
-- **场景**：模拟正常游戏及异常断线场景。
-- **步骤**：
-    1. 启动游戏并以新手身份从头开始。
-    2. 完成新手任务序列并记录约43秒是否获得首个奖励。
-    3. 中途关闭游戏进行离线，通过调试工具检查离线收益。
-    4. 重启并继续游戏，记录存档恢复准确性及完整性。
-- **通过标准**：玩家收益和货币增减符合预期，存档数据准确恢复无丢失。
-- **失败排查**：如测试过程中发现收益异常或存档丢失问题，需检查计算逻辑或存储机制，并对照日志定位问题。
+- **Devices**: Testing should be conducted on both PC and mobile platforms.
+- **Scenarios**: Simulate normal gameplay as well as unexpected disconnection scenarios.
+- **Steps**:
+    1. Launch the game and start from scratch as a new player.
+    2. Complete the onboarding quest sequence and verify whether the first reward is granted at around 43 seconds.
+    3. Close the game mid-session to go offline, then inspect offline earnings using debugging tools.
+    4. Relaunch and resume gameplay, recording the accuracy and integrity of data restoration.
+- **Pass Criteria**: Player revenue and currency changes match expectations, and save data restores accurately without loss.
+- **Troubleshooting**: If revenue anomalies or save data loss occur during testing, inspect calculation logic or storage mechanisms, and locate issues against logs.

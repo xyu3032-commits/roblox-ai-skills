@@ -1,368 +1,368 @@
 ---
 name: roblox-skill-showcase-vfx
-description: 当 Roblox 项目需要编排技能释放演出时使用，用于实现蓄力、爆发、命中、收尾四段时间轴、镜头与 UI 配合、跳过打断及多人同屏降级。
+description: Use when a Roblox project needs an orchestrated skill activation showcase, including a four-phase timeline for charging, burst, hit, and ending, coordination with the camera and UI, skip and interruption handling, and reduced effects for multiple players on screen.
 ---
 
-# Roblox 技能演出编排
+# Roblox Skill Showcase Orchestration
 
-## 触发条件
+## Trigger Conditions
 
-- 用户要求制作技能释放演出、技能特写、战斗大招演出或世界特效编排时触发。
-- 需求同时涉及蓄力、爆发、命中、收尾四个阶段时触发。
-- 需求涉及镜头运动、屏幕 UI、粒子、光束、模型动画或音效同步时触发。
-- 需求涉及演出跳过、技能打断、角色死亡、场景切换或多人同屏时触发。
-- 需求需要在手机、平板、主机或低性能设备上保持可用时触发。
-- 先确认项目已有的技能施放、伤害结算、角色状态、输入和 UI 管理模块。
-- 不直接替换现有战斗逻辑，先将演出作为独立表现层接入。
-- 任何不确定的 Roblox API、属性、事件或平台行为都标注「需查官方文档：<主题>」。
-- 不根据经验猜测粒子数量、网络延迟、性能阈值、纹理尺寸、帧率或实例数量限制。
-- 演出每段按约 2.6 秒量级规划，并且每段都必须支持跳过。
-- 演出层沿用“菜单 UI 只在大厅显示”的同类原则：演出层不遮挡操作区。
-- `ShowcaseController`、`ShowcaseTimeline`、`ShowcasePhase` 等名称仅作为项目标识符示例，不是 Roblox 内置对象。
+- Trigger when the user requests a skill activation showcase, skill close-up, combat ultimate showcase, or world effect orchestration.
+- Trigger when the request involves all four phases: charging, burst, hit, and ending.
+- Trigger when the request involves synchronizing camera movement, screen UI, particles, beams, model animations, or sound effects.
+- Trigger when the request involves skipping the showcase, interrupting the skill, character death, scene transitions, or multiple players on screen.
+- Trigger when the request needs to remain usable on phones, tablets, consoles, or low-performance devices.
+- First confirm the project’s existing skill activation, damage resolution, character state, input, and UI management modules.
+- Do not directly replace existing combat logic. First integrate the showcase as a separate presentation layer.
+- Mark any uncertain Roblox API, property, event, or platform behavior with “Check official documentation: <topic>”.
+- Do not guess particle counts, network latency, performance thresholds, texture sizes, frame rates, or instance limits based on experience.
+- Plan each showcase phase on the order of approximately 2.6 seconds, and make every phase skippable.
+- Follow the same principle as “menu UI appears only in the lobby”: the showcase layer must not obstruct the controls area.
+- Names such as `ShowcaseController`, `ShowcaseTimeline`, and `ShowcasePhase` are examples of project identifiers, not built-in Roblox objects.
 
-## 操作步骤
+## Steps
 
-### 1. 读取现有项目结构
+### 1. Read the Existing Project Structure
 
-- 输入：技能名称、技能触发入口、现有动画、音效、特效、UI 和相机控制代码。
-- 动作：搜索技能状态机、伤害结算、角色死亡、重生、传送和场景切换逻辑。
-- 动作：确认哪些逻辑在服务器执行，哪些逻辑在客户端执行。
-- 动作：确认项目是否已有 `RemoteEvent`、本地输入层、相机控制器和 UI 层级管理器。
-- 输出：形成一份技能演出接入清单。
-- 检查点：能指出技能开始、伤害生效、技能结束和技能取消的现有代码入口。
-- 检查点：能指出演出所需资源是否已经存在，以及资源由谁创建和销毁。
-- 若无法确认某个 Roblox 接口的行为，记录「需查官方文档：对应 API 或属性」。
+- Input: Skill name, skill activation entry point, existing animation, sound, effect, UI, and camera control code.
+- Action: Search for skill state machine, damage resolution, character death, respawn, teleport, and scene transition logic.
+- Action: Confirm which logic runs on the server and which runs on the client.
+- Action: Confirm whether the project already has a `RemoteEvent`, local input layer, camera controller, and UI hierarchy manager.
+- Output: Create a checklist for integrating the skill showcase.
+- Checkpoint: Identify the existing code entry points for skill start, damage application, skill end, and skill cancellation.
+- Checkpoint: Identify whether the resources needed for the showcase already exist and who creates and destroys them.
+- If the behavior of a Roblox interface cannot be confirmed, record “Check official documentation: corresponding API or property”.
 
-### 2. 定义演出状态和权威事件
+### 2. Define Showcase States and Authoritative Events
 
-- 输入：技能的实际战斗流程和允许中断条件。
-- 动作：建立项目内的 `ShowcaseState`，至少覆盖 `Idle`、`Charging`、`Bursting`、`Hit`、`Ending`、`Skipped`、`Interrupted`。
-- 动作：将技能真实状态和演出状态分开记录。
-- 动作：把伤害生效、目标确认、技能取消和角色死亡定义为权威事件。
-- 输出：得到演出状态图和事件表。
-- 检查点：跳过演出不会重复造成伤害。
-- 检查点：客户端只能提前结束表现，不能自行决定服务器认可的伤害结果。
-- 检查点：打断会明确说明是取消全部技能、取消后续特效，还是仅停止当前镜头。
-- 若项目没有明确的服务器权威规则，标注「需查官方文档：客户端与服务器的网络边界」。
+- Input: The skill’s actual combat flow and permitted interruption conditions.
+- Action: Create a project-level `ShowcaseState` covering at least `Idle`, `Charging`, `Bursting`, `Hit`, `Ending`, `Skipped`, and `Interrupted`.
+- Action: Track the actual skill state separately from the showcase state.
+- Action: Define damage application, target confirmation, skill cancellation, and character death as authoritative events.
+- Output: Produce a showcase state diagram and event table.
+- Checkpoint: Skipping the showcase does not deal damage again.
+- Checkpoint: The client can end the presentation early but cannot decide damage results accepted by the server.
+- Checkpoint: An interruption clearly specifies whether it cancels the entire skill, cancels subsequent effects, or only stops the current camera action.
+- If the project has no clear server authority rules, mark “Check official documentation: client-server network boundaries”.
 
-### 3. 建立四段时间轴
+### 3. Create a Four-Phase Timeline
 
-- 输入：技能总时长目标、动画长度、特效长度、音效长度和伤害时点。
-- 动作：将演出拆成 `Charging`、`Bursting`、`Hit`、`Ending` 四段。
-- 动作：每段按约 2.6 秒量级规划，并把每段配置为可单独跳过的时间窗。
-- 动作：记录每段的开始条件、结束条件、核心动作、允许输入和清理动作。
-- 输出：生成 `ShowcaseTimeline` 配置。
-- 检查点：每个阶段都有明确的开始时间或事件触发条件。
-- 检查点：伤害生效点不依赖客户端的视觉帧数。
-- 检查点：跳过任意阶段后，后续状态仍能进入正确的阶段或结束状态。
-- 检查点：时间轴没有依赖某个特效对象持续存在才能继续运行。
-- 不把“约 2.6 秒量级”当成平台限制；具体时长由设计和测试结果决定。
+- Input: Target total skill duration, animation length, effect length, sound length, and damage timing.
+- Action: Split the showcase into `Charging`, `Bursting`, `Hit`, and `Ending` phases.
+- Action: Plan each phase on the order of approximately 2.6 seconds and configure each as an independently skippable time window.
+- Action: Record each phase’s start condition, end condition, core actions, permitted inputs, and cleanup actions.
+- Output: Create a `ShowcaseTimeline` configuration.
+- Checkpoint: Every phase has a clear start time or event trigger condition.
+- Checkpoint: Damage application does not depend on the client’s visual frame count.
+- Checkpoint: After any phase is skipped, subsequent states can still transition to the correct phase or ending state.
+- Checkpoint: The timeline does not depend on a particular effect object remaining present to continue running.
+- Do not treat “on the order of approximately 2.6 seconds” as a platform limit; the specific duration is determined by design and test results.
 
-### 4. 编写阶段契约
+### 4. Write Phase Contracts
 
-- 输入：四段时间轴和技能实际状态。
-- 动作：为每段写明 `Enter`、`Update`、`Skip`、`Interrupt`、`Exit` 行为。
-- 动作：规定每段创建哪些对象、修改哪些对象、退出时恢复哪些对象。
-- 动作：规定由技能系统触发的事件与由演出系统触发的表现。
-- 输出：得到四段阶段契约。
-- 检查点：任何阶段都可以从 `Enter` 进入，从 `Exit` 清理。
-- 检查点：重复调用 `Exit` 不会重复报错或重复播放音效。
-- 检查点：阶段结束时不会留下旧相机、旧 UI、旧粒子或旧输入拦截。
-- 检查点：角色死亡和场景切换可以强制执行清理。
+- Input: The four-phase timeline and the skill’s actual state.
+- Action: Specify `Enter`, `Update`, `Skip`, `Interrupt`, and `Exit` behavior for each phase.
+- Action: Specify which objects each phase creates, which objects it modifies, and which objects it restores on exit.
+- Action: Specify which events are triggered by the skill system and which presentation elements are triggered by the showcase system.
+- Output: Create contracts for all four phases.
+- Checkpoint: Every phase can be entered through `Enter` and cleaned up through `Exit`.
+- Checkpoint: Calling `Exit` repeatedly does not cause repeated errors or play sound effects more than once.
+- Checkpoint: No old camera, UI, particles, or input interception remains when a phase ends.
+- Checkpoint: Character death and scene transitions can force cleanup.
 
-### 5. 编排蓄力阶段
+### 5. Orchestrate the Charging Phase
 
-- 输入：角色动作、蓄力音效、目标提示、预备粒子和蓄力 UI。
-- 动作：让角色进入蓄力动作，创建必要的世界特效。
-- 动作：使用统一的时间源控制蓄力比例、光效强度、音效层和 UI 进度。
-- 动作：镜头只做轻量跟随、偏移或视野变化，不锁死玩家对操作区的访问。
-- 动作：允许玩家使用跳过输入结束蓄力表现。
-- 输出：玩家能看到技能正在准备，且操作区仍可用。
-- 检查点：蓄力阶段没有提前触发伤害。
-- 检查点：跳过后，已创建的蓄力特效可以立即停止或进入释放过渡。
-- 检查点：蓄力 UI 不覆盖移动、攻击、取消或核心战斗操作。
-- 检查点：角色离开有效范围、死亡或技能被取消时，蓄力资源被清理。
+- Input: Character actions, charging sound effects, target indicators, preparatory particles, and charging UI.
+- Action: Put the character into a charging action and create the necessary world effects.
+- Action: Use a unified time source to control the charge ratio, lighting intensity, sound layers, and UI progress.
+- Action: Use only light camera follow, offsets, or field-of-view changes; do not block the player’s access to the controls area.
+- Action: Allow the player to end the charging presentation with a skip input.
+- Output: The player can see that the skill is preparing while the controls area remains usable.
+- Checkpoint: The charging phase does not trigger damage early.
+- Checkpoint: After skipping, created charging effects can stop immediately or transition into the release.
+- Checkpoint: The charging UI does not cover movement, attack, cancel, or core combat controls.
+- Checkpoint: Charging resources are cleaned up if the character leaves the valid range, dies, or the skill is canceled.
 
-### 6. 编排爆发阶段
+### 6. Orchestrate the Burst Phase
 
-- 输入：释放事件、爆发动画、爆发音效、冲击波、光束或范围特效。
-- 动作：由技能权威事件开始爆发阶段。
-- 动作：同步角色动画、世界特效、音效和镜头动作的起始点。
-- 动作：将镜头运动拆成开始、保持和恢复三个动作，避免连续修改相机造成冲突。
-- 动作：保留玩家对取消、移动或其他规定输入的访问。
-- 输出：玩家看到一次有明确起点和终点的爆发。
-- 检查点：爆发特效不会因为客户端帧率下降而永久停留。
-- 检查点：镜头结束后可以恢复到技能前的相机控制状态。
-- 检查点：爆发只触发一次，重复收到表现事件不会复制整套演出。
-- 检查点：爆发阶段被跳过时，伤害和技能状态仍按权威流程处理。
+- Input: Release event, burst animation, burst sound effect, shockwave, beam, or area effect.
+- Action: Start the burst phase from the authoritative skill event.
+- Action: Synchronize the start of the character animation, world effects, sound effects, and camera action.
+- Action: Split camera movement into start, hold, and restore actions to avoid conflicts from continuous camera changes.
+- Action: Preserve the player’s access to cancel, move, or use other permitted inputs.
+- Output: The player sees a burst with a clear start and end.
+- Checkpoint: Burst effects do not remain indefinitely if the client’s frame rate drops.
+- Checkpoint: Camera control can return to its pre-skill state after the camera action ends.
+- Checkpoint: The burst triggers only once; duplicate presentation events do not duplicate the entire showcase.
+- Checkpoint: If the burst phase is skipped, damage and skill state are still handled through the authoritative flow.
 
-### 7. 编排命中阶段
+### 7. Orchestrate the Hit Phase
 
-- 输入：命中确认、受击目标、命中位置、伤害反馈和命中特效。
-- 动作：以服务器确认的命中结果作为目标和位置来源。
-- 动作：在命中位置创建命中特效，必要时按目标数量合并或降低表现。
-- 动作：显示短时命中反馈，避免遮挡移动、瞄准、攻击和取消等操作区域。
-- 动作：让镜头冲击、屏幕颜色变化和 UI 提示使用统一的结束时间。
-- 输出：命中反馈与真实目标一致。
-- 检查点：未命中时不会播放命中特效或受击提示。
-- 检查点：多个目标命中时不会为每个目标强制创建完整大演出。
-- 检查点：目标已死亡、离开场景或失去可见性时，表现仍能安全结束。
-- 检查点：命中阶段可以跳过，跳过只影响表现层的剩余内容。
+- Input: Hit confirmation, hit targets, hit positions, damage feedback, and hit effects.
+- Action: Use the server-confirmed hit results as the source of targets and positions.
+- Action: Create hit effects at hit positions, combining or reducing the presentation if needed based on the number of targets.
+- Action: Display brief hit feedback without obstructing movement, aiming, attacking, canceling, or other controls.
+- Action: Use a unified end time for camera impact, screen color changes, and UI prompts.
+- Output: Hit feedback matches the actual targets.
+- Checkpoint: Hit effects and hit reactions do not play when an attack misses.
+- Checkpoint: Multiple targets being hit does not force a full showcase for each target.
+- Checkpoint: Presentation can end safely if a target has died, left the scene, or become invisible.
+- Checkpoint: The hit phase can be skipped; skipping affects only the remaining presentation.
 
-### 8. 编排收尾阶段
+### 8. Orchestrate the Ending Phase
 
-- 输入：技能结束事件、角色动画结束事件和剩余特效对象。
-- 动作：降低或停止粒子、光束、音效和 UI 强度。
-- 动作：恢复相机控制、角色控制提示、输入状态和 UI 可见性。
-- 动作：清理由本次演出创建的对象，不能误删技能系统或其他玩家的对象。
-- 输出：演出回到空闲状态，玩家可以继续操作。
-- 检查点：收尾跳过后仍执行完整清理。
-- 检查点：重复释放技能时，前一场演出不会污染下一场。
-- 检查点：退出游戏、重生、传送和换场景时没有残留镜头或 UI。
-- 检查点：所有清理操作都能在阶段未完整播放时执行。
+- Input: Skill end event, character animation end event, and remaining effect objects.
+- Action: Reduce or stop particle, beam, sound, and UI intensity.
+- Action: Restore camera control, character control prompts, input state, and UI visibility.
+- Action: Clean up objects created by this showcase without accidentally deleting objects belonging to the skill system or other players.
+- Output: The showcase returns to an idle state, and the player can continue playing.
+- Checkpoint: Skipping the ending still performs complete cleanup.
+- Checkpoint: Releasing the skill again does not let the previous showcase affect the next one.
+- Checkpoint: No camera or UI remains after quitting the game, respawning, teleporting, or changing scenes.
+- Checkpoint: All cleanup operations can run even if a phase has not played to completion.
 
-### 9. 设计镜头控制
+### 9. Design Camera Control
 
-- 输入：技能前相机状态、角色位置、目标位置和镜头设计。
-- 动作：保存技能前的相机控制权、相机位置、朝向和视野状态。
-- 动作：由单一的 `ShowcaseCameraController` 管理演出期间的相机变化。
-- 动作：镜头轨迹使用阶段事件驱动，避免每个特效脚本单独改相机。
-- 动作：目标消失时切换到安全的角色或固定视角。
-- 动作：跳过、打断、死亡和场景切换都调用相机恢复流程。
-- 输出：镜头运动连贯，演出后恢复正常跟随。
-- 检查点：玩家在演出中仍能识别自己的角色和危险区域。
-- 检查点：相机不会穿过地形、卡在目标内部或永久停留在演出位置。
-- 检查点：多个技能同时请求镜头时有明确的优先级和释放规则。
-- 需要确认具体相机接口或相机脚本行为时，标注「需查官方文档：Camera API 与 CameraType」。
+- Input: Camera state before the skill, character position, target position, and camera design.
+- Action: Save the camera control ownership, position, orientation, and field-of-view state from before the skill.
+- Action: Have a single `ShowcaseCameraController` manage camera changes during the showcase.
+- Action: Drive camera paths from phase events; avoid having each effect script modify the camera separately.
+- Action: Switch to a safe character or fixed view if the target disappears.
+- Action: Call the camera restore process on skip, interruption, death, and scene transition.
+- Output: Camera movement is smooth, and normal follow behavior is restored after the showcase.
+- Checkpoint: During the showcase, the player can still identify their character and danger areas.
+- Checkpoint: The camera does not pass through terrain, get stuck inside the target, or remain at the showcase position.
+- Checkpoint: There are clear priority and release rules when multiple skills request camera control at once.
+- When specific camera interfaces or camera script behavior need confirmation, mark “Check official documentation: Camera API and CameraType”.
 
-### 10. 设计 UI 演出层
+### 10. Design the Showcase UI Layer
 
-- 输入：阶段标题、技能图标、进度提示、跳过提示、命中提示和状态提示。
-- 动作：将演出 UI 放在独立的 `ShowcaseUI` 层。
-- 动作：沿用菜单 UI 只在大厅显示的同类原则，演出层不遮挡操作区。
-- 动作：在移动端、平板、主机和桌面端检查安全区域与控件位置。
-- 动作：把跳过提示放在不会覆盖移动摇杆、攻击键、瞄准键和取消键的位置。
-- 动作：提供清晰的显示、隐藏、淡出和强制清理状态。
-- 输出：演出提示可见，但玩家仍能继续进行必要操作。
-- 检查点：演出 UI 不通过全屏透明层拦截不相关输入。
-- 检查点：没有演出时，`ShowcaseUI` 不占用可操作区域。
-- 检查点：UI 缩放或分辨率变化不会把按钮移到屏幕外。
-- 检查点：跳过提示不会遮挡命中信息或核心战斗提示。
+- Input: Phase title, skill icon, progress prompt, skip prompt, hit prompt, and status prompt.
+- Action: Place showcase UI in a separate `ShowcaseUI` layer.
+- Action: Follow the same principle as menu UI appearing only in the lobby: the showcase layer must not obstruct the controls area.
+- Action: Check safe areas and control placement on mobile, tablet, console, and desktop.
+- Action: Place the skip prompt where it will not cover the movement joystick, attack button, aim button, or cancel button.
+- Action: Provide clear show, hide, fade-out, and forced cleanup states.
+- Output: Showcase prompts are visible while the player can still perform necessary actions.
+- Checkpoint: Showcase UI does not intercept unrelated input through a full-screen transparent layer.
+- Checkpoint: When there is no showcase, `ShowcaseUI` does not occupy usable screen space.
+- Checkpoint: UI scaling or resolution changes do not move buttons off-screen.
+- Checkpoint: The skip prompt does not obscure hit information or core combat prompts.
 
-### 11. 连接世界特效、UI 和音效
+### 11. Connect World Effects, UI, and Sound Effects
 
-- 输入：四段时间轴、世界特效资源、UI 资源、动画和音效资源。
-- 动作：为每个表现资源指定唯一的阶段归属和清理责任。
-- 动作：使用同一阶段事件驱动世界特效和 UI，避免依赖人工估算的多个延迟。
-- 动作：把关键同步点记录为 `ChargeStart`、`BurstStart`、`HitConfirmed`、`EndingStart` 等项目事件。
-- 动作：为音效设置开始、停止和跳过后的收尾行为。
-- 输出：世界、UI、音效和动画在同一时间轴上运行。
-- 检查点：重新播放同一阶段时不会叠加旧音效或旧 UI。
-- 检查点：资源加载失败时，时间轴仍能继续并完成清理。
-- 检查点：任何单个资源缺失不会阻塞技能状态机。
-- 检查点：资源加载与网络复制方式符合项目现有结构。
-- 需要确认资源预加载接口或行为时，标注「需查官方文档：资源预加载与客户端加载」。
+- Input: Four-phase timeline, world effect resources, UI resources, animations, and sound effect resources.
+- Action: Assign each presentation resource to a single phase and specify who is responsible for its cleanup.
+- Action: Use the same phase events to drive world effects and UI instead of relying on multiple manually estimated delays.
+- Action: Record key synchronization points as project events such as `ChargeStart`, `BurstStart`, `HitConfirmed`, and `EndingStart`.
+- Action: Define how sound effects start, stop, and wind down after a skip.
+- Output: World effects, UI, sound, and animation run on the same timeline.
+- Checkpoint: Replaying the same phase does not layer old sound effects or UI.
+- Checkpoint: The timeline can continue and complete cleanup if resource loading fails.
+- Checkpoint: No single missing resource blocks the skill state machine.
+- Checkpoint: Resource loading and network replication follow the project’s existing structure.
+- When resource preloading interfaces or behavior need confirmation, mark “Check official documentation: resource preloading and client loading”.
 
-### 12. 实现跳过处理
+### 12. Implement Skip Handling
 
-- 输入：玩家跳过动作、当前 `ShowcaseState` 和技能权威状态。
-- 动作：定义统一的 `RequestSkip` 入口，所有阶段都从这里处理跳过。
-- 动作：记录跳过请求来源和当前阶段，避免多个输入重复处理。
-- 动作：立即结束可跳过的视觉动作，并执行当前阶段的 `Skip` 和 `Exit`。
-- 动作：根据技能状态决定进入下一段、直接收尾或等待服务器事件。
-- 动作：保持已经确认的伤害结果，不因跳过而回滚战斗状态。
-- 输出：玩家可以快速恢复正常操作。
-- 检查点：一次按键只产生一次跳过结果。
-- 检查点：跳过后没有残留粒子、音效、UI 或镜头控制。
-- 检查点：跳过不会重复请求技能、重复发送伤害或重复创建特效。
-- 检查点：每段演出都可跳过，符合“每段约 2.6 秒量级且需可跳过”的要求。
-- 若跳过需要使用具体输入服务或输入优先级，标注「需查官方文档：输入绑定与输入优先级」。
+- Input: Player skip action, current `ShowcaseState`, and authoritative skill state.
+- Action: Define a unified `RequestSkip` entry point for handling skips in every phase.
+- Action: Record the source of the skip request and the current phase to prevent duplicate handling of multiple inputs.
+- Action: Immediately end skippable visual actions and execute the current phase’s `Skip` and `Exit`.
+- Action: Decide whether to enter the next phase, go directly to the ending, or wait for a server event based on the skill state.
+- Action: Preserve already confirmed damage results; do not roll back combat state because of a skip.
+- Output: The player can quickly resume normal control.
+- Checkpoint: One key press produces only one skip result.
+- Checkpoint: No particles, sound effects, UI, or camera control remain after skipping.
+- Checkpoint: Skipping does not request the skill again, send damage again, or create effects again.
+- Checkpoint: Every showcase phase is skippable, meeting the requirement that “each phase is on the order of approximately 2.6 seconds and must be skippable”.
+- If skipping requires a specific input service or input priority, mark “Check official documentation: input binding and input priority”.
 
-### 13. 实现打断处理
+### 13. Implement Interruption Handling
 
-- 输入：死亡、受击硬直、技能取消、传送、换场景、失去目标或服务器拒绝。
-- 动作：统一调用 `InterruptShowcase(reason)`。
-- 动作：停止当前阶段的动画、镜头、音效、UI 和世界特效。
-- 动作：按照技能规则决定是否取消技能、保留已生效伤害或进入收尾。
-- 动作：清理演出创建的连接、计时器和临时对象。
-- 输出：演出立即进入安全结束状态。
-- 检查点：打断原因可记录并用于复现问题。
-- 检查点：打断发生在任意阶段都不会卡在半透明 UI 或固定相机。
-- 检查点：旧演出的异步回调不会在下一次技能中修改状态。
-- 检查点：角色重生后不存在旧角色引用。
-- 需要确认异步连接、动画结束事件或对象销毁后的回调行为时，标注「需查官方文档：事件连接生命周期」。
+- Input: Death, hit stun, skill cancellation, teleport, scene change, loss of target, or server rejection.
+- Action: Call `InterruptShowcase(reason)` through a unified entry point.
+- Action: Stop the current phase’s animation, camera, sound, UI, and world effects.
+- Action: Decide whether to cancel the skill, preserve damage already applied, or enter the ending according to the skill rules.
+- Action: Clean up connections, timers, and temporary objects created by the showcase.
+- Output: The showcase immediately enters a safe ending state.
+- Checkpoint: The interruption reason can be recorded and used to reproduce issues.
+- Checkpoint: An interruption in any phase does not leave the UI semi-transparent or the camera fixed.
+- Checkpoint: Asynchronous callbacks from an old showcase do not change the state of the next skill.
+- Checkpoint: No references to the old character remain after the character respawns.
+- When the behavior of asynchronous connections, animation end events, or callbacks after object destruction needs confirmation, mark “Check official documentation: event connection lifecycle”.
 
-### 14. 设计多人同屏降级
+### 14. Design Reduced Effects for Multiple Players on Screen
 
-- 输入：同屏玩家数量、同时释放技能数量、设备性能档位和网络状态。
-- 动作：为每个玩家的演出定义完整、简化和最低表现三种等级。
-- 动作：保留自身角色、直接命中反馈和关键危险提示的优先级。
-- 动作：远处或非关键玩家优先降低镜头、UI、音效层数和世界特效复杂度。
-- 动作：将多个相近的范围特效合并为较少的视觉事件，具体合并规则由项目测试决定。
-- 动作：不要用未验证的固定数量作为“安全上限”。
-- 输出：同屏演出仍能表达技能发生、命中和危险区域。
-- 检查点：自己的技能响应不会被其他玩家的全屏特效遮挡。
-- 检查点：远处玩家不会强制接管本地镜头。
-- 检查点：降级后仍保留技能起点、命中结果和结束状态。
-- 检查点：特效等级切换不会重复播放或留下旧资源。
-- 需要确认具体设备性能、粒子、光照或实例限制时，标注「需查官方文档：对应平台性能与渲染限制」。
+- Input: Number of players on screen, number of skills released simultaneously, device performance tier, and network state.
+- Action: Define three presentation tiers for each player’s showcase: full, reduced, and minimum.
+- Action: Prioritize the local character, direct hit feedback, and critical danger indicators.
+- Action: Reduce camera movement, UI, sound layers, and world effect complexity first for distant or non-critical players.
+- Action: Combine nearby area effects into fewer visual events; determine specific combination rules through project testing.
+- Action: Do not use unverified fixed counts as “safe limits”.
+- Output: Showcases on screen still communicate that a skill occurred, whether it hit, and where the danger area is.
+- Checkpoint: Other players’ full-screen effects do not obscure the player’s own skill response.
+- Checkpoint: Distant players do not take control of the local camera.
+- Checkpoint: The skill start, hit result, and ending state are preserved after reducing effects.
+- Checkpoint: Switching effect tiers does not replay effects or leave old resources behind.
+- When specific device performance, particle, lighting, or instance limits need confirmation, mark “Check official documentation: performance and rendering limits for the target platform”.
 
-### 15. 明确客户端与服务器职责
+### 15. Clarify Client and Server Responsibilities
 
-- 输入：现有网络事件和技能结算流程。
-- 动作：服务器负责技能是否成立、目标是否命中、伤害结果和可中断规则。
-- 动作：客户端负责本地镜头、UI、动画表现、世界特效和跳过后的视觉收尾。
-- 动作：服务器向相关客户端发送必要的阶段事件和结果数据。
-- 动作：客户端收到重复事件时按技能实例标识和阶段状态去重。
-- 输出：网络延迟不会让客户端自行伪造技能结果。
-- 检查点：客户端断线或资源未加载时，服务器技能流程仍有明确结果。
-- 检查点：同一技能实例不会因网络重试创建两套完整演出。
-- 检查点：客户端不会把本地跳过当成服务器取消。
-- 需要确认具体网络复制、事件频率或可靠性语义时，标注「需查官方文档：RemoteEvent 网络通信」。
+- Input: Existing network events and skill resolution flow.
+- Action: The server is responsible for whether the skill succeeds, whether a target is hit, damage results, and interruption rules.
+- Action: The client is responsible for local camera, UI, animation presentation, world effects, and visual cleanup after a skip.
+- Action: The server sends necessary phase events and result data to relevant clients.
+- Action: When the client receives duplicate events, deduplicate them using the skill instance identifier and phase state.
+- Output: Network latency does not allow the client to fabricate skill results.
+- Checkpoint: The server skill flow has a clear result if the client disconnects or resources have not loaded.
+- Checkpoint: The same skill instance does not create two complete showcases because of network retries.
+- Checkpoint: The client does not treat a local skip as a server cancellation.
+- When specific network replication, event frequency, or reliability semantics need confirmation, mark “Check official documentation: RemoteEvent network communication”.
 
-### 16. 处理资源和对象生命周期
+### 16. Manage Resource and Object Lifecycles
 
-- 输入：演出创建的模型、附件、粒子、音效、动画、UI 和事件连接。
-- 动作：为每次演出建立唯一的 `ShowcaseInstanceId`。
-- 动作：将所有临时对象登记到当前演出上下文。
-- 动作：在 `Skip`、`Interrupt`、`Ending`、角色销毁和场景切换路径都调用同一清理函数。
-- 动作：清理前确认对象仍属于当前演出上下文。
-- 输出：临时对象有可追踪、可批量清理的生命周期。
-- 检查点：连续释放技能后，旧对象数量不会持续增长。
-- 检查点：旧事件连接不会继续触发新技能。
-- 检查点：销毁目标或角色后不会访问已失效对象。
-- 检查点：清理失败时能记录对象类型和所属阶段。
+- Input: Models, attachments, particles, sound effects, animations, UI, and event connections created by the showcase.
+- Action: Create a unique `ShowcaseInstanceId` for each showcase.
+- Action: Register all temporary objects in the current showcase context.
+- Action: Call the same cleanup function on the `Skip`, `Interrupt`, and `Ending` paths, as well as on character destruction and scene transition.
+- Action: Before cleanup, confirm that the object still belongs to the current showcase context.
+- Output: Temporary objects have a traceable lifecycle and can be cleaned up in batches.
+- Checkpoint: The number of old objects does not keep growing after repeated skill releases.
+- Checkpoint: Old event connections do not continue to trigger during new skills.
+- Checkpoint: Destroying the target or character does not lead to access of invalid objects.
+- Checkpoint: If cleanup fails, the object type and associated phase can be recorded.
 
-### 17. 建立配置和调试信息
+### 17. Add Configuration and Debug Information
 
-- 输入：阶段时长、镜头参数、UI 参数、特效等级和跳过设置。
-- 动作：把可调参数放在项目配置中，不散落在多个脚本的临时常量里。
-- 动作：为每次演出记录 `ShowcaseInstanceId`、当前阶段、开始时间、跳过状态和打断原因。
-- 动作：提供仅开发环境使用的阶段标记、命中点标记和清理日志。
-- 动作：让调试显示可以独立关闭，不把开发文字带入玩家 UI。
-- 输出：设计和程序可以定位时间轴偏差。
-- 检查点：日志能回答“在哪个阶段、哪个实例、由什么事件进入异常”。
-- 检查点：关闭调试模式后不会改变演出行为。
-- 检查点：配置变更不会绕过服务器的技能规则。
-- 需要确认开发环境标记或调试输出方式时，标注「需查官方文档：Studio 调试工具」。
+- Input: Phase duration, camera parameters, UI parameters, effect tier, and skip settings.
+- Action: Put adjustable parameters in project configuration instead of scattering temporary constants across multiple scripts.
+- Action: For each showcase, record `ShowcaseInstanceId`, current phase, start time, skip status, and interruption reason.
+- Action: Provide phase markers, hit point markers, and cleanup logs for development environments only.
+- Action: Allow debug display to be disabled independently; do not expose development text in the player UI.
+- Output: Designers and programmers can find timeline discrepancies.
+- Checkpoint: Logs can answer “which phase, which instance, and which event led to the issue”.
+- Checkpoint: Disabling debug mode does not change showcase behavior.
+- Checkpoint: Configuration changes do not bypass server skill rules.
+- When development environment markers or debug output methods need confirmation, mark “Check official documentation: Studio debugging tools”.
 
-## Roblox 平台坑
+## Roblox Platform Pitfalls
 
-- 不要假设客户端能可靠决定伤害、命中、技能取消或目标状态。
-- 不要让客户端跳过演出直接发起未经服务器确认的战斗结果。
-- 不要让多个本地脚本同时修改同一个相机对象。
-- 不要把相机恢复写在单个阶段的正常结束路径里而遗漏跳过和打断路径。
-- 不要使用全屏透明 UI 作为简单的演出容器，否则可能拦截移动、攻击或取消输入。
-- 不要把核心操作按钮放在演出层下面，再依赖透明度判断可点击状态。
-- 不要假设所有设备都有相同的屏幕比例、输入方式、视野和安全区域。
-- 不要用固定的 PC 键盘输入替代移动端、主机和触屏的项目输入抽象层。
-- 不要假设动画、音效或特效资源在收到事件时已经完成加载。
-- 不要让资源加载失败阻塞服务器技能状态或永久停留在蓄力阶段。
-- 不要依赖客户端帧率作为阶段结束条件。
-- 不要用多个独立延迟回调拼接时间轴而不提供统一取消机制。
-- 不要在回调中直接捕获可能被销毁的角色、目标或 UI 对象。
-- 不要假设对象销毁后所有事件连接都会按项目预期自动停止。
-- 不要复制完整特效到所有玩家而不考虑同屏表现等级。
-- 不要将他人技能的镜头接管本地玩家镜头。
-- 不要为每个命中目标无条件播放完整镜头、全屏 UI 和高强度音效。
-- 不要把未经测试的粒子数量、光照参数、声音数量或实例数量写成平台限制。
-- 不要把网络到达顺序当作阶段顺序；需要用技能实例和阶段状态去重。
-- 不要把 `RemoteEvent` 的具体可靠性、顺序或频率行为凭印象写入设计。
-- 需要确认 `RemoteEvent` 的网络语义时，标注「需查官方文档：RemoteEvent 行为」。
-- 需要确认 `AnimationTrack` 的结束、停止和重复播放行为时，标注「需查官方文档：AnimationTrack 生命周期」。
-- 需要确认 `ParticleEmitter` 的发射、清理和复制行为时，标注「需查官方文档：ParticleEmitter 行为」。
-- 需要确认相机属性、视野和控制方式时，标注「需查官方文档：Camera 属性与相机控制」。
-- 需要确认 UI 输入拦截或安全区域行为时，标注「需查官方文档：GuiObject 输入与安全区域」。
+- Do not assume the client can reliably decide damage, hits, skill cancellation, or target state.
+- Do not let the client skip a showcase and directly initiate combat results that have not been confirmed by the server.
+- Do not let multiple local scripts modify the same camera object at the same time.
+- Do not put camera restoration only in a phase’s normal end path and omit skip and interruption paths.
+- Do not use a full-screen transparent UI as a simple showcase container, because it may intercept movement, attack, or cancel input.
+- Do not place core control buttons underneath the showcase layer and then rely on transparency to determine whether they can be clicked.
+- Do not assume all devices have the same screen aspect ratio, input methods, field of view, and safe areas.
+- Do not use fixed PC keyboard input instead of the project’s input abstraction layer for mobile, console, and touch.
+- Do not assume animation, sound, or effect resources have finished loading when an event arrives.
+- Do not let resource loading failures block the server skill state or leave the skill permanently charging.
+- Do not use client frame rate as a phase end condition.
+- Do not piece together the timeline with multiple independent delayed callbacks without providing a unified cancellation mechanism.
+- Do not directly capture characters, targets, or UI objects in callbacks if they might be destroyed.
+- Do not assume all event connections will automatically stop as expected by the project when an object is destroyed.
+- Do not copy complete effects to every player without considering the on-screen presentation tier.
+- Do not let another player’s skill take control of the local player’s camera.
+- Do not unconditionally play a full camera showcase, full-screen UI, and high-intensity sound effect for every hit target.
+- Do not write untested particle counts, lighting parameters, sound counts, or instance counts as platform limits.
+- Do not treat network arrival order as phase order; use skill instances and phase state for deduplication.
+- Do not write specific `RemoteEvent` reliability, ordering, or frequency behavior into the design based on memory.
+- When `RemoteEvent` network semantics need confirmation, mark “Check official documentation: RemoteEvent behavior”.
+- When `AnimationTrack` end, stop, or replay behavior needs confirmation, mark “Check official documentation: AnimationTrack lifecycle”.
+- When `ParticleEmitter` emission, cleanup, or replication behavior needs confirmation, mark “Check official documentation: ParticleEmitter behavior”.
+- When camera properties, field of view, or control methods need confirmation, mark “Check official documentation: Camera properties and camera control”.
+- When UI input interception or safe area behavior needs confirmation, mark “Check official documentation: GuiObject input and safe areas”.
 
-## 验证方法
+## Verification Methods
 
-### 验证准备
+### Verification Preparation
 
-- 设备场景：桌面端、触屏设备、主机输入设备或项目支持的等价测试环境。
-- 设备场景：低性能设备或项目定义的最低支持设备。
-- 设备场景：单人独立场景、多人同屏场景、网络延迟场景和角色频繁移动场景。
-- 准备：开启开发调试日志，记录 `ShowcaseInstanceId`、阶段、跳过和打断原因。
-- 准备：准备一个能命中、一个不能命中、一个目标死亡和一个目标离开的测试目标。
-- 准备：准备能触发角色死亡、重生、传送、换场景和技能取消的测试入口。
+- Device scenarios: Desktop, touch devices, console input devices, or equivalent test environments supported by the project.
+- Device scenarios: Low-performance devices or the minimum supported devices defined by the project.
+- Device scenarios: Single-player isolated scene, multiple players on screen, network latency, and frequent character movement.
+- Preparation: Enable development debug logs and record `ShowcaseInstanceId`, phase, skip, and interruption reason.
+- Preparation: Prepare one target that can be hit, one that cannot be hit, one target that dies, and one target that leaves.
+- Preparation: Prepare test entry points that can trigger character death, respawn, teleport, scene change, and skill cancellation.
 
-### 验证一：四段时间轴
+### Verification 1: Four-Phase Timeline
 
-- 步骤：触发技能，观察是否依次进入 `Charging`、`Bursting`、`Hit`、`Ending`。
-- 步骤：分别记录四段的开始、结束和核心事件时间。
-- 步骤：重复触发多次，比较阶段顺序和命中时点。
-- 通过标准：四段顺序稳定，每段按约 2.6 秒量级设计且可以被跳过。
-- 通过标准：命中事件与视觉命中点一致，且不会因客户端帧率改变伤害结果。
-- 失败排查：检查阶段入口是否被重复调用，检查异步回调是否仍引用上一场演出。
+- Step: Trigger the skill and observe whether it enters `Charging`, `Bursting`, `Hit`, and `Ending` in order.
+- Step: Record the start, end, and core event times for all four phases.
+- Step: Trigger the skill repeatedly and compare phase order and hit timing.
+- Pass criteria: The order of the four phases is stable; each is designed to last on the order of approximately 2.6 seconds and can be skipped.
+- Pass criteria: The hit event matches the visual hit point, and client frame rate does not change the damage result.
+- Troubleshooting: Check whether phase entry points are called more than once and whether asynchronous callbacks still reference the previous showcase.
 
-### 验证二：跳过路径
+### Verification 2: Skip Paths
 
-- 步骤：在蓄力、爆发、命中和收尾四个阶段分别执行跳过。
-- 步骤：连续快速执行两次跳过。
-- 步骤：跳过后立即移动、攻击、取消或释放另一个允许的技能。
-- 通过标准：每个阶段都能退出，操作区保持可用，镜头和 UI 恢复正常。
-- 通过标准：一次跳过只结束一次视觉流程，不重复造成伤害或重复触发技能。
-- 失败排查：检查 `RequestSkip` 是否被多个输入层同时调用，检查清理函数是否幂等。
+- Step: Skip separately during charging, burst, hit, and ending.
+- Step: Skip twice in rapid succession.
+- Step: Immediately move, attack, cancel, or use another permitted skill after skipping.
+- Pass criteria: Every phase can exit, the controls area remains usable, and the camera and UI return to normal.
+- Pass criteria: One skip ends the visual flow only once and does not deal damage again or trigger the skill again.
+- Troubleshooting: Check whether `RequestSkip` is called by multiple input layers at once and whether the cleanup function is idempotent.
 
-### 验证三：打断路径
+### Verification 3: Interruption Paths
 
-- 步骤：在四个阶段分别触发死亡、受击硬直、技能取消、传送和换场景。
-- 步骤：打断后立即重生或返回战斗场景，再释放同一个技能。
-- 通过标准：旧演出停止，旧相机、UI、音效、粒子和事件连接不影响新演出。
-- 通过标准：技能状态与服务器结果一致，已确认的战斗结果不会因视觉打断产生重复结算。
-- 失败排查：检查 `InterruptShowcase(reason)` 是否覆盖所有阶段，检查角色销毁后的回调引用。
+- Step: In each of the four phases, trigger death, hit stun, skill cancellation, teleport, and scene change.
+- Step: Immediately respawn or return to the combat scene after an interruption, then release the same skill again.
+- Pass criteria: The old showcase stops; its camera, UI, sound, particles, and event connections do not affect the new showcase.
+- Pass criteria: The skill state matches the server result, and confirmed combat results are not resolved again because of a visual interruption.
+- Troubleshooting: Check whether `InterruptShowcase(reason)` covers every phase and whether callbacks reference a destroyed character.
 
-### 验证四：UI 与操作区
+### Verification 4: UI and Controls Area
 
-- 步骤：在触屏设备上显示演出 UI，并尝试移动、攻击、瞄准和取消。
-- 步骤：在桌面端和主机输入设备上重复操作。
-- 步骤：改变分辨率、窗口比例和 UI 缩放设置。
-- 通过标准：演出层不遮挡必要操作区，跳过提示清晰且不抢占无关输入。
-- 通过标准：没有演出时 `ShowcaseUI` 不残留，不改变大厅外的正常操作布局。
-- 失败排查：检查 UI 层级、可见状态、输入捕获属性和安全区域适配。
+- Step: Display the showcase UI on a touch device and try to move, attack, aim, and cancel.
+- Step: Repeat the actions on desktop and console input devices.
+- Step: Change the resolution, window aspect ratio, and UI scaling settings.
+- Pass criteria: The showcase layer does not obstruct necessary controls, and the skip prompt is clear without capturing unrelated input.
+- Pass criteria: `ShowcaseUI` does not remain when no showcase is active or change normal control layout outside the lobby.
+- Troubleshooting: Check the UI hierarchy, visibility state, input capture properties, and safe area adaptation.
 
-### 验证五：镜头恢复
+### Verification 5: Camera Restoration
 
-- 步骤：在正常完成、跳过、打断、死亡和换场景后观察相机。
-- 步骤：在目标移动、目标消失和目标不可见时观察镜头。
-- 步骤：连续触发两个允许同时存在的技能演出。
-- 通过标准：相机不会永久锁定、穿模或跟随已销毁目标。
-- 通过标准：结束后恢复技能前的相机控制，多个镜头请求遵循项目优先级。
-- 失败排查：检查相机控制权是否有唯一拥有者，检查恢复逻辑是否覆盖异常退出路径。
+- Step: Observe the camera after normal completion, skipping, interruption, death, and scene change.
+- Step: Observe the camera when the target moves, disappears, or becomes invisible.
+- Step: Trigger two skill showcases that are allowed to run at the same time.
+- Pass criteria: The camera does not remain locked, clip through objects, or follow a destroyed target.
+- Pass criteria: After the showcase, the camera control from before the skill is restored, and multiple camera requests follow the project’s priority rules.
+- Troubleshooting: Check whether camera control has a single owner and whether restoration covers abnormal exit paths.
 
-### 验证六：命中与网络一致性
+### Verification 6: Hit and Network Consistency
 
-- 步骤：在稳定网络和有延迟网络下分别触发命中与未命中技能。
-- 步骤：让目标在爆发前移动、死亡或离开有效范围。
-- 步骤：重复接收同一技能实例的阶段事件。
-- 通过标准：客户端显示的命中对象和服务器确认结果一致。
-- 通过标准：重复事件不会复制伤害、镜头、UI 或完整特效。
-- 失败排查：检查技能实例标识、阶段去重、服务器事件来源和客户端状态机。
+- Step: Trigger hit and miss skills on both stable and high-latency networks.
+- Step: Make the target move, die, or leave the valid range before the burst.
+- Step: Receive phase events for the same skill instance repeatedly.
+- Pass criteria: The hit object shown by the client matches the server-confirmed result.
+- Pass criteria: Duplicate events do not duplicate damage, camera actions, UI, or complete effects.
+- Troubleshooting: Check the skill instance identifier, phase deduplication, server event source, and client state machine.
 
-### 验证七：多人同屏降级
+### Verification 7: Reduced Effects for Multiple Players on Screen
 
-- 步骤：让多个玩家同时释放技能，逐步增加同屏演出数量。
-- 步骤：观察自身技能、近处技能、远处技能和非关键玩家技能。
-- 步骤：切换完整、简化和最低表现等级。
-- 通过标准：自身技能和关键危险提示清晰，远处演出可以降低强度。
-- 通过标准：降级不会改变命中结果、技能状态、跳过能力或收尾清理。
-- 通过标准：镜头只由本地规则控制，不被其他玩家的演出接管。
-- 失败排查：检查表现等级选择、资源登记、特效合并和远处玩家事件处理。
+- Step: Have multiple players release skills at the same time and gradually increase the number of showcases on screen.
+- Step: Observe the local skill, nearby skills, distant skills, and non-critical player skills.
+- Step: Switch between full, reduced, and minimum presentation tiers.
+- Pass criteria: The local skill and critical danger indicators are clear, and distant showcases can be reduced in intensity.
+- Pass criteria: Reducing effects does not change hit results, skill state, skip capability, or ending cleanup.
+- Pass criteria: Only local rules control the camera; showcases by other players do not take it over.
+- Troubleshooting: Check presentation tier selection, resource registration, effect combination, and handling of distant player events.
 
-### 验证八：资源清理
+### Verification 8: Resource Cleanup
 
-- 步骤：连续释放技能、连续跳过、连续打断，再重复执行完整演出。
-- 步骤：在每个阶段结束后检查临时对象、UI、音效、动画和事件连接。
-- 步骤：执行重生、传送和换场景后再次检查。
-- 通过标准：旧演出对象不会持续增长，旧回调不会改变新演出。
-- 通过标准：清理路径覆盖正常结束、跳过、打断和异常销毁。
-- 失败排查：根据 `ShowcaseInstanceId` 查找未清理对象，确认每个对象都有创建阶段和清理责任。
+- Step: Release skills repeatedly, skip repeatedly, interrupt repeatedly, then run the full showcase again.
+- Step: Check temporary objects, UI, sound, animation, and event connections after each phase ends.
+- Step: Check again after respawning, teleporting, and changing scenes.
+- Pass criteria: Old showcase objects do not keep accumulating, and old callbacks do not change the new showcase.
+- Pass criteria: Cleanup paths cover normal completion, skipping, interruption, and unexpected destruction.
+- Troubleshooting: Use `ShowcaseInstanceId` to find objects that were not cleaned up and confirm that each object has a creation phase and cleanup responsibility.
 
-### 验证九：最低支持设备
+### Verification 9: Minimum Supported Device
 
-- 步骤：在项目定义的最低支持设备运行完整技能演出。
-- 步骤：在多人同屏和频繁技能释放下重复测试。
-- 步骤：开启最低表现等级，分别测试完整播放和跳过。
-- 通过标准：技能仍能进入和退出四段状态，核心操作区保持可用。
-- 通过标准：特效降级不会留下半透明 UI、固定相机或未停止音效。
-- 失败排查：记录实际资源、阶段和设备表现；不要直接套用未经验证的 Roblox 限制值。
-- 若需要平台具体限制或推荐数值，标注「需查官方文档：目标平台性能与资源限制」。
+- Step: Run the full skill showcase on the project’s minimum supported device.
+- Step: Repeat testing with multiple players on screen and frequent skill releases.
+- Step: Enable the minimum presentation tier and test both full playback and skipping.
+- Pass criteria: The skill can still enter and exit all four states, and the core controls area remains usable.
+- Pass criteria: Reduced effects do not leave semi-transparent UI, a fixed camera, or sound that has not stopped.
+- Troubleshooting: Record the actual resources, phases, and device behavior; do not directly apply unverified Roblox limits.
+- If platform-specific limits or recommended values are needed, mark “Check official documentation: performance and resource limits for the target platform”.

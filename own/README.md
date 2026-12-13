@@ -1,4 +1,4 @@
-# 自制 Skill（16）
+# Original Skills (28)
 
 - [ai_manju_router](skills/ai_manju_router/SKILL.md)
 - [code_router](skills/code_router/SKILL.md)

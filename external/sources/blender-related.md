@@ -1,4 +1,4 @@
-## Blender 关联（EL4CTEO/blender-skills，9）
+## Blender-related (EL4CTEO/blender-skills, 9)
 
 - **blender-export-pipelines** — [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)
 - **blender-game-optimization** — [EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)

@@ -1,4 +1,4 @@
-## [sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills)（7）
+## [sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills)(7)
 
 - **[roblox-animations](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-animations)**
 - **[roblox-datastores](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-datastores)**

@@ -1,81 +1,81 @@
 ---
 name: roblox-mobile-portrait-ui
-description: 当开发或重构 Roblox 体验的手机竖屏界面、底部浮岛导航、刘海安全区、虚拟键盘顶起、屏幕旋转切换或触控滚动列表时使用，用于建立可落地的竖屏单窗布局与真机视口验收规范。
+description: Use when developing or refactoring portrait mobile interfaces, bottom floating island navigation, notch safe areas, virtual keyboard push-up, screen orientation rotation toggles, or touch scroll lists for Roblox experiences. Used to establish practical portrait single-window layouts and real-device viewport acceptance standards.
 ---
 
-# Roblox 移动端竖屏 UI 适配规范
+# Roblox Mobile Portrait UI Adaptation Standard
 
-## 触发条件
+## Trigger Conditions
 
-在以下任意场景下必须加载并执行本规范：
+This standard must be loaded and executed in any of the following scenarios:
 
-* 新增或改造 Roblox 手机端竖屏界面（`ViewportSize.Y > ViewportSize.X`），需要单窗模态管理或底部浮岛导航栏。
-* 需要处理手机刘海、圆角、顶部状态栏或底部手势条遮挡，以及屏幕在竖屏与横屏之间旋转切换。
-* 需要处理输入框聚焦时虚拟键盘顶起界面、触控按钮热区尺寸过小、多语言/长文本截断或 `ScrollingFrame` 滚动溢出。
-* 准备提交移动端 UI 改动前，需要进行真机视口截图判定与回归排查。
+* Adding or refactoring Roblox mobile portrait interfaces (`ViewportSize.Y > ViewportSize.X`) requiring single-window modal management or a bottom floating island navigation bar.
+* Needing to handle occlusion from mobile phone notches, rounded corners, top status bars, or bottom gesture bars, as well as screen rotation toggles between portrait and landscape modes.
+* Needing to handle virtual keyboard pushing up the interface during input box focus, undersized touch button hitboxes, multilingual/long text truncation, or `ScrollingFrame` scroll overflow.
+* Preparing to submit mobile UI changes that require real-device viewport screenshot inspection and regression troubleshooting.
 
-## 操作步骤
+## Action Steps
 
-### 1. 接入单窗状态托管（防叠窗）
-* **输入**：现有 `ScreenGui` 弹窗/面板列表与开启、关闭、切换路由的触发事件。
-* **动作**：收敛为单一 `ModalController`（或等效客户端状态机）维护 `ActiveWindow` 状态；打开新全屏或半屏面板前先关闭或挂起当前活动窗口，互斥底部浮岛导航与全屏弹窗的交互层级，避免多窗重叠与背景误触。
-* **输出**：统一的单窗调度模块与界面显隐绑定逻辑。
-* **检查点**：连续快速触发两个弹窗或切换底部导航 Tab 时，屏幕同时仅存在一个目标主窗，无残影叠层或失焦死锁。
+### 1. Implement Single-Window State Management (Prevent Window Stacking)
+* **Input**: Existing `ScreenGui` popups/panels list and trigger events for opening, closing, and switching routes.
+* **Action**: Consolidate into a single `ModalController` (or equivalent client-side state machine) maintaining the `ActiveWindow` state; close or suspend the current active window before opening a new full-screen or half-screen panel, mutually excluding the interaction layer between bottom floating island navigation and full-screen popups to avoid multi-window stacking and background misclicks.
+* **Output**: A unified single-window dispatch module and interface visibility binding logic.
+* **Checkpoint**: When rapidly triggering two popups in sequence or switching bottom navigation tabs, only one target main window exists on screen at a time, with no leftover visual layers or focus loss deadlocks.
 
-### 2. 对齐安全区、刘海与视口变化
-* **输入**：当前 `Camera.ViewportSize`、`GuiService:GetGuiInset()` 及屏幕尺寸变化信号（需查官方文档：`GuiService 与安全区 insets`）。
-* **动作**：在 `ScreenGui` 根容器与安全区内边距层监听视口尺寸变化，动态计算顶部与底部安全边距，避免将核心按钮、标题或浮岛导航贴死在屏幕边缘、刘海或底部手势区域。
-* **输出**：随视口与安全区动态更新的内边距计算逻辑。
-* **检查点**：在带刘海/圆角/手势条的手机视口下，顶栏与底部浮岛导航完整可见且不被系统 chrome 遮挡。
+### 2. Align Safe Area, Notch, and Viewport Changes
+* **Input**: Current `Camera.ViewportSize`, `GuiService:GetGuiInset()`, and screen size change signals (refer to official documentation: `GuiService and safe area insets`).
+* **Action**: Listen for viewport size changes on the `ScreenGui` root container and safe area padding layer, dynamically calculating top and bottom safe margins to avoid placing core buttons, titles, or floating island navigation flushed against screen edges, notches, or bottom gesture areas.
+* **Output**: Padding calculation logic dynamically updated with viewport and safe area changes.
+* **Checkpoint**: On mobile viewports with notches, rounded corners, or gesture bars, the top bar and bottom floating island navigation are fully visible and not occluded by system chrome.
 
-### 3. 构建底部浮岛导航与竖屏主骨架
-* **输入**：竖屏主界面分区定义（顶部状态/标题区、中部内容区、底部浮岛导航区）。
-* **动作**：采用上下分区结构，底部浮岛导航保持悬浮圆角/独立容器形态并留出左右与底部安全留白；中部内容区高度随底部浮岛导航高度与安全区动态避让，防止内容被浮岛遮挡。
-* **输出**：竖屏主界面层级结构与布局约束配置（`UIListLayout`、`UIPadding`、`UIAspectRatioConstraint` 等按需组合）。
-* **检查点**：中部列表或卡片滑到底部时，最后一项不被底部浮岛导航挡住，且浮岛项数量与宽度在窄屏下不换行错位。
+### 3. Build Bottom Floating Island Navigation and Portrait Main Layout Skeleton
+* **Input**: Portrait main interface region definitions (top status/title area, middle content area, bottom floating island navigation area).
+* **Action**: Adopt a top-to-bottom split structure; keep the bottom floating island navigation in a floating rounded/independent container form with left, right, and bottom safe margins; dynamically adjust the middle content area height to avoid the bottom floating island navigation height and safe areas, preventing content from being occluded by the floating island.
+* **Output**: Portrait main interface hierarchy and layout constraint configurations (combining `UIListLayout`, `UIPadding`, `UIAspectRatioConstraint`, etc. as needed).
+* **Checkpoint**: When scrolling middle lists or cards to the bottom, the last item is not blocked by the bottom floating island navigation, and the floating island item count and width do not wrap or misalign on narrow screens.
 
-### 4. 处理屏幕旋转切换
-* **输入**：横竖屏切换事件或 `ViewportSize.X` 与 `ViewportSize.Y` 大小关系变化。
-* **动作**：根据当前宽高比切换或重算竖屏/横屏布局参数（如浮岛位置、网格列数、面板最大宽高比），清理旋转前残留的绝对像素偏移或越界定位。
-* **输出**：旋转自适应布局切换逻辑。
-* **检查点**：从竖屏旋转至横屏再切回竖屏后，布局对齐、锚点与滚动位置恢复正常，无拉伸变形或出屏元素。
+### 4. Handle Screen Orientation Rotation Toggles
+* **Input**: Landscape/portrait toggle events or changes in the relationship between `ViewportSize.X` and `ViewportSize.Y`.
+* **Action**: Switch or recalculate portrait/landscape layout parameters (such as floating island position, grid column counts, maximum panel aspect ratio) based on the current aspect ratio, clearing residual absolute pixel offsets or out-of-bounds positioning from before rotation.
+* **Output**: Rotation-adaptive layout switching logic.
+* **Checkpoint**: After rotating from portrait to landscape and back to portrait, layout alignment, anchors, and scroll positions recover normally, with no stretched deformation or off-screen elements.
 
-### 5. 适配虚拟键盘弹出顶起
-* **输入**：`TextBox` 聚焦/失焦状态及键盘占用高度信息（需查官方文档：`虚拟键盘与 TextBox 避让`）。
-* **动作**：当输入框获得焦点时，将目标 `TextBox` 所在容器向上平移或滚动到可视区域上方，使输入框与确认/提交控件不被软键盘覆盖；失焦后平滑还原原位置与滚动状态。
-* **输出**：输入框聚焦避让与失焦复位逻辑。
-* **检查点**：点击屏幕下半区的 `TextBox` 弹出键盘时，输入框及提交按钮清晰可见且可继续输入，收起键盘后界面无偏移残留。
+### 5. Adapt to Virtual Keyboard Push-Up
+* **Input**: `TextBox` focus/unfocus state and keyboard height information (refer to official documentation: `Virtual Keyboard and TextBox Avoidance`).
+* **Action**: When the input box gains focus, translate or scroll the container holding the target `TextBox` upward into the visible area so that the input box and confirm/submit controls are not covered by the soft keyboard; smoothly restore the original position and scroll state upon unfocusing.
+* **Output**: Input box focus avoidance and unfocus reset logic.
+* **Checkpoint**: Clicking a `TextBox` in the lower half of the screen to pop up the keyboard leaves the input box and submit button clearly visible and usable for typing, with no residual offset after dismissing the keyboard.
 
-### 6. 校准触控热区、文字截断与滚动容器
-* **输入**：所有可点击控件、动态文本节点与 `ScrollingFrame` 列表容器。
-* **动作**：
-  * 触控热区：确保高频点击按钮与列表行具备充足的触控命中区域，视觉图标较小可通过透明热区容器扩大点击范围，相邻热区保留合理间距防误触。
-  * 文字截断：对单行标签启用截断策略并限制最大宽度，对多行说明预留足够高度或行距，禁止长文本撑破卡片或顶飞按钮。
-  * 滚动容器：正确配置 `ScrollingFrame` 滚动方向与自动画布尺寸，排查嵌套布局导致的高度计算异常。
-* **输出**：合规的触控热区结构、文本截断/换行设置与可滚动列表配置。
-* **检查点**：手指点按边缘热区响应稳定；长名称/数字不溢出容器；列表条目多于一屏时可顺畅上下滑动并触达末项。
+### 6. Calibrate Touch Hitboxes, Text Truncation, and Scroll Containers
+* **Input**: All clickable controls, dynamic text nodes, and `ScrollingFrame` list containers.
+* **Action**:
+  * Touch Hitboxes: Ensure high-frequency click buttons and list rows have sufficient touch target areas. Small visual icons can expand their click range using transparent hitbox containers; keep reasonable spacing between adjacent hitboxes to prevent misclicks.
+  * Text Truncation: Enable truncation strategies and limit maximum width for single-line labels; reserve sufficient height or line spacing for multi-line descriptions; prohibit long text from breaking card bounds or pushing buttons out of place.
+  * Scroll Containers: Correctly configure `ScrollingFrame` scroll direction and automatic canvas sizing, troubleshooting height calculation anomalies caused by nested layouts.
+* **Output**: Compliant touch hitbox structures, text truncation/wrapping settings, and scrollable list configurations.
+* **Checkpoint**: Finger taps on edge hitboxes respond reliably; long names/numbers do not overflow containers; when list items exceed one screen, scrolling up and down is smooth and reaches the last item.
 
-### 7. 执行真机真实手机视口判图验收
-* **输入**：真机或模拟真实手机视口下的运行画面截图序列（默认态、弹窗态、键盘态、旋转态、长文本/长列表态）。
-* **动作**：以真机真实手机视口截图作为唯一视觉判图依据，逐帧检查遮挡、裁切、重叠、热区与缩放比例；严禁仅凭离线渲染或静态设计稿截图替代真机视口判定。
-* **输出**：真机视口判图记录与问题清单（含截图场景、异常现象、修复归属步骤）。
-* **检查点**：所有必测视口截图均通过遮挡、防叠窗、缩放与交互检查，无未闭环的高优先级视觉缺陷。
+### 7. Perform Real-Device Mobile Viewport Screenshot Acceptance
+* **Input**: Screenshot sequences of running screens under real devices or simulated real mobile viewports (default state, popup state, keyboard state, rotation state, long text/long list state).
+* **Action**: Use real-device mobile viewport screenshots as the sole basis for visual inspection, checking frame-by-frame for occlusion, clipping, overlaps, hitboxes, and scale proportions; strictly prohibit using offline renders or static design mockups in place of real-device viewport inspection.
+* **Output**: Real-device viewport inspection logs and issue lists (including screenshot scenario, anomalous behavior, and repair attribution step).
+* **Checkpoint**: All required viewport screenshots pass occlusion, window anti-stacking, scale, and interaction checks, with no unclosed high-priority visual defects.
 
-## Roblox 平台坑
+## Roblox Platform Pitfalls
 
-* **离线渲染会漏遮挡**：离线渲染或脱离真实运行环境的静态出图无法完整还原运行时动态安全区、系统叠加层、键盘状态与实时布局重算，极易漏检遮挡问题；必须以真机真实手机视口判图为基准。
-* **UI oversized 是实测翻车点**：在桌面大屏或固定高 `Scale`/高 `UIScale` 下调校的界面，放到手机竖屏常出现 `UI oversized`（整体或局部组件按比例放大后超出视口、挤占内容区、按钮巨型化或触发裁剪），实测极易翻车；须按手机竖屏视口重新约束缩放与容器尺寸。
-* **多窗直开导致叠窗与抢焦**：各 UI 脚本各自监听事件直接 `Visible = true`，在移动端极易出现弹窗盖弹窗、浮岛导航与模态层同时响应触摸；必须通过单窗托管防叠窗。
-* **嵌套缩放与自动画布尺寸联动异常**：在 `ScrollingFrame` 及其父级或子级混用缩放修饰符与自动布局时，自动画布尺寸可能出现计算偏差，导致末尾条目被裁切或无法滚动；需在真机视口下滑动到底部实测。
-* **横竖屏切换遗留绝对偏移**：仅在初始化时读取一次 `ViewportSize` 或安全区边距，旋转后未重新计算会导致控件悬空、贴边遮挡或超出屏幕边界。
-* **键盘弹出遮挡输入框与提交键**：底部或中下部 `TextBox` 未做键盘顶起避让时，软键盘会直接盖住输入框，导致玩家无法看到输入内容或点不到发送/确认按钮。
+* **Offline rendering misses occlusions**: Offline renders or static screenshots detached from the actual runtime environment cannot fully reflect runtime dynamic safe areas, system overlays, keyboard states, and real-time layout recalculations, making it easy to miss occlusion issues; real-device mobile viewport screenshots must be used as the benchmark.
+* **UI oversized is a common real-test pitfall**: Interfaces tuned on desktop screens or under high fixed `Scale`/`UIScale` often experience `UI oversized` issues when placed on mobile portrait screens (overall or local components scale up beyond the viewport, crowd out content areas, turn into giant buttons, or trigger clipping), which frequently fails real-world tests; scale and container dimensions must be re-constrained according to the mobile portrait viewport.
+* **Directly opening multiple windows causes window stacking and focus conflict**: Individual UI scripts listening to events and directly setting `Visible = true` easily leads to popups overlapping popups on mobile, or floating island navigation and modal layers responding to touches simultaneously; single-window management must be used to prevent window stacking.
+* **Nested scaling and AutomaticCanvasSize linkage anomalies**: Mixing scale modifiers and automatic layouts inside a `ScrollingFrame` or its parents/children can cause calculation errors in `AutomaticCanvasSize`, leading to end items being clipped or unscrollable; this requires actual testing by scrolling to the bottom under a real-device viewport.
+* **Residual absolute offsets after orientation rotation**: Reading `ViewportSize` or safe area margins only once at initialization without recalculating after rotation will leave controls floating, occluded against edges, or extending past screen bounds.
+* **Keyboard popup covering input box and submit button**: When a bottom or lower-middle `TextBox` lacks keyboard push-up avoidance, the soft keyboard directly covers the input box, preventing players from seeing typed content or tapping the send/confirm button.
 
-## 验证方法
+## Verification Methods
 
-| 维度 | 具体内容 |
+| Dimension | Details |
 | :--- | :--- |
-| **设备** | 真实手机设备（覆盖主流竖屏宽高比、刘海/打孔/圆角屏与底部手势条机型；若需补充机型覆盖，需查官方文档：`Roblox 移动端测试设备与模拟器支持`）。 |
-| **场景** | 1. 竖屏首屏与底部浮岛导航；2. 单窗切换（连续打开/关闭弹窗与 Tab）；3. 刘海与底部手势区边界；4. `TextBox` 聚焦弹出虚拟键盘；5. 竖屏 -> 横屏 -> 竖屏旋转切换；6. 长文本/多语言与长列表滚动到底部。 |
-| **步骤** | 1. 启动体验进入竖屏主界面，截取首屏与底部浮岛截图；<br>2. 依次点击导航项与弹窗触发器，快速连点测试单窗互斥，截取弹窗与导航状态图；<br>3. 点击中下部输入框调出键盘并输入长文本，截取键盘顶起态与收起态；<br>4. 执行屏幕旋转切换再转回竖屏，截取旋转后状态图；<br>5. 在列表与长文本页面滑动到底部并点按各热区，截取底部边界与长文本截图；<br>6. 逐张对照真机真实手机视口截图核对通过标准。 |
-| **通过标准** | 1. 所有截图均来自真机真实手机视口，无离线渲染替代；<br>2. 任意时刻仅一个主窗处于激活显示状态，无叠窗或背景误触；<br>3. 无 `UI oversized` 导致的出屏、巨型控件或内容区被严重挤压；<br>4. 刘海、状态栏、手势条与底部浮岛均不遮挡核心交互与列表末项；<br>5. 键盘弹出时输入框与提交控件可见可用，收起后布局无残余偏移；<br>6. 旋转切换后布局完整恢复，长文本截断合规、列表可完整滚动到底，触控热区点按准确。 |
-| **失败排查** | - **发现叠窗或双层响应**：检查是否绕过单窗托管直接修改 `Visible`，或遮罩层未拦截下层输入。<br>- **发现 UI oversized 或出屏**：检查缩放修饰符倍率、父容器尺寸约束及竖屏宽高比适配，缩小超标容器或改用弹性约束。<br>- **发现刘海/浮岛遮挡**：核对安全区 insets 计算与底部浮岛避让高度，增大对应容器边距。<br>- **发现键盘盖住输入框**：检查 `TextBox` 聚焦监听是否触发及上移/滚动偏移量是否计入键盘高度与安全区。<br>- **发现旋转后错位或列表卡底**：检查旋转事件是否重新触发布局与安全区刷新，并排查 `ScrollingFrame` 滚动范围与父级缩放嵌套。 |
+| **Devices** | Real mobile devices (covering mainstream portrait aspect ratios, notch/hole-punch/rounded screens, and bottom gesture bar models; if expanding device coverage, refer to official documentation: `Roblox Mobile Testing Devices and Emulator Support`). |
+| **Scenarios** | 1. Portrait landing screen and bottom floating island navigation; 2. Single-window switching (rapidly opening/closing popups and tabs); 3. Notch and bottom gesture area boundaries; 4. `TextBox` focus popping up virtual keyboard; 5. Portrait -> Landscape -> Portrait orientation rotation toggles; 6. Long text/multilingual and long list scrolling to the bottom. |
+| **Steps** | 1. Launch the experience into the portrait main interface, capturing screenshots of the landing screen and bottom floating island;<br>2. Click navigation items and popup triggers sequentially, rapidly clicking to test single-window mutual exclusion, capturing screenshots of popup and navigation states;<br>3. Click an input box in the lower-middle area to bring up the keyboard and type long text, capturing screenshots of keyboard pushed-up state and dismissed state;<br>4. Perform screen orientation rotation toggle and rotate back to portrait, capturing screenshots of post-rotation states;<br>5. Scroll to the bottom on list and long text pages and tap each hitbox, capturing screenshots of bottom boundaries and long text;<br>6. Check each screenshot against real-device mobile viewport pass criteria. |
+| **Pass Criteria** | 1. All screenshots originate from real-device mobile viewports with no offline rendering substitutes;<br>2. Only one main window is active and displayed at any moment, with no window stacking or background misclicks;<br>3. No `UI oversized` issues causing off-screen elements, giant controls, or severely cramped content areas;<br>4. Notch, status bar, gesture bar, and bottom floating island do not occlude core interactions or the last item in lists;<br>5. Input box and submit control remain visible and usable when keyboard pops up, with no residual layout offset after dismissal;<br>6. Layout recovers completely after orientation rotation toggles, text truncation complies, lists scroll entirely to the bottom, and touch hitboxes register accurately. |
+| **Troubleshooting** | - **Window stacking or dual-layer response detected**: Check if single-window management was bypassed by directly modifying `Visible`, or if the overlay mask failed to block input to lower layers.<br>- **UI oversized or off-screen elements detected**: Check scale modifier multipliers, parent container size constraints, and portrait aspect ratio adaptation; resize oversized containers or switch to flexible constraints.<br>- **Notch/floating island occlusion detected**: Verify safe area insets calculations and bottom floating island clearance height, increasing corresponding container margins.<br>- **Keyboard covering input box detected**: Check if `TextBox` focus listener triggered and whether upward translation/scroll offset accounts for keyboard height and safe areas.<br>- **Post-rotation misalignment or list stuck at bottom detected**: Check if rotation events re-trigger layout and safe area refreshes, and inspect `ScrollingFrame` scroll ranges and parent scale nesting. |

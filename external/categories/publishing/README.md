@@ -1,20 +1,20 @@
-# 🚀 发布增长（21）
+# 🚀 Publishing & Growth (21)
 
 - [backlink-discovery](backlink-discovery/SKILL.md) — backlink-discovery · kennyzir
 - [launch-checklist](launch-checklist/SKILL.md) — First launch specific checklist. Soft launch plan, metrics t · CodePhobiia
 - [publish-review](publish-review/SKILL.md) — Pre-publish review checklist for a Roblox experience update. · CodePhobiia
 - [release-check](release-check/SKILL.md) — Pre-release validation for a Roblox game or update - automat · PROROBLOX43
 - [release-checklist](release-checklist/SKILL.md) — Full release checklist (more comprehensive than publish-revi · CodePhobiia
-- [roblox-community-ops](roblox-community-ops/SKILL.md) — Roblox 社区运营相关规范与做法 · AshExplained
-- [roblox-design-and-launch](roblox-design-and-launch/SKILL.md) — Roblox 设计相关规范与做法 · JoCoding-Inc
+- [roblox-community-ops](roblox-community-ops/SKILL.md) — Roblox community ops — conventions & practices · AshExplained
+- [roblox-design-and-launch](roblox-design-and-launch/SKILL.md) — Roblox design — conventions & practices · JoCoding-Inc
 - [roblox-growth](roblox-growth/SKILL.md) — Use when diagnosing or fixing Roblox growth: Home recommenda · TabooHarmony
-- [roblox-growth-marketing](roblox-growth-marketing/SKILL.md) — Roblox 增长营销、市场调研、增长相关规范与做法 · AshExplained
-- [roblox-launch-benchmarks](roblox-launch-benchmarks/SKILL.md) — Roblox 基准测试相关规范与做法 · JoCoding-Inc
-- [roblox-localization-accessibility](roblox-localization-accessibility/SKILL.md) — Roblox 本地化、无障碍相关规范与做法 · AshExplained
+- [roblox-growth-marketing](roblox-growth-marketing/SKILL.md) — Roblox growth marketing, market research, growth — conventions & practices · AshExplained
+- [roblox-launch-benchmarks](roblox-launch-benchmarks/SKILL.md) — Roblox benchmarking — conventions & practices · JoCoding-Inc
+- [roblox-localization-accessibility](roblox-localization-accessibility/SKILL.md) — Roblox localization, accessibility — conventions & practices · AshExplained
 - [roblox-publish-checklist](roblox-publish-checklist/SKILL.md) — Use before publishing, updating or restarting a live Roblox  · TabooHarmony
-- [roblox-publishing-discovery](roblox-publishing-discovery/SKILL.md) — Roblox 发布、曝光发现相关规范与做法 · AshExplained
-- [roblox-release-automation](roblox-release-automation/SKILL.md) — Roblox 发版、自动化相关规范与做法 · JoCoding-Inc
-- [roblox-release-operations](roblox-release-operations/SKILL.md) — Roblox 发版、运营相关规范与做法 · AshExplained
+- [roblox-publishing-discovery](roblox-publishing-discovery/SKILL.md) — Roblox publishing, discovery — conventions & practices · AshExplained
+- [roblox-release-automation](roblox-release-automation/SKILL.md) — Roblox releases, automation — conventions & practices · JoCoding-Inc
+- [roblox-release-operations](roblox-release-operations/SKILL.md) — Roblox releases, operations — conventions & practices · AshExplained
 - [rodesignerai-roblox-design-and-launch](rodesignerai-roblox-design-and-launch/SKILL.md) — Use for Roblox game design and release decisions: core loops · RoDesignerAI
 - [rodesignerai-roblox-pitfalls](rodesignerai-roblox-pitfalls/SKILL.md) — Use when publishing a place through Open Cloud, loading Crea · RoDesignerAI
 - [rodesignerai-roblox-release-automation](rodesignerai-roblox-release-automation/SKILL.md) — Use when shipping a Roblox game or update: splits the releas · RoDesignerAI

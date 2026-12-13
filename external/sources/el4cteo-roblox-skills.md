@@ -1,19 +1,19 @@
-## [EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills)（17）
+## [EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills)(17)
 
-- **[roblox-analytics-liveops](../vendor/EL4CTEO/roblox-analytics-liveops/SKILL.md)**（MIT，全文在本仓；原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-analytics-liveops）
-- **[roblox-architecture](../vendor/EL4CTEO/roblox-architecture/SKILL.md)**（MIT，全文在本仓；原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-architecture）
-- **[roblox-characters-animation](../vendor/EL4CTEO/roblox-characters-animation/SKILL.md)**（MIT，全文在本仓；原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-characters-animation）
-- **[roblox-code-review](../vendor/EL4CTEO/roblox-code-review/SKILL.md)**（MIT，全文在本仓；原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-code-review）
-- **[roblox-data-stores](../vendor/EL4CTEO/roblox-data-stores/SKILL.md)**（MIT，全文在本仓；原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-data-stores）
-- **[roblox-game-systems](../vendor/EL4CTEO/roblox-game-systems/SKILL.md)**（MIT，全文在本仓；原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-game-systems）
-- **[roblox-input](../vendor/EL4CTEO/roblox-input/SKILL.md)**（MIT，全文在本仓；原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-input）
-- **[roblox-luau](../vendor/EL4CTEO/roblox-luau/SKILL.md)**（MIT，全文在本仓；原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-luau）
-- **[roblox-networking](../vendor/EL4CTEO/roblox-networking/SKILL.md)**（MIT，全文在本仓；原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-networking）
-- **[roblox-npc-ai](../vendor/EL4CTEO/roblox-npc-ai/SKILL.md)**（MIT，全文在本仓；原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-npc-ai）
-- **[roblox-open-cloud](../vendor/EL4CTEO/roblox-open-cloud/SKILL.md)**（MIT，全文在本仓；原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-open-cloud）
-- **[roblox-physics](../vendor/EL4CTEO/roblox-physics/SKILL.md)**（MIT，全文在本仓；原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-physics）
-- **[roblox-studio-mcp](../vendor/EL4CTEO/roblox-studio-mcp/SKILL.md)**（MIT，全文在本仓；原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-studio-mcp）
-- **[roblox-teleport-matchmaking](../vendor/EL4CTEO/roblox-teleport-matchmaking/SKILL.md)**（MIT，全文在本仓；原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-teleport-matchmaking）
-- **[roblox-text-chat](../vendor/EL4CTEO/roblox-text-chat/SKILL.md)**（MIT，全文在本仓；原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-text-chat）
-- **[roblox-tooling](../vendor/EL4CTEO/roblox-tooling/SKILL.md)**（MIT，全文在本仓；原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-tooling）
-- **[roblox-world-building](../vendor/EL4CTEO/roblox-world-building/SKILL.md)**（MIT，全文在本仓；原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-world-building）
+- **[roblox-analytics-liveops](../vendor/EL4CTEO/roblox-analytics-liveops/SKILL.md)**(MIT, full text in this repo; original repo: https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-analytics-liveops)
+- **[roblox-architecture](../vendor/EL4CTEO/roblox-architecture/SKILL.md)**(MIT, full text in this repo; original repo: https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-architecture)
+- **[roblox-characters-animation](../vendor/EL4CTEO/roblox-characters-animation/SKILL.md)**(MIT, full text in this repo; original repo: https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-characters-animation)
+- **[roblox-code-review](../vendor/EL4CTEO/roblox-code-review/SKILL.md)**(MIT, full text in this repo; original repo: https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-code-review)
+- **[roblox-data-stores](../vendor/EL4CTEO/roblox-data-stores/SKILL.md)**(MIT, full text in this repo; original repo: https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-data-stores)
+- **[roblox-game-systems](../vendor/EL4CTEO/roblox-game-systems/SKILL.md)**(MIT, full text in this repo; original repo: https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-game-systems)
+- **[roblox-input](../vendor/EL4CTEO/roblox-input/SKILL.md)**(MIT, full text in this repo; original repo: https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-input)
+- **[roblox-luau](../vendor/EL4CTEO/roblox-luau/SKILL.md)**(MIT, full text in this repo; original repo: https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-luau)
+- **[roblox-networking](../vendor/EL4CTEO/roblox-networking/SKILL.md)**(MIT, full text in this repo; original repo: https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-networking)
+- **[roblox-npc-ai](../vendor/EL4CTEO/roblox-npc-ai/SKILL.md)**(MIT, full text in this repo; original repo: https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-npc-ai)
+- **[roblox-open-cloud](../vendor/EL4CTEO/roblox-open-cloud/SKILL.md)**(MIT, full text in this repo; original repo: https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-open-cloud)
+- **[roblox-physics](../vendor/EL4CTEO/roblox-physics/SKILL.md)**(MIT, full text in this repo; original repo: https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-physics)
+- **[roblox-studio-mcp](../vendor/EL4CTEO/roblox-studio-mcp/SKILL.md)**(MIT, full text in this repo; original repo: https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-studio-mcp)
+- **[roblox-teleport-matchmaking](../vendor/EL4CTEO/roblox-teleport-matchmaking/SKILL.md)**(MIT, full text in this repo; original repo: https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-teleport-matchmaking)
+- **[roblox-text-chat](../vendor/EL4CTEO/roblox-text-chat/SKILL.md)**(MIT, full text in this repo; original repo: https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-text-chat)
+- **[roblox-tooling](../vendor/EL4CTEO/roblox-tooling/SKILL.md)**(MIT, full text in this repo; original repo: https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-tooling)
+- **[roblox-world-building](../vendor/EL4CTEO/roblox-world-building/SKILL.md)**(MIT, full text in this repo; original repo: https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-world-building)
