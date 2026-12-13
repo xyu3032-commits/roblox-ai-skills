@@ -12,9 +12,11 @@
 
 **📂 分类导航**
 
-[🏗️ 架构代码](#架构代码) · [📜 Luau语言](#luau语言) · [🧰 Studio工具](#studio工具) · [🧪 测试调试](#测试调试) · [🎮 玩法系统](#玩法系统) · [⚔️ 战斗](#战斗) · [🤖 NPC-AI](#npc-ai) · [🧍 角色](#角色) · [🗺️ 世界关卡](#世界关卡) · [🖥️ UI-界面](#ui-界面) · [🧊 美术建模](#美术建模) · [🎵 音频动画](#音频动画) · [✨ 特效](#特效) · [💾 数据存档](#数据存档) · [🌐 网络多人](#网络多人) · [⚡ 性能优化](#性能优化) · [🛡️ 安全反作弊](#安全反作弊) · [💰 变现运营](#变现运营) · [🚀 发布增长](#发布增长) · [🔁 流程验证](#流程验证)
+[🏗️ 架构代码](#architecture) · [📜 Luau语言](#luau) · [🧰 Studio工具](#studio) · [🧪 测试调试](#testing) · [🎮 玩法系统](#gameplay) · [⚔️ 战斗](#combat) · [🤖 NPC-AI](#npc-ai) · [🧍 角色](#character) · [🗺️ 世界关卡](#world) · [🖥️ UI-界面](#ui) · [🧊 美术建模](#art) · [🎵 音频动画](#audio-animation) · [✨ 特效](#vfx) · [💾 数据存档](#data) · [🌐 网络多人](#networking) · [⚡ 性能优化](#performance) · [🛡️ 安全反作弊](#security) · [💰 变现运营](#monetization) · [🚀 发布增长](#publishing) · [🔁 流程验证](#workflow)
 
 ---
+
+<a id="architecture"></a>
 
 ## 🏗️ 架构代码（24）
 
@@ -45,6 +47,8 @@
 | [tabooharmony-roblox-architecture](external/categories/architecture/tabooharmony-roblox-architecture/SKILL.md) | Use when fixing or reviewing where Roblox code run | TabooHarmony |
 | [vehicle-systems](external/categories/architecture/vehicle-systems/SKILL.md) | Build Roblox vehicles - cars, karts, bikes, boats  | PROROBLOX43 |
 
+<a id="luau"></a>
+
 ## 📜 Luau语言（17）
 
 | Skill | 用途 | 来源 |
@@ -66,6 +70,8 @@
 | [tabooharmony-roblox-luau](external/categories/luau/tabooharmony-roblox-luau/SKILL.md) | Use when writing, fixing or reviewing Luau: task s | TabooHarmony |
 | [wiki-query](external/categories/luau/wiki-query/SKILL.md) | Answer a Roblox/Luau question by reading the wiki. | CodePhobiia |
 | [wiki-seed](external/categories/luau/wiki-seed/SKILL.md) | One-time bootstrap of the Roblox/Luau wiki from ex | CodePhobiia |
+
+<a id="studio"></a>
 
 ## 🧰 Studio工具（32）
 
@@ -104,6 +110,8 @@
 | [tabooharmony-roblox-studio-mcp](external/categories/studio-tools/tabooharmony-roblox-studio-mcp/SKILL.md) | Use when working in Roblox Studio through its buil | TabooHarmony |
 | [tabooharmony-roblox-tooling](external/categories/studio-tools/tabooharmony-roblox-tooling/SKILL.md) | Use when setting up, fixing or reviewing Roblox to | TabooHarmony |
 
+<a id="testing"></a>
+
 ## 🧪 测试调试（15）
 
 | Skill | 用途 | 来源 |
@@ -123,6 +131,8 @@
 | [roblox-triage](external/categories/testing/roblox-triage/SKILL.md) | Roblox Roblox开发相关规范与做法 | AshExplained |
 | [rodrigo-guerraa-roblox-debugging-bugfix](external/categories/testing/rodrigo-guerraa-roblox-debugging-bugfix/SKILL.md) | Disciplined debugging for Roblox games kept in git | rodrigo-guerraa |
 | [studio-test](external/categories/testing/studio-test/SKILL.md) | Run a play test in Roblox Studio via MCP and verif | CodePhobiia |
+
+<a id="gameplay"></a>
 
 ## 🎮 玩法系统（47）
 
@@ -176,6 +186,8 @@
 | [youtube-game-keywords](external/categories/gameplay/youtube-game-keywords/SKILL.md) | youtube-game-keywords | kennyzir |
 | [youtube-game-scout](external/categories/gameplay/youtube-game-scout/SKILL.md) | 从 YouTube 订阅内容中抓取并分析新游戏信号，生成带评分和平台分类的游戏发现报告。适用于通过  | kennyzir |
 
+<a id="combat"></a>
+
 ## ⚔️ 战斗（8）
 
 | Skill | 用途 | 来源 |
@@ -189,6 +201,8 @@
 | [team-combat](external/categories/combat/team-combat/SKILL.md) | Multi-agent orchestration for combat features. Coo | CodePhobiia |
 | [wiki-lint](external/categories/combat/wiki-lint/SKILL.md) | Health-check the Roblox/Luau wiki. Scans all pages | CodePhobiia |
 
+<a id="npc-ai"></a>
+
 ## 🤖 NPC-AI（7）
 
 | Skill | 用途 | 来源 |
@@ -200,6 +214,8 @@
 | [rodesignerai-roblox-bots-npcs](external/categories/npc-ai/rodesignerai-roblox-bots-npcs/SKILL.md) | Use when a Roblox game needs NPCs, enemies, allies | RoDesignerAI |
 | [rodesignerai-roblox-character-design](external/categories/npc-ai/rodesignerai-roblox-character-design/SKILL.md) | Use when designing how characters, creatures, enem | RoDesignerAI |
 | [tabooharmony-roblox-npc-ai](external/categories/npc-ai/tabooharmony-roblox-npc-ai/SKILL.md) | Use when building, fixing or reviewing Roblox NPCs | TabooHarmony |
+
+<a id="character"></a>
 
 ## 🧍 角色（10）
 
@@ -216,6 +232,8 @@
 | [rodesignerai-roblox-character-motion](external/categories/character/rodesignerai-roblox-character-motion/SKILL.md) | Use when a Roblox character must perform a custom  | RoDesignerAI |
 | [tabooharmony-roblox-input](external/categories/character/tabooharmony-roblox-input/SKILL.md) | Use when building, fixing or reviewing Roblox inpu | TabooHarmony |
 
+<a id="world"></a>
+
 ## 🗺️ 世界关卡（7）
 
 | Skill | 用途 | 来源 |
@@ -227,6 +245,8 @@
 | [roblox-physics](external/categories/world/roblox-physics/SKILL.md) | Roblox 物理相关规范与做法 | EL4CTEO |
 | [roblox-world-level-design](external/categories/world/roblox-world-level-design/SKILL.md) | Roblox 世界构建、设计相关规范与做法 | AshExplained |
 | [tabooharmony-roblox-physics](external/categories/world/tabooharmony-roblox-physics/SKILL.md) | Use when fixing or reviewing Roblox physics: ragdo | TabooHarmony |
+
+<a id="ui"></a>
 
 ## 🖥️ UI-界面（29）
 
@@ -262,6 +282,8 @@
 | [vide-charm](external/categories/ui/vide-charm/SKILL.md) | Charm (littensy/charm) reactive state used with Vide UI - Charm signal | Crusherfire-Media |
 | [vide-ui-labs](external/categories/ui/vide-ui-labs/SKILL.md) | UI Labs, the Roblox Studio storybook plugin, used with Vide - .story a | Crusherfire-Media |
 
+<a id="art"></a>
+
 ## 🧊 美术建模（19）
 
 | Skill | 用途 | 来源 |
@@ -286,6 +308,8 @@
 | [rodesignerai-roblox-ui-mobile](external/categories/art/rodesignerai-roblox-ui-mobile/SKILL.md) | Use when designing, building or reviewing Roblox U | RoDesignerAI |
 | [tabooharmony-roblox-ui](external/categories/art/tabooharmony-roblox-ui/SKILL.md) | Use when building, fixing or reviewing Roblox UI:  | TabooHarmony |
 
+<a id="audio-animation"></a>
+
 ## 🎵 音频动画（14）
 
 | Skill | 用途 | 来源 |
@@ -305,6 +329,8 @@
 | [rodesignerai-roblox-fun-effects](external/categories/audio-anim/rodesignerai-roblox-fun-effects/SKILL.md) | Use when adding or reviewing any animation, partic | RoDesignerAI |
 | [tabooharmony-roblox-audio](external/categories/audio-anim/tabooharmony-roblox-audio/SKILL.md) | Use when adding, fixing or reviewing Roblox audio: | TabooHarmony |
 
+<a id="vfx"></a>
+
 ## ✨ 特效（10）
 
 | Skill | 用途 | 来源 |
@@ -319,6 +345,8 @@
 | [roblox-fun-effects](external/categories/vfx/roblox-fun-effects/SKILL.md) | Roblox 特效、趣味效果相关规范与做法 | JoCoding-Inc |
 | [rodesignerai-roblox-feel-audio-vfx](external/categories/vfx/rodesignerai-roblox-feel-audio-vfx/SKILL.md) | Use when adding or tuning game feel in Roblox: par | RoDesignerAI |
 | [Sncwwy 战斗特效源码](https://github.com/Sncwwy/Roblox-AI-Development-Skills) | 火焰斩/火球/龙卷风等 Luau 特效源码（MIT，非 SKILL 格式） | Sncwwy |
+
+<a id="data"></a>
 
 ## 💾 数据存档（13）
 
@@ -338,6 +366,8 @@
 | [rodrigo-guerraa-roblox-data](external/categories/data/rodrigo-guerraa-roblox-data/SKILL.md) | Roblox player-save persistence: DataStore, Profile | rodrigo-guerraa |
 | [save-systems](external/categories/data/save-systems/SKILL.md) | Engine-agnostic save-system design (what to persis | rodrigo-guerraa |
 
+<a id="networking"></a>
+
 ## 🌐 网络多人（9）
 
 | Skill | 用途 | 来源 |
@@ -351,6 +381,8 @@
 | [roblox-teleport-matchmaking](external/categories/networking/roblox-teleport-matchmaking/SKILL.md) | Roblox 传送匹配、匹配、对局流程相关规范与做法 | EL4CTEO |
 | [rodrigo-guerraa-roblox-networking](external/categories/networking/rodrigo-guerraa-roblox-networking/SKILL.md) | Roblox client-server networking: RemoteEvents, Rem | rodrigo-guerraa |
 | [tabooharmony-roblox-networking](external/categories/networking/tabooharmony-roblox-networking/SKILL.md) | Use when building, fixing or reviewing client-serv | TabooHarmony |
+
+<a id="performance"></a>
 
 ## ⚡ 性能优化（13）
 
@@ -369,6 +401,8 @@
 | [sentinel_roblox-performance](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-performance) | Roblox 性能相关规范与做法 | sentinelcore |
 | [tabooharmony-roblox-performance](external/categories/performance/tabooharmony-roblox-performance/SKILL.md) | Use when profiling, fixing or reviewing Roblox per | TabooHarmony |
 | [vide-performance](external/categories/performance/vide-performance/SKILL.md) | Keeping Vide UI fast in Roblox, and its sounds cached so they play on  | Crusherfire-Media |
+
+<a id="security"></a>
 
 ## 🛡️ 安全反作弊（17）
 
@@ -391,6 +425,8 @@
 | [rodrigo-guerraa-roblox-security-economy](external/categories/security/rodrigo-guerraa-roblox-security-economy/SKILL.md) | Build and review security-sensitive Roblox economy | rodrigo-guerraa |
 | [sentinel_roblox-security](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-security) | Roblox 安全相关规范与做法 | sentinelcore |
 | [tabooharmony-roblox-security](external/categories/security/tabooharmony-roblox-security/SKILL.md) | Use when auditing or hardening a Roblox game again | TabooHarmony |
+
+<a id="monetization"></a>
 
 ## 💰 变现运营（21）
 
@@ -418,6 +454,8 @@
 | [tabooharmony-roblox-monetization](external/categories/monetization/tabooharmony-roblox-monetization/SKILL.md) | Use when adding, fixing or auditing Roblox purchas | TabooHarmony |
 | [team-economy](external/categories/monetization/team-economy/SKILL.md) | Multi-agent orchestration for economy features. Co | CodePhobiia |
 
+<a id="publishing"></a>
+
 ## 🚀 发布增长（22）
 
 | Skill | 用途 | 来源 |
@@ -444,6 +482,8 @@
 | [rodrigo-guerraa-roblox-publish-checklist](external/categories/publishing/rodrigo-guerraa-roblox-publish-checklist/SKILL.md) | Evidence-backed release gate for a Roblox experien | rodrigo-guerraa |
 | [rodrigo-guerraa-roblox-release-operations](external/categories/publishing/rodrigo-guerraa-roblox-release-operations/SKILL.md) | Run Roblox release operations for games kept in gi | rodrigo-guerraa |
 | [team-release](external/categories/publishing/team-release/SKILL.md) | Multi-agent orchestration for publishing a release | CodePhobiia |
+
+<a id="workflow"></a>
 
 ## 🔁 流程验证（17）
 
