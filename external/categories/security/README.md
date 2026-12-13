@@ -1,7 +1,16 @@
-# 安全反作弊
+# 🛡️ 安全反作弊（14）
 
-- **[roblox-creator-store-security-audit](roblox-creator-store-security-audit/SKILL.md)** — Roblox 安全、商店相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-creator-store-security-audit)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-creator-store-security-audit）
-- **[roblox-policy-compliance](roblox-policy-compliance/SKILL.md)** — Roblox 合规、政策相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-policy-compliance)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-policy-compliance）
-- **[roblox-security](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-security)** — Roblox 安全相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-security) / [sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-security)（无许可证，外链原仓）
-- **[roblox-security-economy](roblox-security-economy/SKILL.md)** — Roblox 安全、经济平衡相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-security-economy)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-security-economy）
-- **[sentinel_roblox-security](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-security)** — Roblox 安全相关规范与做法 · 来源：[sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-security)（无许可证，外链原仓）
+- [code-review](code-review/SKILL.md) — Review Luau code for style compliance, type safety, server a · CodePhobiia
+- [exploit-check](exploit-check/SKILL.md) — Run a comprehensive security audit checking for common Roblo · CodePhobiia
+- [ivar-anon-roblox-security](ivar-anon-roblox-security/SKILL.md) — Server-authoritative security patterns for Roblox games — va · ivar-anon
+- [network-security](network-security/SKILL.md) — Security audit and hardening for Roblox games - RemoteEvent/ · PROROBLOX43
+- [review](review/SKILL.md) — Run a structured security, data-safety, performance and typi · ivar-anon
+- [roblox-creator-store-security-audit](roblox-creator-store-security-audit/SKILL.md) — Roblox 安全、商店相关规范与做法 · AshExplained
+- [roblox-policy-compliance](roblox-policy-compliance/SKILL.md) — Roblox 合规、政策相关规范与做法 · AshExplained
+- [roblox-security](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-security) — Roblox 安全相关规范与做法 · EL4CTEO（外链）
+- [roblox-security-economy](roblox-security-economy/SKILL.md) — Roblox 安全、经济平衡相关规范与做法 · AshExplained
+- [rodrigo-guerraa-roblox-creator-store-security-audit](rodrigo-guerraa-roblox-creator-store-security-audit/SKILL.md) — Screen third-party Roblox assets (Creator Store, Toolbox, in · rodrigo-guerraa
+- [rodrigo-guerraa-roblox-security](rodrigo-guerraa-roblox-security/SKILL.md) — Hardening Roblox games against exploits: authority models, r · rodrigo-guerraa
+- [rodrigo-guerraa-roblox-security-economy](rodrigo-guerraa-roblox-security-economy/SKILL.md) — Build and review security-sensitive Roblox economy code - cu · rodrigo-guerraa
+- [sentinel_roblox-security](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-security) — Roblox 安全相关规范与做法 · sentinelcore（外链）
+- [tabooharmony-roblox-security](tabooharmony-roblox-security/SKILL.md) — Use when auditing or hardening a Roblox game against exploit · TabooHarmony

@@ -1,8 +1,12 @@
-# 性能优化
+# ⚡ 性能优化（10）
 
-- **[crusherfire_roblox-performance](crusherfire_roblox-performance/SKILL.md)** — Roblox 性能相关规范与做法 · 来源：[Crusherfire-Media/roblox-skills](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-performance)（MIT，全文在本仓 vendor/Crusherfire-Media/，原仓：https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-performance）
-- **[roblox-launch-benchmarks](roblox-launch-benchmarks/SKILL.md)** — Roblox 基准测试相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-launch-benchmarks)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-launch-benchmarks）
-- **[roblox-monetization-optimization](roblox-monetization-optimization/SKILL.md)** — Roblox 变现相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-monetization-optimization)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-monetization-optimization）
-- **[roblox-performance](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-performance)** — Roblox 性能相关规范与做法 · 来源：[Crusherfire-Media/roblox-skills](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-performance) / [EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-performance) / [sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-performance)（无许可证，外链原仓）
-- **[roblox-performance-optimization](roblox-performance-optimization/SKILL.md)** — Roblox 性能相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-performance-optimization)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-performance-optimization）
-- **[sentinel_roblox-performance](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-performance)** — Roblox 性能相关规范与做法 · 来源：[sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-performance)（无许可证，外链原仓）
+- [crusherfire_roblox-performance](crusherfire_roblox-performance/SKILL.md) — Roblox 性能相关规范与做法 · Crusherfire-Media
+- [ivar-anon-roblox-performance](ivar-anon-roblox-performance/SKILL.md) — Roblox performance and memory patterns — connection leak pre · ivar-anon
+- [luau-performance](luau-performance/SKILL.md) — Use for Luau performance work focused on profiling hotspots, · luumenlabs
+- [perf-profile](perf-profile/SKILL.md) — Performance profiling guide — what to measure, how to use Mi · CodePhobiia
+- [performance-audit](performance-audit/SKILL.md) — Find and fix Roblox performance problems with measurements - · PROROBLOX43
+- [roblox-monetization-optimization](roblox-monetization-optimization/SKILL.md) — Roblox 变现相关规范与做法 · AshExplained
+- [roblox-performance](https://github.com/Crusherfire-Media/roblox-skills/tree/main/plugins/roblox-dev/skills/roblox-performance) — Roblox 性能相关规范与做法 · Crusherfire-Media（外链）
+- [roblox-performance-optimization](roblox-performance-optimization/SKILL.md) — Roblox 性能相关规范与做法 · AshExplained
+- [sentinel_roblox-performance](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-performance) — Roblox 性能相关规范与做法 · sentinelcore（外链）
+- [tabooharmony-roblox-performance](tabooharmony-roblox-performance/SKILL.md) — Use when profiling, fixing or reviewing Roblox performance:  · TabooHarmony

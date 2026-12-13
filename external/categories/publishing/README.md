@@ -1,7 +1,23 @@
-# 发布上架
+# 🚀 发布增长（21）
 
-- **[roblox-design-and-launch](roblox-design-and-launch/SKILL.md)** — Roblox 设计相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-design-and-launch)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-design-and-launch）
-- **[roblox-localization-accessibility](roblox-localization-accessibility/SKILL.md)** — Roblox 本地化、无障碍相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-localization-accessibility)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-localization-accessibility）
-- **[roblox-publishing-discovery](roblox-publishing-discovery/SKILL.md)** — Roblox 发布、曝光发现相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-publishing-discovery)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-publishing-discovery）
-- **[roblox-release-automation](roblox-release-automation/SKILL.md)** — Roblox 发版、自动化相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-release-automation)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-release-automation）
-- **[roblox-release-operations](roblox-release-operations/SKILL.md)** — Roblox 发版、运营相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-release-operations)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-release-operations）
+- [backlink-discovery](backlink-discovery/SKILL.md) — backlink-discovery · kennyzir
+- [launch-checklist](launch-checklist/SKILL.md) — First launch specific checklist. Soft launch plan, metrics t · CodePhobiia
+- [publish-review](publish-review/SKILL.md) — Pre-publish review checklist for a Roblox experience update. · CodePhobiia
+- [release-check](release-check/SKILL.md) — Pre-release validation for a Roblox game or update - automat · PROROBLOX43
+- [release-checklist](release-checklist/SKILL.md) — Full release checklist (more comprehensive than publish-revi · CodePhobiia
+- [roblox-community-ops](roblox-community-ops/SKILL.md) — Roblox 社区运营相关规范与做法 · AshExplained
+- [roblox-design-and-launch](roblox-design-and-launch/SKILL.md) — Roblox 设计相关规范与做法 · JoCoding-Inc
+- [roblox-growth](roblox-growth/SKILL.md) — Use when diagnosing or fixing Roblox growth: Home recommenda · TabooHarmony
+- [roblox-growth-marketing](roblox-growth-marketing/SKILL.md) — Roblox 增长营销、市场调研、增长相关规范与做法 · AshExplained
+- [roblox-launch-benchmarks](roblox-launch-benchmarks/SKILL.md) — Roblox 基准测试相关规范与做法 · JoCoding-Inc
+- [roblox-localization-accessibility](roblox-localization-accessibility/SKILL.md) — Roblox 本地化、无障碍相关规范与做法 · AshExplained
+- [roblox-publish-checklist](roblox-publish-checklist/SKILL.md) — Use before publishing, updating or restarting a live Roblox  · TabooHarmony
+- [roblox-publishing-discovery](roblox-publishing-discovery/SKILL.md) — Roblox 发布、曝光发现相关规范与做法 · AshExplained
+- [roblox-release-automation](roblox-release-automation/SKILL.md) — Roblox 发版、自动化相关规范与做法 · JoCoding-Inc
+- [roblox-release-operations](roblox-release-operations/SKILL.md) — Roblox 发版、运营相关规范与做法 · AshExplained
+- [rodesignerai-roblox-design-and-launch](rodesignerai-roblox-design-and-launch/SKILL.md) — Use for Roblox game design and release decisions: core loops · RoDesignerAI
+- [rodesignerai-roblox-pitfalls](rodesignerai-roblox-pitfalls/SKILL.md) — Use when publishing a place through Open Cloud, loading Crea · RoDesignerAI
+- [rodesignerai-roblox-release-automation](rodesignerai-roblox-release-automation/SKILL.md) — Use when shipping a Roblox game or update: splits the releas · RoDesignerAI
+- [rodrigo-guerraa-roblox-publish-checklist](rodrigo-guerraa-roblox-publish-checklist/SKILL.md) — Evidence-backed release gate for a Roblox experience: classi · rodrigo-guerraa
+- [rodrigo-guerraa-roblox-release-operations](rodrigo-guerraa-roblox-release-operations/SKILL.md) — Run Roblox release operations for games kept in git and sync · rodrigo-guerraa
+- [team-release](team-release/SKILL.md) — Multi-agent orchestration for publishing a release. Coordina · CodePhobiia

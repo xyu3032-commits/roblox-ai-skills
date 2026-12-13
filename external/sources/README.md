@@ -13,3 +13,8 @@
 - [自制（3）](own.md)
 - [Blender 关联（9）](blender-related.md)
 - [多仓同名](multi-source.md)
+
+## 新增来源（外链）
+
+- [SyphoDev-yt/roblox-ai-skills](https://github.com/SyphoDev-yt/roblox-ai-skills)（18 个 skill，许可证 other，只外链）
+- [brockmartin/roblox-game-skill](https://github.com/brockmartin/roblox-game-skill)（1 个 skill，无许可证，只外链）

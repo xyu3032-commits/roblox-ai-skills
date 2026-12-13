@@ -1,13 +1,21 @@
-# UI-界面
+# 🖥️ UI-界面（19）
 
-- **[gh774_roblox-ui](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-ui)** — Roblox 界面构建相关规范与做法 · 来源：[github774/roblox-claude-skills](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-ui)（无许可证，外链原仓）
-- **[roblox-gui](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-gui)** — Roblox 界面构建、图形界面相关规范与做法 · 来源：[sentinelcore/roblox-skills](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-gui)（无许可证，外链原仓）
-- **[roblox-mobile-playtest](roblox-mobile-playtest/SKILL.md)** — Roblox 移动端、试玩测试相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-mobile-playtest)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-mobile-playtest）
-- **[roblox-ui](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-ui)** — Roblox 界面构建相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-ui) / [github774/roblox-claude-skills](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-ui)（无许可证，外链原仓）
-- **[roblox-ui-genre-scifi](roblox-ui-genre-scifi/SKILL.md)** — Roblox 界面构建、品类模式相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-genre-scifi)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-genre-scifi）
-- **[roblox-ui-genre-studs](roblox-ui-genre-studs/SKILL.md)** — Roblox 界面构建、品类模式相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-genre-studs)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-genre-studs）
-- **[roblox-ui-implementation](roblox-ui-implementation/SKILL.md)** — Roblox 界面构建相关规范与做法 · 来源：[AshExplained/roblox-skills](https://github.com/AshExplained/roblox-skills/tree/main/roblox-ui-implementation)（MIT，全文在本仓 vendor/AshExplained/，原仓：https://github.com/AshExplained/roblox-skills/tree/main/roblox-ui-implementation）
-- **[roblox-ui-layout](roblox-ui-layout/SKILL.md)** — Roblox 界面构建、布局相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-layout)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-layout）
-- **[roblox-ui-mobile](roblox-ui-mobile/SKILL.md)** — Roblox 界面构建、移动端相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-mobile)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-mobile）
-- **[roblox-ui-typography](roblox-ui-typography/SKILL.md)** — Roblox 界面构建、字体排版相关规范与做法 · 来源：[JoCoding-Inc/roblox-skills](https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-typography)（MIT，全文在本仓 vendor/JoCoding-Inc/，原仓：https://github.com/JoCoding-Inc/roblox-skills/tree/main/plugins/roblox-skills/skills/roblox-ui-typography）
-- **[roblox-world-building](roblox-world-building/SKILL.md)** — Roblox 界面构建、世界构建相关规范与做法 · 来源：[EL4CTEO/roblox-skills](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-world-building)（MIT，全文在本仓 vendor/EL4CTEO/，原仓：https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-world-building）
+- [game-ui-ux](game-ui-ux/SKILL.md) — Engine-agnostic game UI/UX design guidance, adapted for Robl · rodrigo-guerraa
+- [gh774_roblox-ui](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-ui) — Roblox 界面构建相关规范与做法 · github774（外链）
+- [roblox-gui](https://github.com/sentinelcore/roblox-skills/tree/main/roblox-gui) — Roblox 界面构建、图形界面相关规范与做法 · sentinelcore（外链）
+- [roblox-mobile-playtest](roblox-mobile-playtest/SKILL.md) — Roblox 移动端、试玩测试相关规范与做法 · AshExplained
+- [roblox-ui](https://github.com/EL4CTEO/roblox-skills/tree/main/skills/roblox-ui) — Roblox 界面构建相关规范与做法 · EL4CTEO（外链）
+- [roblox-ui-genre-scifi](roblox-ui-genre-scifi/SKILL.md) — Roblox 界面构建、品类模式相关规范与做法 · JoCoding-Inc
+- [roblox-ui-genre-studs](roblox-ui-genre-studs/SKILL.md) — Roblox 界面构建、品类模式相关规范与做法 · JoCoding-Inc
+- [roblox-ui-implementation](roblox-ui-implementation/SKILL.md) — Roblox 界面构建相关规范与做法 · AshExplained
+- [roblox-ui-layout](roblox-ui-layout/SKILL.md) — Roblox 界面构建、布局相关规范与做法 · JoCoding-Inc
+- [roblox-ui-mastery](roblox-ui-mastery/SKILL.md) — Advanced Roblox UI engineering with React-Lua. Use when crea · ohzw
+- [roblox-ui-mobile](roblox-ui-mobile/SKILL.md) — Roblox 界面构建、移动端相关规范与做法 · JoCoding-Inc
+- [roblox-ui-typography](roblox-ui-typography/SKILL.md) — Roblox 界面构建、字体排版相关规范与做法 · JoCoding-Inc
+- [roblox_panel_interaction_audit](roblox_panel_interaction_audit/SKILL.md) — 面板交互审计 · 自制
+- [rodesignerai-roblox-engine-2026](rodesignerai-roblox-engine-2026/SKILL.md) — Use when writing or reviewing Roblox game code and UI in 202 · RoDesignerAI
+- [rodesignerai-roblox-ui-genre-scifi](rodesignerai-roblox-ui-genre-scifi/SKILL.md) — Use for sci-fi, military, mech, space, tower defense and sho · RoDesignerAI
+- [rodesignerai-roblox-ui-genre-studs](rodesignerai-roblox-ui-genre-studs/SKILL.md) — Use only for simulator/tycoon-style games (Steal a Brainrot, · RoDesignerAI
+- [rodesignerai-roblox-ui-layout](rodesignerai-roblox-ui-layout/SKILL.md) — Use when placing or sizing any HUD, button, panel or menu in · RoDesignerAI
+- [rodesignerai-roblox-ui-typography](rodesignerai-roblox-ui-typography/SKILL.md) — Use when choosing or fixing fonts and text style in any Robl · RoDesignerAI
+- [ui-designer](ui-designer/SKILL.md) — Design and build Roblox UI/UX - menus, HUDs, inventories, sh · PROROBLOX43

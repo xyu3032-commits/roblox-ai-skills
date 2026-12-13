@@ -1,0 +1,21 @@
+# 🏗️ 架构代码（19）
+
+- [afrxo-roblox-dev](afrxo-roblox-dev/SKILL.md) — How Roblox behaves at runtime. Use whenever writing, reviewi · afrxo
+- [design-review](design-review/SKILL.md) — Comprehensive design document review against GDD standards.  · CodePhobiia
+- [game-architect](game-architect/SKILL.md) — Design or restructure a Roblox game's architecture - client/ · PROROBLOX43
+- [ivar-anon-roblox-architecture](ivar-anon-roblox-architecture/SKILL.md) — Roblox project architecture — ModuleScript patterns over _G, · ivar-anon
+- [multi-game-codes-hub](multi-game-codes-hub/SKILL.md) — Generate a Next.js Roblox codes page from validated JSON usi · kennyzir
+- [new-system](new-system/SKILL.md) — Generate a complete, secure client/server gameplay system fo · ivar-anon
+- [proroblox43-roblox-dev](proroblox43-roblox-dev/SKILL.md) — Start here for any Roblox development task (games, systems,  · PROROBLOX43
+- [roblox-architecture](roblox-architecture/SKILL.md) — Roblox 架构相关规范与做法 · EL4CTEO
+- [roblox-camera](roblox-camera/SKILL.md) — Use when scripting, fixing or reviewing Roblox cameras: occl · TabooHarmony
+- [roblox-code-maintenance-refactor](roblox-code-maintenance-refactor/SKILL.md) — Roblox 代码维护、重构、代码、AI相关规范与做法 · AshExplained
+- [roblox-code-review](roblox-code-review/SKILL.md) — Roblox 代码审查、代码相关规范与做法 · EL4CTEO
+- [roblox-game-systems](roblox-game-systems/SKILL.md) — Roblox 系统、游戏开发相关规范与做法 · EL4CTEO
+- [roblox-genre-patterns](roblox-genre-patterns/SKILL.md) — Roblox 品类模式相关规范与做法 · AshExplained
+- [roblox-quest-progression-systems](roblox-quest-progression-systems/SKILL.md) — Roblox 任务、成长进度、系统相关规范与做法 · AshExplained
+- [roblox-social-systems](roblox-social-systems/SKILL.md) — Roblox 系统相关规范与做法 · AshExplained
+- [roblox-text](roblox-text/SKILL.md) — Use when adding, fixing or reviewing player-facing text: Tex · TabooHarmony
+- [roblox_startup_robustness](roblox_startup_robustness/SKILL.md) — 启动健壮性 · 自制
+- [tabooharmony-roblox-architecture](tabooharmony-roblox-architecture/SKILL.md) — Use when fixing or reviewing where Roblox code runs and load · TabooHarmony
+- [vehicle-systems](vehicle-systems/SKILL.md) — Build Roblox vehicles - cars, karts, bikes, boats and planes · PROROBLOX43
