@@ -731,7 +731,7 @@ Decent-strength AI you can use for free (no card unless noted). Invite links/cod
 | AI | What you get free | Link / Invite |
 |---|---|---|
 | Muse | Personal AI agent with its own computer, browser and memory | [Join Muse](https://muse.ai/join) · Invite code: `5XK0NH` |
-| Manus | Autonomous agent, 300 credits/day (1,500/month cap), no card | [Manus invitation](https://manus.im/invitation/T19UIUWYMKMKMZ?utm_source=invitation&utm_medium=social&utm_campaign=copy_link) · Invite code: `T19UIUWYMKMZ` |
+| Manus | Autonomous agent, 300 credits/day (1,500/month cap), no card | [Manus invitation](https://manus.im/invitation/T19UIUWYMKMZ?utm_source=invitation&utm_medium=social&utm_campaign=copy_link) · Invite code: `T19UIUWYMKMZ` |
 | Tokenav | OpenAI-compatible API gateway (GPT, Claude, Gemini, GLM), free credits, no card | [Tokenav register](https://www.tokenav.ai/register?aff=CM3WRHVYGT23) · Invite code: `CM3WRHVYGT23` |
 | Runable | General agent (sites, slides, images, video), 1,500 credits/day, no card | [Runable invite](https://runable.com/?refer_code=ZUT05Y) · Invite code: `ZUT05Y` |
 | You.com API | $100 API credits ($10 signup + $90 verify, 60 days), no card | [you.com/platform](https://you.com/platform) |
