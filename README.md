@@ -4,9 +4,9 @@
 
 **A fully categorized collection of AI skills for Roblox game development**
 
-552 skills · 26 categories · Click a category to jump, click a name to read the full skill
+560 skills · 27 categories · Click a category to jump, click a name to read the full skill
 
-**[📥 How to import into Claude / ChatGPT / Codex / other AI](INSTALL.md)**
+**[📥 How to import into Claude / ChatGPT / Codex / other AI](INSTALL.md)** · **[🔍 Search all skills](https://xyu3032-commits.github.io/roblox-ai-skills/)** ([source](docs/index.html)) · **[🤝 Contributing](CONTRIBUTING.md)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **📂 Categories**
 
-[🏗️ Architecture & Code](#architecture) · [📜 Luau Language](#luau) · [🧰 Studio Tools](#studio) · [🧪 Testing & Debugging](#testing) · [🎮 Gameplay Systems](#gameplay) · [⚔️ Combat](#combat) · [🤖 NPC & AI](#npc-ai) · [🧍 Characters](#character) · [🗺️ World & Levels](#world) · [🖥️ UI & Interface](#ui) · [🧊 Art & Modeling](#art) · [🎵 Audio & Animation](#audio-animation) · [✨ VFX](#vfx) · [🕹️ Input & Camera](#input-camera) · [🚗 Physics & Vehicles](#physics-vehicles) · [🎲 Genre Specialties](#genre) · [📈 Economy & Balancing](#economy) · [💾 Data & Saving](#data) · [🌐 Networking & Multiplayer](#networking) · [⚡ Performance](#performance) · [🛡️ Security & Anti-Cheat](#security) · [💰 Monetization & LiveOps](#monetization) · [🖼️ Store Art & Icons](#store-art) · [🚀 Publishing & Growth](#publishing) · [🔁 Workflow & Verification](#workflow) · [🤖 AI Skills](#ai-skills) · [🆓 Free AI](#free-ai) · [🔗 Useful Links](#useful-links) · [🧩 Studio Plugins](#studio-plugins)
+[🏗️ Architecture & Code](#architecture) · [📜 Luau Language](#luau) · [🧰 Studio Tools](#studio) · [🧪 Testing & Debugging](#testing) · [🎮 Gameplay Systems](#gameplay) · [⚔️ Combat](#combat) · [🤖 NPC & AI](#npc-ai) · [🧍 Characters](#character) · [🗺️ World & Levels](#world) · [🖥️ UI & Interface](#ui) · [🧊 Art & Modeling](#art) · [🧊 Blender](#blender) · [🎵 Audio & Animation](#audio-animation) · [✨ VFX](#vfx) · [🕹️ Input & Camera](#input-camera) · [🚗 Physics & Vehicles](#physics-vehicles) · [🎲 Genre Specialties](#genre) · [📈 Economy & Balancing](#economy) · [💾 Data & Saving](#data) · [🌐 Networking & Multiplayer](#networking) · [⚡ Performance](#performance) · [🛡️ Security & Anti-Cheat](#security) · [💰 Monetization & LiveOps](#monetization) · [🖼️ Store Art & Icons](#store-art) · [🚀 Publishing & Growth](#publishing) · [🔁 Workflow & Verification](#workflow) · [🤖 AI Skills](#ai-skills) · [🆓 Free AI](#free-ai) · [🔗 Useful Links](#useful-links) · [🧩 Studio Plugins](#studio-plugins)
 
 ---
 
@@ -230,7 +230,7 @@
 
 <a id="combat"></a>
 
-## ⚔️ Combat (10)
+## ⚔️ Combat (9)
 
 | Skill | Purpose | Source |
 |---|---|---|
@@ -240,7 +240,6 @@
 | [roblox-combat-systems](external/categories/combat/roblox-combat-systems/SKILL.md) | Roblox combat, systems — conventions & practices | AshExplained |
 | [roblox-combat-tools](external/categories/combat/roblox-combat-tools/SKILL.md) | Roblox combat, tools — conventions & practices | JoCoding-Inc |
 | [roblox-combat](external/categories/combat/roblox-combat/SKILL.md) | Design and implement fictional Roblox combat, abilities, melee and ranged hit ru | hh7267695-hash |
-| [rodesignerai-roblox-blender-export](external/categories/combat/rodesignerai-roblox-blender-export/SKILL.md) | Use when making Roblox meshes in Blender (weapons, | RoDesignerAI |
 | [rodesignerai-roblox-combat-tools](external/categories/combat/rodesignerai-roblox-combat-tools/SKILL.md) | Use when planning, writing or reviewing combat in  | RoDesignerAI |
 | [team-combat](external/categories/combat/team-combat/SKILL.md) | Multi-agent orchestration for combat features. Coo | CodePhobiia |
 | [wiki-lint](external/categories/combat/wiki-lint/SKILL.md) | Health-check the Roblox/Luau wiki. Scans all pages | CodePhobiia |
@@ -265,13 +264,11 @@
 
 <a id="character"></a>
 
-## 🧍 Characters (13)
+## 🧍 Characters (11)
 
 | Skill | Purpose | Source |
 |---|---|---|
 | [animate-roblox-characters](external/categories/character/animate-roblox-characters/SKILL.md) | Create, revise, polish, inspect, export, and previ | dillydog580 |
-| [blender-assets](external/categories/character/blender-assets/SKILL.md) | Model original 3D assets for Roblox in Blender thr | PROROBLOX43 |
-| [blender-creature](external/categories/character/blender-creature/SKILL.md) | Turn reference images of a character, creature, pe | VynoxGames |
 | [gamedev-roblox-characters](external/categories/character/gamedev-roblox-characters/SKILL.md) | Roblox player characters: CharacterAdded lifecycle, Humanoid and Human | gamedev-skills |
 | [hh7267695-hash-roblox-characters-animation](external/categories/character/hh7267695-hash-roblox-characters-animation/SKILL.md) | Implement Roblox character lifecycle, movement states, rig animation, tools, pos | hh7267695-hash |
 | [roblox-character-design](external/categories/character/roblox-character-design/SKILL.md) | Roblox characters, design — conventions & practices | JoCoding-Inc |
@@ -348,19 +345,16 @@
 
 <a id="art"></a>
 
-## 🧊 Art & Modeling (31)
+## 🧊 Art & Modeling (25)
 
 | Skill | Purpose | Source |
 |---|---|---|
 | [afrxo-roblox-ui](external/categories/art/afrxo-roblox-ui/SKILL.md) | Building Roblox UI — engine primitives (GuiObjects | afrxo |
 | [art-direction](external/categories/art/art-direction/SKILL.md) | Use when a GDD has been approved and the game needs its art bible and asset list | moiseseng |
 | [asset-audit](external/categories/art/asset-audit/SKILL.md) | Review assets — naming conventions, file sizes, un | CodePhobiia |
-| [asset-from-image](external/categories/art/asset-from-image/SKILL.md) | Generate a 3D asset from a reference image using B | CodePhobiia |
-| [asset-pipeline](external/categories/art/asset-pipeline/SKILL.md) | Move a Blender asset into Roblox Studio correctly  | PROROBLOX43 |
 | [building-3d-objects](external/categories/art/building-3d-objects/SKILL.md) | Build 3D objects, props, and room-scale structures | ohzw |
 | [building-maps](external/categories/art/building-maps/SKILL.md) | Build maps, areas, zones, and large-scale environm | ohzw |
 | [flowrpotdevs-model](external/categories/art/flowrpotdevs-model/SKILL.md) | Make Roblox "stud models" in the flowrpotdevs look - part-based creatu | Flowerpotqq |
-| [generate-asset](external/categories/art/generate-asset/SKILL.md) | Generate a 3D asset for Roblox using Blender MCP.  | CodePhobiia |
 | [goldenyan0-roblox-asset-import](external/categories/art/goldenyan0-roblox-asset-import/SKILL.md) | Import 3D models, rigs, kits and PBR textures into Roblox Studio at th | Goldenyan0 |
 | [hh7267695-hash-roblox-asset-pipeline](external/categories/art/hh7267695-hash-roblox-asset-pipeline/SKILL.md) | Organize and verify Roblox asset sourcing, rights, provenance, import, reimport, | hh7267695-hash |
 | [insert-3d-model](external/categories/art/insert-3d-model/SKILL.md) | Bring one of the user's Kitpop 3D models into their Roblox place, then set it on | diaboyy |
@@ -371,9 +365,6 @@
 | [roblox-art-direction](external/categories/art/roblox-art-direction/SKILL.md) | Define and review a Roblox experience's visual identity before building assets o | hh7267695-hash |
 | [roblox-asset-library](external/categories/art/roblox-asset-library/SKILL.md) | Source, generate, compare, validate, import, inspect, catalog, organize, replace | emiliancristea |
 | [roblox-asset-pipeline](external/categories/art/roblox-asset-pipeline/SKILL.md) | Roblox asset pipeline, dev pipeline — conventions & practices | AshExplained |
-| [roblox-blender-export](external/categories/art/roblox-blender-export/SKILL.md) | Roblox Blender pipeline — conventions & practices | JoCoding-Inc |
-| [roblox-blender-mcp](external/categories/art/roblox-blender-mcp/SKILL.md) | Produce Roblox-ready assets in Blender, through a connected Blender MCP server w | hh7267695-hash |
-| [roblox-blender-pipeline](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-blender-pipeline) | Roblox Blender pipeline, dev pipeline — conventions & practices | github774 |
 | [roblox-build-retrospective](external/categories/art/roblox-build-retrospective/SKILL.md) | Retrospective analysis skill for Roblox 3D object  | ohzw |
 | [roblox-building](external/categories/art/roblox-building/SKILL.md) | Use when building, fixing or reviewing Roblox worl | TabooHarmony |
 | [roblox-cloud](external/categories/art/roblox-cloud/SKILL.md) | Use when building, fixing or auditing Roblox Open  | TabooHarmony |
@@ -383,6 +374,22 @@
 | [roblox-world-building](external/categories/art/roblox-world-building/SKILL.md) | Roblox UI building, world building — conventions & practices | EL4CTEO |
 | [rodesignerai-roblox-ui-mobile](external/categories/art/rodesignerai-roblox-ui-mobile/SKILL.md) | Use when designing, building or reviewing Roblox U | RoDesignerAI |
 | [tabooharmony-roblox-ui](external/categories/art/tabooharmony-roblox-ui/SKILL.md) | Use when building, fixing or reviewing Roblox UI:  | TabooHarmony |
+
+<a id="blender"></a>
+
+## 🧊 Blender (9)
+
+| Skill | Purpose | Source |
+|---|---|---|
+| [asset-from-image](external/categories/blender/asset-from-image/SKILL.md) | Generate a 3D asset from a reference image using B | CodePhobiia |
+| [asset-pipeline](external/categories/blender/asset-pipeline/SKILL.md) | Move a Blender asset into Roblox Studio correctly  | PROROBLOX43 |
+| [blender-assets](external/categories/blender/blender-assets/SKILL.md) | Model original 3D assets for Roblox in Blender thr | PROROBLOX43 |
+| [blender-creature](external/categories/blender/blender-creature/SKILL.md) | Turn reference images of a character, creature, pe | VynoxGames |
+| [generate-asset](external/categories/blender/generate-asset/SKILL.md) | Generate a 3D asset for Roblox using Blender MCP.  | CodePhobiia |
+| [roblox-blender-export](external/categories/blender/roblox-blender-export/SKILL.md) | Roblox Blender pipeline — conventions & practices | JoCoding-Inc |
+| [roblox-blender-mcp](external/categories/blender/roblox-blender-mcp/SKILL.md) | Produce Roblox-ready assets in Blender, through a connected Blender MCP server w | hh7267695-hash |
+| [roblox-blender-pipeline](https://github.com/github774/roblox-claude-skills/tree/main/skills/roblox-blender-pipeline) | Roblox Blender pipeline, dev pipeline — conventions & practices | github774 |
+| [rodesignerai-roblox-blender-export](external/categories/blender/rodesignerai-roblox-blender-export/SKILL.md) | Use when making Roblox meshes in Blender (weapons, | RoDesignerAI |
 
 <a id="audio-animation"></a>
 
@@ -467,7 +474,7 @@
 
 <a id="genre"></a>
 
-## 🎲 Genre Specialties (7)
+## 🎲 Genre Specialties (13)
 
 | Skill | Purpose | Source |
 |---|---|---|
@@ -478,6 +485,13 @@
 | [roblox-tycoon](external/categories/genre/roblox-tycoon/SKILL.md) | Build, review, reskin or tune Roblox tycoon games that are fun, bring players ba | jj-171717 |
 | [roblox-tower-defense](external/categories/genre/roblox-tower-defense/SKILL.md) | Tower defense: waves, pathing, targeting modes, upgrade trees, pooling | Original |
 | [roblox-obby-design](external/categories/genre/roblox-obby-design/SKILL.md) | Obby design: difficulty curve, checkpoints, skip monetization, anti-cheat | Original |
+
+| [roblox-fps-template](external/categories/genre/roblox-fps-template/SKILL.md) | FPS starter template: core loop, weapons, anti-cheat, launch checklist | Original |
+| [roblox-horror-template](external/categories/genre/roblox-horror-template/SKILL.md) | Horror starter template: chapters, monster AI, co-op revive, endings | Original |
+| [roblox-obby-template](external/categories/genre/roblox-obby-template/SKILL.md) | Obby starter template: checkpoints, difficulty curve, skip monetization | Original |
+| [roblox-rpg-template](external/categories/genre/roblox-rpg-template/SKILL.md) | RPG starter template: combat, progression, quests, loot, dungeons | Original |
+| [roblox-simulator-template](external/categories/genre/roblox-simulator-template/SKILL.md) | Simulator starter template: click loop, pets, rebirths, economy anchors | Original |
+| [roblox-tycoon-template](external/categories/genre/roblox-tycoon-template/SKILL.md) | Tycoon starter template: droppers, conveyors, rebirths, persistence | Original |
 
 <a id="economy"></a>
 
@@ -594,7 +608,7 @@
 
 <a id="monetization"></a>
 
-## 💰 Monetization & LiveOps (24)
+## 💰 Monetization & LiveOps (25)
 
 | Skill | Purpose | Source |
 |---|---|---|
@@ -623,6 +637,8 @@
 | [tabooharmony-roblox-monetization](external/categories/monetization/tabooharmony-roblox-monetization/SKILL.md) | Use when adding, fixing or auditing Roblox purchas | TabooHarmony |
 | [team-economy](external/categories/monetization/team-economy/SKILL.md) | Multi-agent orchestration for economy features. Co | CodePhobiia |
 
+| [roblox-monetization-pricing-playbook](external/categories/monetization/roblox-monetization-pricing-playbook/SKILL.md) | Pricing playbook: Dev Products vs GamePass, DevEx, price A/B tests, minor-seller compliance | Original · GPT-6.3 Astra |
+
 <a id="store-art"></a>
 
 ## 🖼️ Store Art & Icons (7)
@@ -639,7 +655,7 @@
 
 <a id="publishing"></a>
 
-## 🚀 Publishing & Growth (34)
+## 🚀 Publishing & Growth (35)
 
 | Skill | Purpose | Source |
 |---|---|---|
@@ -677,6 +693,8 @@
 | [rodrigo-guerraa-roblox-publish-checklist](external/categories/publishing/rodrigo-guerraa-roblox-publish-checklist/SKILL.md) | Evidence-backed release gate for a Roblox experien | rodrigo-guerraa |
 | [rodrigo-guerraa-roblox-release-operations](external/categories/publishing/rodrigo-guerraa-roblox-release-operations/SKILL.md) | Run Roblox release operations for games kept in gi | rodrigo-guerraa |
 | [team-release](external/categories/publishing/team-release/SKILL.md) | Multi-agent orchestration for publishing a release | CodePhobiia |
+
+| [roblox-growth-playbook](external/categories/publishing/roblox-growth-playbook/SKILL.md) | Growth playbook: icon A/B, Sponsored ads, algorithm factors, update cadence, community | Original · Gemini |
 
 <a id="workflow"></a>
 
