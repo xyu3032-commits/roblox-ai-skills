@@ -14,7 +14,7 @@
 
 **📂 Categories**
 
-[🏗️ Architecture & Code](#architecture) · [📜 Luau Language](#luau) · [🧰 Studio Tools](#studio) · [🧪 Testing & Debugging](#testing) · [🎮 Gameplay Systems](#gameplay) · [⚔️ Combat](#combat) · [🤖 NPC & AI](#npc-ai) · [🧍 Characters](#character) · [🗺️ World & Levels](#world) · [🖥️ UI & Interface](#ui) · [🧊 Art & Modeling](#art) · [🎵 Audio & Animation](#audio-animation) · [✨ VFX](#vfx) · [🕹️ Input & Camera](#input-camera) · [🚗 Physics & Vehicles](#physics-vehicles) · [🎲 Genre Specialties](#genre) · [📈 Economy & Balancing](#economy) · [💾 Data & Saving](#data) · [🌐 Networking & Multiplayer](#networking) · [⚡ Performance](#performance) · [🛡️ Security & Anti-Cheat](#security) · [💰 Monetization & LiveOps](#monetization) · [🖼️ Store Art & Icons](#store-art) · [🚀 Publishing & Growth](#publishing) · [🔁 Workflow & Verification](#workflow) · [🆓 Free AI](#free-ai)
+[🏗️ Architecture & Code](#architecture) · [📜 Luau Language](#luau) · [🧰 Studio Tools](#studio) · [🧪 Testing & Debugging](#testing) · [🎮 Gameplay Systems](#gameplay) · [⚔️ Combat](#combat) · [🤖 NPC & AI](#npc-ai) · [🧍 Characters](#character) · [🗺️ World & Levels](#world) · [🖥️ UI & Interface](#ui) · [🧊 Art & Modeling](#art) · [🎵 Audio & Animation](#audio-animation) · [✨ VFX](#vfx) · [🕹️ Input & Camera](#input-camera) · [🚗 Physics & Vehicles](#physics-vehicles) · [🎲 Genre Specialties](#genre) · [📈 Economy & Balancing](#economy) · [💾 Data & Saving](#data) · [🌐 Networking & Multiplayer](#networking) · [⚡ Performance](#performance) · [🛡️ Security & Anti-Cheat](#security) · [💰 Monetization & LiveOps](#monetization) · [🖼️ Store Art & Icons](#store-art) · [🚀 Publishing & Growth](#publishing) · [🔁 Workflow & Verification](#workflow) · [🆓 Free AI](#free-ai) · [🔗 Useful Links](#useful-links)
 
 ---
 
@@ -734,6 +734,42 @@ Decent-strength AI you can use for free (no card unless noted). Invite links/cod
 | Manus | Autonomous agent, 300 credits/day (1,500/month cap), no card | [Manus invitation](https://manus.im/invitation/T19UIUWYMKMZ?utm_source=invitation&utm_medium=social&utm_campaign=copy_link) · Invite code: `T19UIUWYMKMZ` |
 | Tokenav | OpenAI-compatible API gateway (GPT, Claude, Gemini, GLM), free credits, no card | [Tokenav register](https://www.tokenav.ai/register?aff=CM3WRHVYGT23) · Invite code: `CM3WRHVYGT23` |
 | Runable | General agent (sites, slides, images, video), 1,500 credits/day, no card | [Runable invite](https://runable.com/?refer_code=ZUT05Y) · Invite code: `ZUT05Y` |
+
+
+
+<a id="useful-links"></a>
+
+## 🔗 Useful Links for Roblox Development
+
+Not skills — just tools and repositories worth bookmarking. Links go straight to the original project.
+
+| Tool / Repo | What it is |
+|---|---|
+| [Blender Android](https://blenderandroid.github.io/) | Blender running on Android — model on a phone/tablet |
+| [Blender](https://www.blender.org/) | Free 3D modeling for meshes, rigging and animation |
+| [Rojo](https://github.com/rojo-rbx/rojo) | Sync code from your editor into Roblox Studio |
+| [Lune](https://github.com/lune-org/lune) | Standalone Luau runtime — build/merge .rbxl/.rbxm outside Studio |
+| [Luau](https://github.com/luau-lang/luau) | Roblox's scripting language, open source |
+| [Wally](https://github.com/UpliftGames/wally) | Package manager for Roblox projects |
+| [Selene](https://github.com/Kampfkarren/selene) | Luau linter |
+| [StyLua](https://github.com/JohnnyMorganz/StyLua) | Luau code formatter |
+| [rbx-dom](https://github.com/rojo-rbx/rbx-dom) | Read/write Roblox place and model files |
+| [ProfileService](https://github.com/MadStudioRoblox/ProfileService) | Session-locked DataStore profile library |
+| [Knit](https://github.com/Sleitnick/Knit) | Service/controller framework |
+| [React Lua](https://github.com/jsdotlua/react-lua) | React for Roblox UI |
+| [Vide](https://github.com/centau/vide) | Reactive UI library for Luau |
+| [Fusion](https://github.com/dphfox/Fusion) | Reactive UI library by Elttob |
+| [Janitor](https://github.com/howmanysmall/Janitor) | Cleanup / connection management |
+| [Trove](https://github.com/Sleitnick/RbxUtil) | Utility libraries incl. Trove cleanup |
+| [Signal](https://github.com/Sleitnick/RbxUtil) | Signal implementation (in RbxUtil) |
+| [ZonePlus](https://github.com/1ForeverHD/ZonePlus) | Zone detection for regions/triggers |
+| [DataStore Editor](https://github.com/iceeburr/DataStore-Editor) | Inspect and edit DataStores in Studio |
+| [Creator Docs](https://create.roblox.com/docs) | Official Roblox Creator documentation |
+| [DevForum](https://devforum.roblox.com/) | Official developer community |
+| [Kenney Assets](https://kenney.nl/assets) | CC0 game assets (models, UI, audio) |
+| [Quaternius](https://quaternius.com/) | CC0 low-poly models and animations |
+| [Mixamo](https://www.mixamo.com/) | Free character animations |
+| [Poly Haven](https://polyhaven.com/) | CC0 HDRIs, textures and models |
 
 
 ---
