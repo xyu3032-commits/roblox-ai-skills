@@ -4,7 +4,7 @@
 
 **A fully categorized collection of AI skills for Roblox game development**
 
-528 skills · 25 categories · Click a category to jump, click a name to read the full skill
+552 skills · 26 categories · Click a category to jump, click a name to read the full skill
 
 **[📥 How to import into Claude / ChatGPT / Codex / other AI](INSTALL.md)**
 
@@ -14,7 +14,7 @@
 
 **📂 Categories**
 
-[🏗️ Architecture & Code](#architecture) · [📜 Luau Language](#luau) · [🧰 Studio Tools](#studio) · [🧪 Testing & Debugging](#testing) · [🎮 Gameplay Systems](#gameplay) · [⚔️ Combat](#combat) · [🤖 NPC & AI](#npc-ai) · [🧍 Characters](#character) · [🗺️ World & Levels](#world) · [🖥️ UI & Interface](#ui) · [🧊 Art & Modeling](#art) · [🎵 Audio & Animation](#audio-animation) · [✨ VFX](#vfx) · [🕹️ Input & Camera](#input-camera) · [🚗 Physics & Vehicles](#physics-vehicles) · [🎲 Genre Specialties](#genre) · [📈 Economy & Balancing](#economy) · [💾 Data & Saving](#data) · [🌐 Networking & Multiplayer](#networking) · [⚡ Performance](#performance) · [🛡️ Security & Anti-Cheat](#security) · [💰 Monetization & LiveOps](#monetization) · [🖼️ Store Art & Icons](#store-art) · [🚀 Publishing & Growth](#publishing) · [🔁 Workflow & Verification](#workflow) · [🆓 Free AI](#free-ai) · [🔗 Useful Links](#useful-links)
+[🏗️ Architecture & Code](#architecture) · [📜 Luau Language](#luau) · [🧰 Studio Tools](#studio) · [🧪 Testing & Debugging](#testing) · [🎮 Gameplay Systems](#gameplay) · [⚔️ Combat](#combat) · [🤖 NPC & AI](#npc-ai) · [🧍 Characters](#character) · [🗺️ World & Levels](#world) · [🖥️ UI & Interface](#ui) · [🧊 Art & Modeling](#art) · [🎵 Audio & Animation](#audio-animation) · [✨ VFX](#vfx) · [🕹️ Input & Camera](#input-camera) · [🚗 Physics & Vehicles](#physics-vehicles) · [🎲 Genre Specialties](#genre) · [📈 Economy & Balancing](#economy) · [💾 Data & Saving](#data) · [🌐 Networking & Multiplayer](#networking) · [⚡ Performance](#performance) · [🛡️ Security & Anti-Cheat](#security) · [💰 Monetization & LiveOps](#monetization) · [🖼️ Store Art & Icons](#store-art) · [🚀 Publishing & Growth](#publishing) · [🔁 Workflow & Verification](#workflow) · [🤖 AI Skills](#ai-skills) · [🆓 Free AI](#free-ai) · [🔗 Useful Links](#useful-links)
 
 ---
 
@@ -721,6 +721,46 @@
 | [write-a-skill](external/categories/workflow/write-a-skill/SKILL.md) | Create new agent skills with proper structure, progressive disclosure, | AshExplained |
 | [zoom-out](external/categories/workflow/zoom-out/SKILL.md) | Tell the agent to zoom out and give broader context or a higher-level  | AshExplained |
 
+
+<a id="ai-skills"></a>
+
+## 🤖 AI Skills (24)
+
+Skills about using AI itself for Roblox development — one set per AI model/product, one set per AI workflow. Each was written by a different AI (maker noted in Source) and audited before landing.
+
+### By AI model
+
+| Skill | Purpose | Source |
+|---|---|---|
+| [claude-for-roblox](own/skills/claude-for-roblox/SKILL.md) | Use Claude to plan, build, review, and document Roblox experiences with Luau, Studio workflows, and… | Original · GPT-6.3 Astra |
+| [chatgpt-for-roblox](own/skills/chatgpt-for-roblox/SKILL.md) | Use ChatGPT to plan, review, and improve Roblox Luau code, UI, generated artwork, economy models, and… | Original · GPT-6.1 Sol |
+| [gemini-for-roblox](own/skills/gemini-for-roblox/SKILL.md) | Leverage Google Gemini's million-token context window and multimodal vision in Roblox Studio workflows,… | Original · Gemini 3.8 Flash |
+| [deepseek-for-roblox](own/skills/deepseek-for-roblox/SKILL.md) | Leverage DeepSeek-V3 and DeepSeek-R1 for complex Roblox game balance modeling, massive localization… | Original · Gemini 3.7 Flash |
+| [grok-for-roblox](own/skills/grok-for-roblox/SKILL.md) | Utilize Grok for bulk generation of Roblox Lua scripts and UI elements, second opinions on game logic and… | Original · Grok 4.7 |
+| [copilot-for-roblox](own/skills/copilot-for-roblox/SKILL.md) | Use Muse to complete and revise Luau code, navigate Rojo repository context, and carry out bounded Roblox… | Original · GPT-6 Astra |
+| [cursor-for-roblox](own/skills/cursor-for-roblox/SKILL.md) | Configure Cursor for Rojo-based Roblox development, then use its Agent and project rules to make… | Original · GPT-6.3 Astra |
+| [perplexity-for-roblox](own/skills/perplexity-for-roblox/SKILL.md) | Guides sourced research, API and policy verification, and cross-model handoffs when using Perplexity for… | Original · Gemini 3.6 Flash |
+| [manus-for-roblox](own/skills/manus-for-roblox/SKILL.md) | Leverage Manus autonomous agent to execute competitive game research, balance complex virtual economies,… | Original · Gemini 3.8 Flash |
+| [runable-for-roblox](own/skills/runable-for-roblox/SKILL.md) | Use Runable's general agent to create coordinated websites, slide decks, images, videos, and documents for… | Original · GPT-6.1 Sol |
+| [muse-for-roblox](own/skills/muse-for-roblox/SKILL.md) | Use Muse, Meta's personal AI agent with its own computer, browser and long-term memory, to run Roblox… | Original · Muse (main agent) |
+| [aggregators-for-roblox](own/skills/aggregators-for-roblox/SKILL.md) | Route Roblox development tasks across models on Poe, OpenRouter, and similar AI aggregators while managing… | Original · GPT-6 Astra |
+
+### By workflow
+
+| Skill | Purpose | Source |
+|---|---|---|
+| [ai-prompting-for-luau](own/skills/ai-prompting-for-luau/SKILL.md) | Teach users to write precise specifications and prompts that guide AI assistants toward correct, secure,… | Original · GPT-6.3 Astra |
+| [ai-code-review-roblox](own/skills/ai-code-review-roblox/SKILL.md) | Review Roblox Luau code for remote validation, DataStore safety, server authority, performance, memory… | Original · GPT-6.1 Sol |
+| [ai-asset-pipeline](own/skills/ai-asset-pipeline/SKILL.md) | Ingest, optimize, audit, and deploy AI-generated 3D meshes, 2D textures/UI, and audio into Roblox… | Original · Gemini 3.7 Flash |
+| [ai-npc-dialogue](own/skills/ai-npc-dialogue/SKILL.md) | Design and implement safe, low-latency, cost-controlled NPC dialogue systems in Roblox using pre-generated… | Original · Gemini 3.6 Flash |
+| [ai-playtest-bots](own/skills/ai-playtest-bots/SKILL.md) | Implement automated playtest bots, headless testing harnesses, and smoke-test suites to detect… | Original · Gemini 3.8 Flash |
+| [ai-balance-simulation](own/skills/ai-balance-simulation/SKILL.md) | Use AI, spreadsheets, and Monte Carlo simulation to tune Roblox economies and combat systems, then convert… | Original · GPT-6.3 Astra |
+| [ai-ui-from-reference](own/skills/ai-ui-from-reference/SKILL.md) | Recreate a reference image as responsive Roblox UI by measuring its layout, translating its visual… | Original · GPT-6 Astra |
+| [ai-world-generation](own/skills/ai-world-generation/SKILL.md) | Design and implement deterministic procedural worlds for Roblox with chunk streaming, level of detail,… | Original · GPT-6.3 Astra |
+| [ai-localization](own/skills/ai-localization/SKILL.md) | Extract, translate, and audit in-game strings at scale for Roblox experiences while preserving tokens,… | Original · Gemini 3.7 Flash |
+| [ai-moderation-safety](own/skills/ai-moderation-safety/SKILL.md) | Guides AI assistants and Roblox developers in designing safe chat filtering, UGC guardrails,… | Original · Gemini 3.7 Flash |
+| [ai-multi-agent-workflow](own/skills/ai-multi-agent-workflow/SKILL.md) | Coordinate multiple AI models and human contributors to plan, build, audit, and verify Roblox features in… | Original · GPT-6.1 Sol |
+| [ai-debugging-roblox](own/skills/ai-debugging-roblox/SKILL.md) | Debug Roblox games by turning errors, logs, screenshots, and device observations into minimal… | Original · GPT-6 Astra |
 
 <a id="free-ai"></a>
 
