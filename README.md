@@ -486,12 +486,12 @@
 | [roblox-tower-defense](external/categories/genre/roblox-tower-defense/SKILL.md) | Tower defense: waves, pathing, targeting modes, upgrade trees, pooling | Original |
 | [roblox-obby-design](external/categories/genre/roblox-obby-design/SKILL.md) | Obby design: difficulty curve, checkpoints, skip monetization, anti-cheat | Original |
 
-| [roblox-fps-template](external/categories/genre/roblox-fps-template/SKILL.md) | FPS starter template: core loop, weapons, anti-cheat, launch checklist | Original |
+| [roblox-fps-template](external/categories/genre/roblox-fps-template/SKILL.md) | FPS starter template: core loop, weapons, anti-cheat, launch checklist | Original · Gemini 3.8 Flash |
 | [roblox-horror-template](external/categories/genre/roblox-horror-template/SKILL.md) | Horror starter template: chapters, monster AI, co-op revive, endings | Original |
-| [roblox-obby-template](external/categories/genre/roblox-obby-template/SKILL.md) | Obby starter template: checkpoints, difficulty curve, skip monetization | Original |
-| [roblox-rpg-template](external/categories/genre/roblox-rpg-template/SKILL.md) | RPG starter template: combat, progression, quests, loot, dungeons | Original |
-| [roblox-simulator-template](external/categories/genre/roblox-simulator-template/SKILL.md) | Simulator starter template: click loop, pets, rebirths, economy anchors | Original |
-| [roblox-tycoon-template](external/categories/genre/roblox-tycoon-template/SKILL.md) | Tycoon starter template: droppers, conveyors, rebirths, persistence | Original |
+| [roblox-obby-template](external/categories/genre/roblox-obby-template/SKILL.md) | Obby starter template: checkpoints, difficulty curve, skip monetization | Original · GPT-6.1 Sol |
+| [roblox-rpg-template](external/categories/genre/roblox-rpg-template/SKILL.md) | RPG starter template: combat, progression, quests, loot, dungeons | Original · DeepSeek V4.1 Flash |
+| [roblox-simulator-template](external/categories/genre/roblox-simulator-template/SKILL.md) | Simulator starter template: click loop, pets, rebirths, economy anchors | Original · GPT-5 Nano (free) |
+| [roblox-tycoon-template](external/categories/genre/roblox-tycoon-template/SKILL.md) | Tycoon starter template: droppers, conveyors, rebirths, persistence | Original · GPT-6.3 Astra |
 
 <a id="economy"></a>
 
