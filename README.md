@@ -14,7 +14,7 @@
 
 **📂 Categories**
 
-[🏗️ Architecture & Code](#architecture) · [📜 Luau Language](#luau) · [🧰 Studio Tools](#studio) · [🧪 Testing & Debugging](#testing) · [🎮 Gameplay Systems](#gameplay) · [⚔️ Combat](#combat) · [🤖 NPC & AI](#npc-ai) · [🧍 Characters](#character) · [🗺️ World & Levels](#world) · [🖥️ UI & Interface](#ui) · [🧊 Art & Modeling](#art) · [🎵 Audio & Animation](#audio-animation) · [✨ VFX](#vfx) · [🕹️ Input & Camera](#input-camera) · [🚗 Physics & Vehicles](#physics-vehicles) · [🎲 Genre Specialties](#genre) · [📈 Economy & Balancing](#economy) · [💾 Data & Saving](#data) · [🌐 Networking & Multiplayer](#networking) · [⚡ Performance](#performance) · [🛡️ Security & Anti-Cheat](#security) · [💰 Monetization & LiveOps](#monetization) · [🖼️ Store Art & Icons](#store-art) · [🚀 Publishing & Growth](#publishing) · [🔁 Workflow & Verification](#workflow) · [🤖 AI Skills](#ai-skills) · [🆓 Free AI](#free-ai) · [🔗 Useful Links](#useful-links)
+[🏗️ Architecture & Code](#architecture) · [📜 Luau Language](#luau) · [🧰 Studio Tools](#studio) · [🧪 Testing & Debugging](#testing) · [🎮 Gameplay Systems](#gameplay) · [⚔️ Combat](#combat) · [🤖 NPC & AI](#npc-ai) · [🧍 Characters](#character) · [🗺️ World & Levels](#world) · [🖥️ UI & Interface](#ui) · [🧊 Art & Modeling](#art) · [🎵 Audio & Animation](#audio-animation) · [✨ VFX](#vfx) · [🕹️ Input & Camera](#input-camera) · [🚗 Physics & Vehicles](#physics-vehicles) · [🎲 Genre Specialties](#genre) · [📈 Economy & Balancing](#economy) · [💾 Data & Saving](#data) · [🌐 Networking & Multiplayer](#networking) · [⚡ Performance](#performance) · [🛡️ Security & Anti-Cheat](#security) · [💰 Monetization & LiveOps](#monetization) · [🖼️ Store Art & Icons](#store-art) · [🚀 Publishing & Growth](#publishing) · [🔁 Workflow & Verification](#workflow) · [🤖 AI Skills](#ai-skills) · [🆓 Free AI](#free-ai) · [🔗 Useful Links](#useful-links) · [🧩 Studio Plugins](#studio-plugins)
 
 ---
 
@@ -811,6 +811,8 @@ Not skills — just tools and repositories worth bookmarking. Links go straight 
 | [Mixamo](https://www.mixamo.com/) | Free character animations |
 | [Poly Haven](https://polyhaven.com/) | CC0 HDRIs, textures and models |
 
+<a id="studio-plugins"></a>
+
 ### Studio Plugins
 
 Practical Roblox Studio plugins. Links go to the Creator Store / original project — install from Studio's Toolbox or the plugin page.
@@ -834,20 +836,20 @@ Practical Roblox Studio plugins. Links go to the Creator Store / original projec
 | [Creator Store](https://create.roblox.com/store) | Official marketplace for models, plugins and audio |
 | [Blender](https://www.blender.org/download/) | Model, rig and animate meshes for import |
 | [Blender Android](https://blenderandroid.github.io/) | Blender on Android devices |
-| [Load Character Lite](https://create.roblox.com/store/plugins?keyword=Load%20Character%20Lite) | Load any player's avatar as R6/R15 rig in Studio |
-| [Archimedes](https://create.roblox.com/store/plugins?keyword=Archimedes) | Place parts along arcs — towers, arches, tunnels |
-| [ResizeAlign](https://create.roblox.com/store/plugins?keyword=ResizeAlign) | Resize a face to meet another face exactly |
-| [Model Reflect](https://create.roblox.com/store/plugins?keyword=Model%20Reflect) | Mirror builds across an axis |
-| [Brushtool](https://create.roblox.com/store/plugins?keyword=Brushtool) | Scatter trees/rocks/props by painting |
-| [AutoScale Lite](https://create.roblox.com/store/plugins?keyword=AutoScale%20Lite) | Convert UI Offset to Scale for phone screens |
-| [Bevel](https://create.roblox.com/store/plugins?keyword=Bevel) | Beveled edges on parts |
-| [Click to Paint](https://create.roblox.com/store/plugins?keyword=Click%20to%20Paint) | Paint part colors by clicking |
-| [Prefab](https://create.roblox.com/store/plugins?keyword=Prefab) | Place models with random rotation/scale |
-| [Rope Master](https://create.roblox.com/store/plugins?keyword=Rope%20Master) | Custom rope meshes between points |
-| [3D Text](https://create.roblox.com/store/plugins?keyword=3D%20Text) | Create 3D text objects |
-| [Auto Anchor](https://create.roblox.com/store/plugins?keyword=Auto%20Anchor) | Auto-anchor imported models |
-| [CFS](https://create.roblox.com/store/plugins?keyword=CFS) | Load avatar items onto NPCs |
-| [Sun Animator](https://create.roblox.com/store/plugins?keyword=Sun%20Animator) | Lightweight animation editor |
+| [Load Character Lite](https://create.roblox.com/store/asset/752585459/Load-Character-Lite) | Load any player's avatar as R6/R15 rig in Studio |
+| [Archimedes](https://create.roblox.com/store/asset/144938633/Archimedes) | Place parts along arcs — towers, arches, tunnels |
+| [ResizeAlign](https://create.roblox.com/store/asset/165534573/ResizeAlign) | Resize a face to meet another face exactly |
+| [Model Reflect](https://create.roblox.com/store/asset/217792838/Model-Reflect) | Mirror builds across an axis |
+| [Brushtool](https://create.roblox.com/store/asset/2268520847/Brushtool) | Scatter trees/rocks/props by painting |
+| [AutoScale Lite](https://create.roblox.com/store/asset/1496745047/AutoScale-Lite) | Convert UI Offset to Scale for phone screens |
+| [Bevel](https://create.roblox.com/store/asset/8295887573/Bevel) | Beveled edges on parts |
+| [Click to Paint](https://create.roblox.com/store/asset/3704545736/Click-to-Paint) | Paint part colors by clicking |
+| [Prefab](https://create.roblox.com/store/asset/7271577696/Prefab) | Place models with random rotation/scale |
+| [Rope Master](https://create.roblox.com/store/asset/133095165200584/Rope-Master) | Custom rope meshes between points |
+| [3D Text](https://create.roblox.com/store/asset/15464037796/3D-Text) | Create 3D text objects |
+| [Auto Anchor](https://create.roblox.com/store/asset/5551168412/Auto-Anchor) | Auto-anchor imported models |
+| [CFS](https://create.roblox.com/store/asset/9562533807/CFS) | Load avatar items onto NPCs |
+| [Sun Animator](https://create.roblox.com/store/asset/138717438079821/Sun-Animator) | Lightweight animation editor |
 | [Luau Language Server](https://github.com/JohnnyMorganz/luau-lsp) | Autocomplete/types for Luau in VS Code |
 | [RoCode AI](https://www.rocode.app/guides/best-roblox-studio-plugins) | AI agent plugin inside Studio (free tier) |
 | [Roblox Assistant](https://create.roblox.com/docs/assistant) | Built-in AI assistant in Studio |
