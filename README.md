@@ -811,6 +811,32 @@ Not skills — just tools and repositories worth bookmarking. Links go straight 
 | [Mixamo](https://www.mixamo.com/) | Free character animations |
 | [Poly Haven](https://polyhaven.com/) | CC0 HDRIs, textures and models |
 
+### Studio Plugins
+
+Practical Roblox Studio plugins. Links go to the Creator Store / original project — install from Studio's Toolbox or the plugin page.
+
+| Plugin | What it does |
+|---|---|
+| [Rojo](https://create.roblox.com/store/asset/13916111004/Rojo) | Live-sync code from your editor into Studio |
+| [Selene / StyLua](https://github.com/Kampfkarren/selene) | Lint and format Luau (editor side) |
+| [DataStore Editor](https://create.roblox.com/store/asset/701004355/DataStore-Editor) | View and edit DataStore data in Studio |
+| [Animation Editor](https://create.roblox.com/docs/animation/editor) | Built-in keyframe animation editor |
+| [Moon Animator](https://create.roblox.com/store/asset/4725618216/Moon-Animator-2) | Advanced animation editor with camera and effects |
+| [Building Tools by F3X](https://create.roblox.com/store/asset/142785488/Building-Tools-by-F3X) | Precise part building, scaling and rotation |
+| [GapFill](https://create.roblox.com/store/asset/216776745/GapFill) | Fill gaps between parts with wedges |
+| [Stravant Model Resize](https://create.roblox.com/store/asset/243884090/Model-Resize-Plugin) | Resize models with textures intact |
+| [Collision Groups Editor](https://create.roblox.com/store/asset/262442136/Collision-Groups-Editor) | Manage collision groups visually |
+| [Tag Editor](https://create.roblox.com/store/asset/948084095/Tag-Editor) | CollectionService tag management |
+| [Material Flipbook / Texture Generator](https://create.roblox.com/docs/parts/materials) | Built-in material and texture tools |
+| [QCmdUtl](https://create.roblox.com/store/asset/130291205/QCmdUtl) | Command bar utilities for builders |
+| [Tool Grip Editor](https://create.roblox.com/store/asset/103371719/Tool-Grip-Editor) | Edit tool grip positions visually |
+| [Sound Discovery / Audio Search](https://create.roblox.com/store/audio) | Find free audio assets in the Creator Store |
+| [Creator Store](https://create.roblox.com/store) | Official marketplace for models, plugins and audio |
+| [Blender](https://www.blender.org/download/) | Model, rig and animate meshes for import |
+| [Blender Android](https://blenderandroid.github.io/) | Blender on Android devices |
+
+
+
 
 ---
 
