@@ -792,6 +792,8 @@ Decent-strength AI you can use for free (no card unless noted). Invite links/cod
 | Manus | Autonomous agent, 300 credits/day (1,500/month cap), no card | [Manus invitation](https://manus.im/invitation/T19UIUWYMKMZ?utm_source=invitation&utm_medium=social&utm_campaign=copy_link) · Invite code: `T19UIUWYMKMZ` |
 | Tokenav | OpenAI-compatible API gateway (GPT, Claude, Gemini, GLM), free credits, no card | [Tokenav register](https://www.tokenav.ai/register?aff=CM3WRHVYGT23) · Invite code: `CM3WRHVYGT23` |
 | Runable | General agent (sites, slides, images, video), 1,500 credits/day, no card | [Runable invite](https://runable.com/?refer_code=ZUT05Y) · Invite code: `ZUT05Y` |
+| Patchbay | OpenAI-compatible API gateway (GPT-6.1 Sol, GPT-6 Astra line), daily + referral credits that never expire, no card | [Patchbay sign up](https://patchbay.cv/signup?ref=iV-4p-bxA5) · Invite code: `iV-4p-bxA5` |
+| Slexer | OpenAI-compatible API gateway (GPT-6.3 Astra, Claude Opus 5.5, DeepSeek), bonus credits, no card | [Slexer invite](https://slexer.in/r/SLX4641) · Invite code: `SLX4641` |
 
 
 
