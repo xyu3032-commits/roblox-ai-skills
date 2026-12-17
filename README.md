@@ -794,6 +794,7 @@ Decent-strength AI you can use for free (no card unless noted). Invite links/cod
 | Runable | General agent (sites, slides, images, video), 1,500 credits/day, no card | [Runable invite](https://runable.com/?refer_code=ZUT05Y) · Invite code: `ZUT05Y` |
 | Patchbay | OpenAI-compatible API gateway (GPT-6.1 Sol, GPT-6 Astra line), daily + referral credits that never expire, no card | [Patchbay sign up](https://patchbay.cv/signup?ref=iV-4p-bxA5) · Invite code: `iV-4p-bxA5` |
 | Slexer | OpenAI-compatible API gateway (GPT-6.3 Astra, Claude Opus 5.5, DeepSeek), bonus credits, no card | [Slexer invite](https://slexer.in/r/SLX4641) · Invite code: `SLX4641` |
+| TurboRouter | OpenAI-compatible API gateway | [TurboRouter sign up](https://turborouter.us.ci/sign-up?aff=mdrcnxN8phidE70lDnGEo32d) · Invite code: `mdrcnxN8phidE70lDnGEo32d` |
 
 
 
