@@ -795,6 +795,7 @@ Decent-strength AI you can use for free (no card unless noted). Invite links/cod
 | Patchbay | OpenAI-compatible API gateway (GPT-6.1 Sol, GPT-6 Astra line), daily + referral credits that never expire, no card | [Patchbay sign up](https://patchbay.cv/signup?ref=iV-4p-bxA5) · Invite code: `iV-4p-bxA5` |
 | Slexer | OpenAI-compatible API gateway (GPT-6.3 Astra, Claude Opus 5.5, DeepSeek), bonus credits, no card | [Slexer invite](https://slexer.in/r/SLX4641) · Invite code: `SLX4641` |
 | TurboRouter | OpenAI-compatible API gateway | [TurboRouter sign up](https://turborouter.us.ci/sign-up?aff=mdrcnxN8phidE70lDnGEo32d) · Invite code: `mdrcnxN8phidE70lDnGEo32d` |
+| 12zx | OpenAI-compatible API gateway | [12zx register](https://api.12zx.net/register?ref=UW89MQE5) · Invite code: `UW89MQE5` |
 
 
 
