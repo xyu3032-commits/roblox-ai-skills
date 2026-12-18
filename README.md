@@ -796,6 +796,7 @@ Decent-strength AI you can use for free (no card unless noted). Invite links/cod
 | Slexer | OpenAI-compatible API gateway (GPT-6.3 Astra, Claude Opus 5.5, DeepSeek), bonus credits, no card | [Slexer invite](https://slexer.in/r/SLX4641) · Invite code: `SLX4641` |
 | TurboRouter | OpenAI-compatible API gateway | [TurboRouter sign up](https://turborouter.us.ci/sign-up?aff=mdrcnxN8phidE70lDnGEo32d) · Invite code: `mdrcnxN8phidE70lDnGEo32d` |
 | 12zx | OpenAI-compatible API gateway | [12zx register](https://api.12zx.net/register?ref=UW89MQE5) · Invite code: `UW89MQE5` |
+| Qronos | OpenAI-compatible API gateway | [Qronos sign up](https://qronos.me/sign-up?aff=5xte) · Invite code: `5xte` |
 
 
 
