@@ -797,6 +797,8 @@ Decent-strength AI you can use for free (no card unless noted). Invite links/cod
 | TurboRouter | OpenAI-compatible API gateway | [TurboRouter sign up](https://turborouter.us.ci/sign-up?aff=mdrcnxN8phidE70lDnGEo32d) · Invite code: `mdrcnxN8phidE70lDnGEo32d` |
 | 12zx | OpenAI-compatible API gateway | [12zx register](https://api.12zx.net/register?ref=UW89MQE5) · Invite code: `UW89MQE5` |
 | Qronos | OpenAI-compatible API gateway | [Qronos sign up](https://qronos.me/sign-up?aff=5xte) · Invite code: `5xte` |
+| NousAI | OpenAI-compatible API gateway (DeepSeek V4.1 Flash free tier, Kimi, Qwen, GLM) | [NousAI invite](https://nousai.site/r/uxyvzk2w) · Invite code: `uxyvzk2w` |
+| Ireze | Anthropic-compatible API gateway (Claude Opus) | [Ireze invite](https://ireze.site/?ref=45B53E7C) · Invite code: `45B53E7C` |
 
 
 
